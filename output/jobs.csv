@@ -1,6 +1,4 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
-75,35,2026-11-28T00:00:00+00:00,linkedin,Remote Hunter,Data Engineer,United States,https://www.linkedin.com/jobs/view/data-engineer-at-remote-hunter-4495385262,110000,130000,0,"spark,sql",data,False,
-70,35,2026-11-28T00:00:00+00:00,linkedin,NOV,Data Analyst,"Houston, TX",https://www.linkedin.com/jobs/view/data-analyst-at-nov-4477715507,,,3,"snowflake,power bi,python,sql",data,False,
-55,35,2026-11-26T00:00:00+00:00,linkedin,Goodwin,Data Engineer,"Boston, MA",https://www.linkedin.com/jobs/view/data-engineer-at-goodwin-4479576718,92900,139500,2,"snowflake,databricks,airflow,dbt,redshift,bigquery,python,sql",data,False,
-50,35,2026-11-25T00:00:00+00:00,linkedin,IBM,AMI Data Engineer – Utilities,"Philadelphia, PA",https://www.linkedin.com/jobs/view/ami-data-engineer-%E2%80%93-utilities-at-ibm-4493447159,,,0,"snowflake,databricks,tableau,power bi,python,sql,azure",data,False,
-30,35,2026-11-25T00:00:00+00:00,linkedin,Qualus,Business Intelligence Specialist,"Houston, TX",https://www.linkedin.com/jobs/view/business-intelligence-specialist-at-qualus-4493437951,,,3,"power bi,sql",data,False,
+50,35,2026-11-27T00:00:00+00:00,linkedin,Hartford HealthCare,Data Engineer / ITS Data Governance,"Farmington, CT",https://www.linkedin.com/jobs/view/data-engineer-its-data-governance-at-hartford-healthcare-4479510292,,,3,"informatica,python,sql,aws,azure,gcp",data,False,
+40,35,2026-11-25T00:00:00+00:00,linkedin,Teceze USA,AWS Data Engineer - SAP S/4HANA Integration,United States,https://www.linkedin.com/jobs/view/aws-data-engineer-sap-s-4hana-integration-at-teceze-usa-4494933459,,,0,"redshift,python,sql,aws",data,False,
+35,35,2026-11-25T00:00:00+00:00,linkedin,Experis,Data Engineer,"San Jose, CA",https://www.linkedin.com/jobs/view/data-engineer-at-experis-4494941177,45000,50000,0,"sql,aws",data,False,

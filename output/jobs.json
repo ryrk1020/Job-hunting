@@ -1,42 +1,17 @@
 {
-  "generated_at": "2026-11-29T14:58:52.399661+00:00",
-  "count": 5,
+  "generated_at": "2026-11-30T18:03:04.530908+00:00",
+  "count": 3,
   "jobs": [
     {
       "source": "linkedin",
-      "company": "Remote Hunter",
-      "title": "Data Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-remote-hunter-4495385262",
-      "posted_at": "2026-11-28T00:00:00+00:00",
-      "description": "About Our Client: The organization operates in the healthcare information technology sector, focusing on improving efficiency, safety, and visibility for health systems, hospital pharmacies, and pharmaceutical manufacturers. It addresses challenges in medication management and compliance by providing technology solutions that help ensure the right medicine reaches the right patient at the right time. Serving over 3,000 customers, the program supports hospital and pharmacy operations through data-driven platforms. About the Opportunity: The DATA ENGINEER role supports the organization’s mission by developing and expanding data pipelines that underpin hospital and pharmacy management systems. This position is key to maintaining data integrity and availability, enabling pharmacy directors and compliance teams to operate effectively. The role requires collaboration across teams to build reliable data infrastructure that directly impacts patient safety and operational efficiency. Responsibilities: Build data transformation and pipeline tasks with guidance from senior engineers Apply and improve ETL/ELT patterns Write and refine data queries for validation and exploration Understand and uphold data contracts with other teams Implement data quality checks and monitor alerts Debug pipeline and data issues and communicate findings Document developments for internal teams Participate in discussions on data modeling, quality, and governance Handle PHI and PII data carefully according to policies Develop ownership of a data domain and become a go-to resource Requirements: Bachelor's degree or equivalent experience in a quantitative or data-intensive field Proficiency with SQL or distributed querying platforms (e.g., MapReduce, Spark) Programming experience Familiarity with version control and automated testing Understanding of ETL processes and data transformations Interest or knowledge of data modeling and storage tradeoffs Clear communication skills, including problem reporting and collaboration Ability to approach unfamiliar problems with team support Willingness to give and receive constructive code review feedback Strong attention to data correctness Pay Range and Compensation Package: The standard base pay range for this role is $110,000 - $130,000 when annualized This position is fully remote and open to applicants in the continental United States Benefits &amp; Perks: Competitive salary Unlimited vacation days Generous insurance coverage 401(k) program with company match Collaborative and innovative culture Equal Opportunity Statement: Our client is an equal opportunity employer. They celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, or national origin. Note: RemoteHunter is a recruitment partner of this role. Please note that all employment decisions, including candidate assessment, interviews, hiring, compensation, and employment terms, are made exclusively by the hiring employer.",
+      "company": "Hartford HealthCare",
+      "title": "Data Engineer / ITS Data Governance",
+      "location": "Farmington, CT",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-its-data-governance-at-hartford-healthcare-4479510292",
+      "posted_at": "2026-11-27T00:00:00+00:00",
+      "description": "Location Detail: 9 Farm Springs Rd Farmington (10566) Work where every moment matters. Every day, more than 40,000 Hartford HealthCare colleagues come to work with one thing in common: Pride in what we do, knowing every moment matters here. We invite you to become part of Connecticut’s most comprehensive healthcare network. The creation of the HHC System Support Office recognizes the work of a large and growing group of employees whose responsibilities are continually evolving so that we and our departments now work on behalf of the system as a whole, rather than a single member organization. With the creation of our new umbrella organization we now have our own identity with a unique payroll, benefits, performance management system, service recognition programs and other common practices across the system. Position Summary As a Data Engineer, you will design, build, deploy, and support enterprise data solutions that capture, integrate, transform, govern, and make data available for analytics, AI/ML, generative AI, operational reporting, research, and other enterprise use cases. The Data Engineer will help architect, implement, and operate robust, scalable data infrastructure across on-premises and cloud environments, with a primary focus on Hartford HealthCare's enterprise data and digital platform (H2D2). This role will also provide dedicated engineering support to the enterprise Data Governance program by implementing data-quality controls, master data management (MDM), reference data management (RDM), metadata, lineage, and governance requirements as reusable capabilities within the H2D2 data fabric. Position Responsibilities Key Areas of Responsibility Design, develop, test, deploy, and operate automated, scalable data pipelines and reusable ingestion frameworks for batch, streaming, and near-real-time workloads. Implement incremental ingestion, transformation, orchestration, observability, error handling, and recovery patterns. Monitor and troubleshoot pipeline performance and reliability, resolve bottlenecks, and automate controls that protect the quality, security, integrity, availability, and maintainability of HHC data solutions. Provide data-engineering support for the enterprise Data Governance program. Build and maintain automated data-quality rules, profiling, validation, reconciliation, exception management, and monitoring capabilities; publish measurable data-quality results; and partner with data owners and stewards to investigate root causes and remediate defects at the appropriate source or transformation layer. Engineer and support master data management (MDM) and reference data management (RDM) capabilities, including source integration, matching and survivorship logic, hierarchy and crosswalk management, reference-code synchronization, data-standard enforcement, and distribution of trusted master and reference data to downstream consumers. Partner with data architects, the Data Governance Office, interoperability, analytics, research, security, and other data-engineering teams to embed governance into the H2D2 fabric. Implement metadata capture, business and technical lineage, classification, ownership and stewardship attributes, access and retention controls, and policy-as-code or reusable control patterns across Bronze/Raw, Silver/Curated, and Gold/Governed data layers. Create and maintain technical documentation, including source-to-target mappings, data dictionaries, logical and physical models, lineage, interface specifications, data-quality rules, operating procedures, runbooks, and support documentation. Ensure metadata and documentation remain synchronized with deployed solutions. Contribute to software engineering, data engineering, data architecture, DevSecOps, and governance standards across the team and broader organization. Participate in design and code reviews, promote reusable patterns and automated testing, and support a culture of accountability, continuous improvement, innovation, and responsible data use. Working Relationships This Job Reports To (Job Title): Director Data Engineering and Architecture. Qualifications Education Minimum: bachelor’s degree in computer science, engineering, mathematics, or related quantitative field Preferred: Master’s degree in healthcare administration, computer sciences or related field Experience Minimum: 2+ years of hands-on experience in data software development including applications running on premise and/or cloud environments (GCP, AWS or Azure) Experience implementing automated data-quality profiling, validation, reconciliation, monitoring, and exception-management controls. Working knowledge of data governance concepts, including metadata management, technical lineage, data classification, stewardship, and policy enforcement. Experience integrating governance controls into cloud data pipelines, lakehouse architectures, or enterprise data platforms. 2+ years of experience in data software development that includes building data and digital platforms for batch or streaming ingestion, processing the data for analytics, and storing the data in various stages Extensive experience multiple programming languages (Python, C/C++, SQL etc.) 2+ Years experience in ETL design and data modeling implementation, and maintenance. Proactive and self-motivated with a passion for continuous learning and staying updated with best practices, new features, and emerging technologies. 2+ years of Experience with specialized data architecture (e.g., data lake, lake house, data fabric, data mesh) Preferred: 3+ years of experience working with Cloud native development. GCP preferred. Experience with enterprise MDM and RDM platforms, including matching, survivorship, hierarchy, crosswalk, and reference-code management. Experience with metadata catalog, lineage, or data-quality platforms; Informatica CDGC, Cloud Data Quality, or MDM experience is preferred. Healthcare data experience involving Epic, FHIR, HL7, OMOP, clinical terminology, or other governed clinical and research data standards. 3+ years of experience in data software development that includes building data and digital platforms Understanding of FHIR and other Health Level 7 (HL7) communication standards and clinical documentation architecture. 3+ years of Experience with specialized data architecture Knowledge, Skills And Ability Requirements time and project management skills; demonstrated skills in verbal and written expression of ideas; in person and virtual presentation skills; good command and understanding of data engineering and architecture concepts. We take great care of careers. With locations around the state, Hartford HealthCare offers exciting opportunities for career development and growth. Here, you are part of an organization on the cutting edge – helping to bring new technologies, breakthrough treatments and community education to countless men, women and children. We know that a thriving organization starts with thriving employees-- we provide a competitive benefits program designed to ensure work/life balance. Every moment matters. And this is your moment.",
       "remote": false,
-      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-remote-hunter-4495385262",
-      "extra": {},
-      "matched_groups": [
-        "data"
-      ],
-      "preferred_location": false,
-      "required_years": 0,
-      "salary_min": 110000,
-      "salary_max": 130000,
-      "tech_tags": [
-        "spark",
-        "sql"
-      ],
-      "score": 75,
-      "directness": 35
-    },
-    {
-      "source": "linkedin",
-      "company": "NOV",
-      "title": "Data Analyst",
-      "location": "Houston, TX",
-      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-nov-4477715507",
-      "posted_at": "2026-11-28T00:00:00+00:00",
-      "description": "Job Description The role will partner with teams across the organization to build analytics products that improve demand planning, supply chain performance, and operational decision-making. The role will work with ERP and MRP data, translate business needs into technical solutions, and develop scalable applications, visualizations, and automated workflows. Success means delivering reliable solutions that demonstrate business value and return on investment. Responsibilities Develop and deploy analytics solutions using advanced Python and Snowflake SQL. Integrate, transform, and analyze large relational datasets from ERP, MRP, and other enterprise sources. Build interactive dashboards and analytics applications using Power BI, SIGMA, Streamlit, or similar tools. Design and maintain Snowflake architectures and support migrations across development, test, and production environments. Build cloud-native, containerized applications and services, including front ends, back ends, APIs, and service-account integrations. Create GitHub workflows and CI/CD pipelines to automate the movement of Python and Snowflake code and data across environments. Apply development practices such as test-driven development, validation, secure handling of credentials, and production rollback planning. Translate business requirements into technical projects and explain technical issues in terms of business impact. Work with manufacturing and supply chain processes, including order-to-cash, procure-to-pay, and demand-to-deliver. Collaborate with cross-functional teams across geographies and communicate findings to technical teams, business partners, and executives. Participate in Agile project work, including sprint planning and regular team check-ins. Perform other work related tasks as assigned. Comply with all NOV Company and HSE policies and procedures. Qualifications Three or more years of professional data analytics experience in manufacturing, supply chain, or a related environment. At least three years of experience working with ERP or MRP data. Advanced proficiency in Python and SQL, including hands-on experience with Snowflake. Experience with Snowflake architecture and migrating code or data between environments. Strong experience building dashboards or interactive analytics applications with Power BI, SIGMA, Streamlit, or similar tools. Experience developing and deploying enterprise-scale solutions in cloud environments. Proficiency with at least one data visualization library, such as Matplotlib, Seaborn, or Plotly. Understanding of ERP and MRP data structures and manufacturing or supply chain workflows. Demonstrated ability to deliver business impact and ROI through analytics. Strong communication skills, including the ability to explain complex technical concepts to non-technical audiences and influence executive stakeholders. Experience working with cross-functional teams across multiple geographies.",
-      "remote": false,
-      "raw_id": "https://www.linkedin.com/jobs/view/data-analyst-at-nov-4477715507",
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-its-data-governance-at-hartford-healthcare-4479510292",
       "extra": {},
       "matched_groups": [
         "data"
@@ -46,98 +21,66 @@
       "salary_min": null,
       "salary_max": null,
       "tech_tags": [
-        "snowflake",
-        "power bi",
-        "python",
-        "sql"
-      ],
-      "score": 70,
-      "directness": 35
-    },
-    {
-      "source": "linkedin",
-      "company": "Goodwin",
-      "title": "Data Engineer",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-goodwin-4479576718",
-      "posted_at": "2026-11-26T00:00:00+00:00",
-      "description": "Join Goodwin’s Global Operations Team, and make a real impact on a global scale. At Goodwin, we work with some of the world’s most successful and innovative investors, entrepreneurs and disruptors in the life sciences, private equity, real estate, technology and financial industries, and where they converge. As part of the Global Operations Team – all business professionals at the firm – you’ll collaborate with colleagues from varied backgrounds and experiences, fostering an environment where cross-functional learning, networking, and collaboration are at the core of what we do. Here, we’re not just supporting a law firm; we’re partnering with attorneys and clients to deliver cutting-edge solutions in high-stakes litigation and dispute resolution, world-class regulatory compliance and advisory services, and complex transactions. Our commitment to integrity, ingenuity, agility, and ambition drives us, and we’re proud to have been recognised as the “Best Business Team” by The American Lawyer. This is your opportunity to grow professionally in a dynamic, global environment, surrounded by forward-thinking peers. As part of a growing data function, the Data Engineer will help build, maintain, and improve the data pipelines and platforms that power the Firm's analytics and reporting. This role works closely with senior data engineers and business stakeholders to support the Firm's ongoing data modernization efforts. What You Will Do Build, test, and maintain data pipelines and data models using orchestration and transformation tools to move and transform data across source systems, warehouses, and analytics platforms. Support the development and maintenance of ETL/ELT processes, ensuring data is accurate, timely, and reliable; troubleshoot and resolve data quality issues as they arise. Collaborate with data engineers and product owners to implement data governance practices: testable code, proper error handling, and rerunnable jobs with monitoring/observability in place. Contribute to documentation of data pipelines, schemas, and processes to support team knowledge-sharing. Participate in Agile ceremonies (sprint planning, stand-ups, retros) and use Git for all code changes. Who You Are Bachelor's degree in Computer Science or a related field is preferred. 2+ years of experience in a data engineering or related technical role. Strong SQL skills, including joins, aggregations, CTEs, and window functions. Experience with Python for data engineering, scripting, or automation tasks. Hands-on experience with at least one cloud data platform (e.g., Snowflake, Databricks, BigQuery, or Redshift). Understanding of core data modeling concepts (fact tables, dimension tables, schema design). Experience using Git or similar tools for source control. Strong problem-solving skills and attention to data accuracy and detail. Ability to work both independently and collaboratively across teams. Exposure to law firm application databases such as Aderant Expert, Foundation, or iManage a plus Familiarity with ETL/ELT tools such as dbt, Airflow or similar transformation /orchestration frameworks Familiarity with AI/LLM technologies as applied to data engineering. Benefits And More At Goodwin, you will discover your next career opportunity with a rewarding compensation package and comprehensive benefits, including: Health, dental, and vision insurance Life and disability insurance Retirement &amp; Savings Plan Emergency back-up child and adult care Paid vacation, sick time off, and holidays Professional development and career advancement opportunities Employee recognition and reward programs Employee wellness and assistance programs Employee discounts and perks This position is eligible for overtime: No The target salary range for this position varies by location and is commensurate with relevant experience: Boston $92,900 - $139,500 | Los Angeles $99,900 - $149,900 | New York $99,900 - $149,900 | Orange County $99,900 - $149,900 | Philadelphia $92,900 - $139,500 | San Diego $99,900 - $149,900 | San Francisco $106,800 - $160,300 | Santa Monica $99,900 - $149,900",
-      "remote": false,
-      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-goodwin-4479576718",
-      "extra": {},
-      "matched_groups": [
-        "data"
-      ],
-      "preferred_location": false,
-      "required_years": 2,
-      "salary_min": 92900,
-      "salary_max": 139500,
-      "tech_tags": [
-        "snowflake",
-        "databricks",
-        "airflow",
-        "dbt",
-        "redshift",
-        "bigquery",
-        "python",
-        "sql"
-      ],
-      "score": 55,
-      "directness": 35
-    },
-    {
-      "source": "linkedin",
-      "company": "IBM",
-      "title": "AMI Data Engineer – Utilities",
-      "location": "Philadelphia, PA",
-      "url": "https://www.linkedin.com/jobs/view/ami-data-engineer-%E2%80%93-utilities-at-ibm-4493447159",
-      "posted_at": "2026-11-25T00:00:00+00:00",
-      "description": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities We are seeking an experienced AMI Data Engineer – Utilities to support the planning, implementation, and optimization of Advanced Metering Infrastructure (AMI) solutions. This role will focus on leveraging AMI data to deliver operational insights, improve data quality, support business processes, and enable advanced analytics across utility operations. The ideal candidate will have experience working with large-scale utility datasets, AMI platforms, cloud-based data ecosystems, and advanced analytics tools. They will work closely with utility business teams, AMI vendors, and technology partners to design and implement scalable data solutions that support meter operations, customer programs, asset management, and future grid modernization initiatives. Support AMI implementation activities with utility stakeholders. Design, develop, and maintain scalable data pipelines and data platforms for AMI and industry-related data. Analyze large volumes of meter, consumption, interval, and operational data to identify trends, anomalies, and business insights. Develop analytical models and dashboards supporting: Meter health and performance Installation and deployment tracking Revenue assurance Consumption and usage analysis Customer service and operational reporting Design and implement APIs and data integration solutions supporting AMI and enterprise systems. Collaborate with business, operational, and technical teams to define reporting and analytics requirements. Support data governance, data quality, and master data management initiatives. Optimize performance, scalability, and reliability of analytics and data processing solutions. Present findings and recommendations to business and technical stakeholders. Preferred Education Master's Degree Required Technical And Professional Expertise Experience in Data Engineering, Data Science, Analytics, or a related discipline. Experience working with utility industry data, preferably AMI, Meter Data Management (MDM/MDMS), CIS, GIS, or asset management systems. Strong experience with: Python SQL Data modeling ETL/ELT development API development and integration Experience with cloud-based data platforms and big data technologies. Knowledge of statistical analysis, predictive analytics, and data visualization techniques. Experience developing dashboards and reporting solutions using tools such as Power BI, Tableau, or similar platforms. Strong understanding of data quality, governance, and data lifecycle management. Ability to communicate technical findings to both technical and non-technical stakeholders. This job can be performed from anywhere in the US. Preferred Technical And Professional Experience Experience with AMI platforms such as Itron, Temetra, or similar solutions. Experience with SAP S/4HANA, SAP IS-U, SAP Datasphere, or SAP analytics solutions. Knowledge of Azure Data Lake, Azure Databricks, Synapse Analytics, Snowflake, or similar modern data platforms. Experience with machine learning models supporting: Consumption forecasting Leak detection Meter failure prediction Revenue protection Customer segmentation Experience with Natural Language Processing (NLP) and AI/ML technologies. Experience supporting AMI, Smart Grid, or Utility Digital Transformation initiatives. Familiarity with utility regulatory reporting and compliance requirements. Strong analytical and problem-solving capabilities. Ability to work independently and lead data-focused workstreams. Effective collaboration across business, operations, architecture, and vendor teams. Strong communication and presentation skills. Experience working in multi-vendor utility implementation environments.",
-      "remote": false,
-      "raw_id": "https://www.linkedin.com/jobs/view/ami-data-engineer-%E2%80%93-utilities-at-ibm-4493447159",
-      "extra": {},
-      "matched_groups": [
-        "data"
-      ],
-      "preferred_location": false,
-      "required_years": 0,
-      "salary_min": null,
-      "salary_max": null,
-      "tech_tags": [
-        "snowflake",
-        "databricks",
-        "tableau",
-        "power bi",
+        "informatica",
         "python",
         "sql",
-        "azure"
+        "aws",
+        "azure",
+        "gcp"
       ],
       "score": 50,
       "directness": 35
     },
     {
       "source": "linkedin",
-      "company": "Qualus",
-      "title": "Business Intelligence Specialist",
-      "location": "Houston, TX",
-      "url": "https://www.linkedin.com/jobs/view/business-intelligence-specialist-at-qualus-4493437951",
+      "company": "Teceze USA",
+      "title": "AWS Data Engineer - SAP S/4HANA Integration",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/aws-data-engineer-sap-s-4hana-integration-at-teceze-usa-4494933459",
       "posted_at": "2026-11-25T00:00:00+00:00",
-      "description": "Power your future with Qualus in our Program Management department as a Business Intelligence Specialist. The Business Intelligence Specialist will gather, analyze, and compile data required by various customers. Transforming data correctly with the ability to extract relevant information helping organizations in making sense of the vast volumes of data they possess is key. Mining data utilizing analytics tools, the BIA will report back findings. This role requires a passion for data and a highly analytical mind. Top candidates will also have good written and verbal communication skills in order to effectively explain the dashboards and reports generated. Responsibilities Discussing with management and relevant stakeholders to define goals/requirements Gathers data/business intelligence from a variety of sources Researching, developing and implementing data-gathering methods Gathering, cleansing, modeling, and transformation of data Develop reports and dashboards utilizing Power BI and other related interactive data visualization software Ability to create customized calculations and measures Summarizes data for review by executives, managers, clients, and stakeholders Collaborating with coworkers and management to implement process improvements to support data integrity Evaluate the effectiveness of generated output Performs other related duties as assigned Minimum Qualifications Bachelor's degree in Analytics, Business, Management, Economics, Accounting, Finance, or Computer and Information Science required 3 years of Business Intelligence experience Must live within 50 miles of metropolitan Houston. Technical Skills: Power BI, DAX, SQL , Power Apps, Data Modeling Experience experience building dahboards and standard or ad hoc reports in Power BI Experinece validating data quality, troubleshooting reporting issues. Excellent verbal and written communication skills Strong reporting skills to present insights concisely Able to work both alone to analyze findings as well as a team Ability to communicate findings with management Strong analytical and critical thinking skills Proficient in Microsoft Office Suite or related software Ability to collect and compile relevant data Organized with great attention to detail Excellent ability to analyze information and think systematically Ability to handle databases and understand technology-driven business intelligence tools Applicants must be legally authorized for employment in the United States without need for current or future employer-sponsored work authorization Preferred Skills Experience in electric/utilities industry Benefits &amp; Compensation Qualus offers a competitive benefits package for eligible employees, which may include Medical, Dental, Vision, Life Insurance, Short- and Long-Term Disability coverage, Retirement Savings Plans (including employer matching where applicable), Flexible Spending and/or Health Spending Accounts, Employee Assistance Programs (EAP), Parental Leave, Paid Time Off, and Company Holidays. Benefits offerings may vary based on position, work location, and eligibility requirements. The compensation range for this position is provided in accordance with applicable laws and market practices. The final base salary offered may vary based on factors including, but not limited to, education, qualifications, certifications, experience, skills, seniority, geographic location, internal equity, performance, and business needs. Compensation ranges are subject to change at the Company's discretion and as permitted by applicable law. Company Overview Qualus is a leading pure-play power solutions firm and innovator at the forefront of power infrastructure transformation, with differentiated capabilities across grid modernization, resiliency, security, and sustainability. The firm partners with utilities, commercial, industrial, data center, and government clients, and renewable and energy storage developers, offering comprehensive solutions through boutique and integrated advisory, planning, engineering, digital solutions, program management, energy efficiency and specialized field services. Qualus also provides software and technology enabled services and develops breakthrough solutions for critical power industry challenges such as distributed and variable resource integration, emergency management, and secure data exchange. The firm has over 2,000 professionals, with offices throughout the U.S. and Canada. Equal Opportunity Employer We are an equal opportunity employer and value diversity. We are committed to providing an inclusive workplace and do not discriminate on any grounds protected by applicable human rights legislation across Canada and the US. We are committed to a secure and transparent hiring process. We do not request payment or sensitive personal information, such as Social Security numbers or banking details, during the application process. Please use caution and verify opportunities through our official channels. Data Management technique used to review candidates in sets of 10",
+      "description": "Job Title: AWS Data Engineer – SAP S/4HANA Integration Location: United States Workplace Type: Remote Employment Type: Contract Experience Level: Mid-Senior Level Duration: Long-term Expected Start Date: January 2027 Job Description We are looking for an experienced AWS Data Engineer / Cloud Engineer with expertise in AWS cloud technologies and SAP S/4HANA integration. Key Responsibilities Design and develop cloud-based data engineering solutions. Build and maintain ETL/ELT pipelines. Integrate SAP S/4HANA data with AWS services. Develop scalable data processing solutions. Work with cloud storage and analytics platforms. Monitor and optimize cloud infrastructure. Collaborate with SAP and enterprise architecture teams. Required Skills AWS cloud services. AWS S3, Glue, Lambda, and Redshift. SAP S/4HANA integration. Python and SQL. ETL/ELT development. Data engineering and cloud architecture. Work Authorization US Citizen /GC Additional Information Remote within the United States. Long-term contract. Expected start: January 2027.",
       "remote": false,
-      "raw_id": "https://www.linkedin.com/jobs/view/business-intelligence-specialist-at-qualus-4493437951",
+      "raw_id": "https://www.linkedin.com/jobs/view/aws-data-engineer-sap-s-4hana-integration-at-teceze-usa-4494933459",
       "extra": {},
       "matched_groups": [
         "data"
       ],
       "preferred_location": false,
-      "required_years": 3,
+      "required_years": 0,
       "salary_min": null,
       "salary_max": null,
       "tech_tags": [
-        "power bi",
-        "sql"
+        "redshift",
+        "python",
+        "sql",
+        "aws"
       ],
-      "score": 30,
+      "score": 40,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Experis",
+      "title": "Data Engineer",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-experis-4494941177",
+      "posted_at": "2026-11-25T00:00:00+00:00",
+      "description": "Our client is building AI assistants, and they’re seeking a Data Engineer to join their team. As a Data Engineer, you will be part of the Data Engineering organization supporting AI assistant enablement. The ideal candidate will have hands-on AWS Glue experience, strong PostgreSQL and SQL performance skills, and the ability to transform normalized application data into AI-ready datasets that answer real business questions with accuracy and consistency. Job Title: Data Engineer Location: San Jose, California (Onsite) Pay Range: 45-50 W2 What's the Job? Design, build, and maintain data pipelines that transform raw application data into clean, structured, AI-ready datasets. Develop and operate AWS Glue jobs for extraction, transformation, and loading. Model and document relationships between entities (for example Customer to Orders) so data can be correctly joined, aggregated, and queried. Build curated datasets and views that allow the AI assistant to answer analytical questions reliably (for example orders by country, top customers, trends over time). Design and optimize PostgreSQL schemas, queries, and indexes for analytical and assistant-driven workloads. What's Needed? Hands-on experience with AWS Glue jobs (must have). Strong hands-on experience with PostgreSQL (must have), including advanced SQL, joins, aggregations, and performance tuning. Hands-on experience preparing and transforming application data for AI/ML or analytics use cases (AI-ready data). Strong understanding of data modeling and entity relationships, including identifying correlations and keys across separate entities. Experience building and maintaining ETL/ELT pipelines in production. What's in it for me? Work on AI assistant data foundations where data quality directly impacts assistant accuracy and consistency. Own pipelines and data models end-to-end, from transformation to AI-ready datasets and views. Collaborate closely with AI engineers to understand what the assistant needs and how it will be consumed. Build trusted data through quality checks, validation rules, and monitoring. Contribute business context to data using metadata, naming, descriptions, and a semantic layer. Upon Completion Of Waiting Period Consultants Are Eligible For Medical and Prescription Drug Plans Dental Plan Vision Plan Health Savings Account Health Flexible Spending Account Dependent Care Flexible Spending Account Supplemental Life Insurance Short Term and Long Term Disability Insurance Business Travel Insurance 401(k), Plus Match Weekly Pay If this is a role that interests you and you'd like to learn more, click apply now and a recruiter will be in touch with you to discuss this great opportunity. We look forward to speaking with you! About ManpowerGroup, Parent Company of: Manpower, Experis, Talent Solutions, and Jefferson Wells. ManpowerGroup® (NYSE: MAN), the leading global workforce solutions company, helps organizations transform in a fast-changing world of work by sourcing, assessing, developing, and managing the talent that enables them to win. We develop innovative solutions for hundreds of thousands of organizations every year, providing them with skilled talent while finding meaningful, sustainable employment for millions of people across a wide range of industries and skills. Our expert family of brands – Manpower, Experis, Talent Solutions, and Jefferson Wells – creates substantial value for candidates and clients across more than 75 countries and territories and has done so for over 70 years. We are recognized consistently for our diversity - as a best place to work for Women, Inclusion, Equality and Disability and in 2023 ManpowerGroup was named one of the World's Most Ethical Companies for the 14th year - all confirming our position as the brand of choice for in-demand talent.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-experis-4494941177",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": 45000,
+      "salary_max": 50000,
+      "tech_tags": [
+        "sql",
+        "aws"
+      ],
+      "score": 35,
       "directness": 35
     }
   ]

@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-11-30T18:03:04.709243+00:00",
+  "count": 3,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "Hartford HealthCare",
+      "title": "Data Engineer / ITS Data Governance",
+      "location": "Farmington, CT",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-its-data-governance-at-hartford-healthcare-4479510292",
+      "posted_at": "2026-11-27T00:00:00+00:00",
+      "description": "Location Detail: 9 Farm Springs Rd Farmington (10566) Work where every moment matters. Every day, more than 40,000 Hartford HealthCare colleagues come to work with one thing in common: Pride in what we do, knowing every moment matters here. We invite you to become part of Connecticut’s most comprehensive healthcare network. The creation of the HHC System Support Office recognizes the work of a large and growing group of employees whose responsibilities are continually evolving so that we and our departments now work on behalf of the system as a whole, rather than a single member organization. With the creation of our new umbrella organization we now have our own identity with a unique payroll, benefits, performance management system, service recognition programs and other common practices across the system. Position Summary As a Data Engineer, you will design, build, deploy, and support enterprise data solutions that capture, integrate, transform, govern, and make data available for analytics, AI/ML, generative AI, operational reporting, research, and other enterprise use cases. The Data Engineer will help architect, implement, and operate robust, scalable data infrastructure across on-premises and cloud environments, with a primary focus on Hartford HealthCare's enterprise data and digital platform (H2D2). This role will also provide dedicated engineering support to the enterprise Data Governance program by implementing data-quality controls, master data management (MDM), reference data management (RDM), metadata, lineage, and governance requirements as reusable capabilities within the H2D2 data fabric. Position Responsibilities Key Areas of Responsibility Design, develop, test, deploy, and operate automated, scalable data pipelines and reusable ingestion frameworks for batch, streaming, and near-real-time workloads. Implement incremental ingestion, transformation, orchestration, observability, error handling, and recovery patterns. Monitor and troubleshoot pipeline performance and reliability, resolve bottlenecks, and automate controls that protect the quality, security, integrity, availability, and maintainability of HHC data solutions. Provide data-engineering support for the enterprise Data Governance program. Build and maintain automated data-quality rules, profiling, validation, reconciliation, exception management, and monitoring capabilities; publish measurable data-quality results; and partner with data owners and stewards to investigate root causes and remediate defects at the appropriate source or transformation layer. Engineer and support master data management (MDM) and reference data management (RDM) capabilities, including source integration, matching and survivorship logic, hierarchy and crosswalk management, reference-code synchronization, data-standard enforcement, and distribution of trusted master and reference data to downstream consumers. Partner with data architects, the Data Governance Office, interoperability, analytics, research, security, and other data-engineering teams to embed governance into the H2D2 fabric. Implement metadata capture, business and technical lineage, classification, ownership and stewardship attributes, access and retention controls, and policy-as-code or reusable control patterns across Bronze/Raw, Silver/Curated, and Gold/Governed data layers. Create and maintain technical documentation, including source-to-target mappings, data dictionaries, logical and physical models, lineage, interface specifications, data-quality rules, operating procedures, runbooks, and support documentation. Ensure metadata and documentation remain synchronized with deployed solutions. Contribute to software engineering, data engineering, data architecture, DevSecOps, and governance standards across the team and broader organization. Participate in design and code reviews, promote reusable patterns and automated testing, and support a culture of accountability, continuous improvement, innovation, and responsible data use. Working Relationships This Job Reports To (Job Title): Director Data Engineering and Architecture. Qualifications Education Minimum: bachelor’s degree in computer science, engineering, mathematics, or related quantitative field Preferred: Master’s degree in healthcare administration, computer sciences or related field Experience Minimum: 2+ years of hands-on experience in data software development including applications running on premise and/or cloud environments (GCP, AWS or Azure) Experience implementing automated data-quality profiling, validation, reconciliation, monitoring, and exception-management controls. Working knowledge of data governance concepts, including metadata management, technical lineage, data classification, stewardship, and policy enforcement. Experience integrating governance controls into cloud data pipelines, lakehouse architectures, or enterprise data platforms. 2+ years of experience in data software development that includes building data and digital platforms for batch or streaming ingestion, processing the data for analytics, and storing the data in various stages Extensive experience multiple programming languages (Python, C/C++, SQL etc.) 2+ Years experience in ETL design and data modeling implementation, and maintenance. Proactive and self-motivated with a passion for continuous learning and staying updated with best practices, new features, and emerging technologies. 2+ years of Experience with specialized data architecture (e.g., data lake, lake house, data fabric, data mesh) Preferred: 3+ years of experience working with Cloud native development. GCP preferred. Experience with enterprise MDM and RDM platforms, including matching, survivorship, hierarchy, crosswalk, and reference-code management. Experience with metadata catalog, lineage, or data-quality platforms; Informatica CDGC, Cloud Data Quality, or MDM experience is preferred. Healthcare data experience involving Epic, FHIR, HL7, OMOP, clinical terminology, or other governed clinical and research data standards. 3+ years of experience in data software development that includes building data and digital platforms Understanding of FHIR and other Health Level 7 (HL7) communication standards and clinical documentation architecture. 3+ years of Experience with specialized data architecture Knowledge, Skills And Ability Requirements time and project management skills; demonstrated skills in verbal and written expression of ideas; in person and virtual presentation skills; good command and understanding of data engineering and architecture concepts. We take great care of careers. With locations around the state, Hartford HealthCare offers exciting opportunities for career development and growth. Here, you are part of an organization on the cutting edge – helping to bring new technologies, breakthrough treatments and community education to countless men, women and children. We know that a thriving organization starts with thriving employees-- we provide a competitive benefits program designed to ensure work/life balance. Every moment matters. And this is your moment.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-its-data-governance-at-hartford-healthcare-4479510292",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "informatica",
+        "python",
+        "sql",
+        "aws",
+        "azure",
+        "gcp"
+      ],
+      "score": 50,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Teceze USA",
+      "title": "AWS Data Engineer - SAP S/4HANA Integration",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/aws-data-engineer-sap-s-4hana-integration-at-teceze-usa-4494933459",
+      "posted_at": "2026-11-25T00:00:00+00:00",
+      "description": "Job Title: AWS Data Engineer – SAP S/4HANA Integration Location: United States Workplace Type: Remote Employment Type: Contract Experience Level: Mid-Senior Level Duration: Long-term Expected Start Date: January 2027 Job Description We are looking for an experienced AWS Data Engineer / Cloud Engineer with expertise in AWS cloud technologies and SAP S/4HANA integration. Key Responsibilities Design and develop cloud-based data engineering solutions. Build and maintain ETL/ELT pipelines. Integrate SAP S/4HANA data with AWS services. Develop scalable data processing solutions. Work with cloud storage and analytics platforms. Monitor and optimize cloud infrastructure. Collaborate with SAP and enterprise architecture teams. Required Skills AWS cloud services. AWS S3, Glue, Lambda, and Redshift. SAP S/4HANA integration. Python and SQL. ETL/ELT development. Data engineering and cloud architecture. Work Authorization US Citizen /GC Additional Information Remote within the United States. Long-term contract. Expected start: January 2027.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/aws-data-engineer-sap-s-4hana-integration-at-teceze-usa-4494933459",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "redshift",
+        "python",
+        "sql",
+        "aws"
+      ],
+      "score": 40,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Experis",
+      "title": "Data Engineer",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-experis-4494941177",
+      "posted_at": "2026-11-25T00:00:00+00:00",
+      "description": "Our client is building AI assistants, and they’re seeking a Data Engineer to join their team. As a Data Engineer, you will be part of the Data Engineering organization supporting AI assistant enablement. The ideal candidate will have hands-on AWS Glue experience, strong PostgreSQL and SQL performance skills, and the ability to transform normalized application data into AI-ready datasets that answer real business questions with accuracy and consistency. Job Title: Data Engineer Location: San Jose, California (Onsite) Pay Range: 45-50 W2 What's the Job? Design, build, and maintain data pipelines that transform raw application data into clean, structured, AI-ready datasets. Develop and operate AWS Glue jobs for extraction, transformation, and loading. Model and document relationships between entities (for example Customer to Orders) so data can be correctly joined, aggregated, and queried. Build curated datasets and views that allow the AI assistant to answer analytical questions reliably (for example orders by country, top customers, trends over time). Design and optimize PostgreSQL schemas, queries, and indexes for analytical and assistant-driven workloads. What's Needed? Hands-on experience with AWS Glue jobs (must have). Strong hands-on experience with PostgreSQL (must have), including advanced SQL, joins, aggregations, and performance tuning. Hands-on experience preparing and transforming application data for AI/ML or analytics use cases (AI-ready data). Strong understanding of data modeling and entity relationships, including identifying correlations and keys across separate entities. Experience building and maintaining ETL/ELT pipelines in production. What's in it for me? Work on AI assistant data foundations where data quality directly impacts assistant accuracy and consistency. Own pipelines and data models end-to-end, from transformation to AI-ready datasets and views. Collaborate closely with AI engineers to understand what the assistant needs and how it will be consumed. Build trusted data through quality checks, validation rules, and monitoring. Contribute business context to data using metadata, naming, descriptions, and a semantic layer. Upon Completion Of Waiting Period Consultants Are Eligible For Medical and Prescription Drug Plans Dental Plan Vision Plan Health Savings Account Health Flexible Spending Account Dependent Care Flexible Spending Account Supplemental Life Insurance Short Term and Long Term Disability Insurance Business Travel Insurance 401(k), Plus Match Weekly Pay If this is a role that interests you and you'd like to learn more, click apply now and a recruiter will be in touch with you to discuss this great opportunity. We look forward to speaking with you! About ManpowerGroup, Parent Company of: Manpower, Experis, Talent Solutions, and Jefferson Wells. ManpowerGroup® (NYSE: MAN), the leading global workforce solutions company, helps organizations transform in a fast-changing world of work by sourcing, assessing, developing, and managing the talent that enables them to win. We develop innovative solutions for hundreds of thousands of organizations every year, providing them with skilled talent while finding meaningful, sustainable employment for millions of people across a wide range of industries and skills. Our expert family of brands – Manpower, Experis, Talent Solutions, and Jefferson Wells – creates substantial value for candidates and clients across more than 75 countries and territories and has done so for over 70 years. We are recognized consistently for our diversity - as a best place to work for Women, Inclusion, Equality and Disability and in 2023 ManpowerGroup was named one of the World's Most Ethical Companies for the 14th year - all confirming our position as the brand of choice for in-demand talent.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-experis-4494941177",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": 45000,
+      "salary_max": 50000,
+      "tech_tags": [
+        "sql",
+        "aws"
+      ],
+      "score": 35,
+      "directness": 35
+    }
+  ]
+}
