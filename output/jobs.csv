@@ -1,4 +1,3 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
-50,35,2026-11-27T00:00:00+00:00,linkedin,Hartford HealthCare,Data Engineer / ITS Data Governance,"Farmington, CT",https://www.linkedin.com/jobs/view/data-engineer-its-data-governance-at-hartford-healthcare-4479510292,,,3,"informatica,python,sql,aws,azure,gcp",data,False,
-40,35,2026-11-25T00:00:00+00:00,linkedin,Teceze USA,AWS Data Engineer - SAP S/4HANA Integration,United States,https://www.linkedin.com/jobs/view/aws-data-engineer-sap-s-4hana-integration-at-teceze-usa-4494933459,,,0,"redshift,python,sql,aws",data,False,
-35,35,2026-11-25T00:00:00+00:00,linkedin,Experis,Data Engineer,"San Jose, CA",https://www.linkedin.com/jobs/view/data-engineer-at-experis-4494941177,45000,50000,0,"sql,aws",data,False,
+60,35,2026-11-30T00:00:00+00:00,linkedin,JSR Tech Consulting,Cloud Data Engineer (AWS),United States,https://www.linkedin.com/jobs/view/cloud-data-engineer-aws-at-jsr-tech-consulting-4496218237,65000,75000,3,"redshift,python,sql,aws",data,False,
+35,35,2026-11-27T00:00:00+00:00,linkedin,Talent Glider,Data Engineer,United States,https://www.linkedin.com/jobs/view/data-engineer-at-talent-glider-4486918004,,,0,"python,sql,aws,azure,gcp",data,False,

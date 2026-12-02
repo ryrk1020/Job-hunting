@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-02T00:56:20.289964+00:00",
+  "count": 2,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "JSR Tech Consulting",
+      "title": "Cloud Data Engineer (AWS)",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/cloud-data-engineer-aws-at-jsr-tech-consulting-4496218237",
+      "posted_at": "2026-11-30T00:00:00+00:00",
+      "description": "Cloud Data Engineer (AWS) About the Role Contract to hire position with a major investment firm Design, build, test, and operate enterprise-grade data pipelines that bring application-sourced attributes into a governed business domain Transform source system data into certified enterprise data products used across analytics, reporting, operations, digital experiences, and AI solutions Partner with architects, domain leads, governance teams, and application owners Position Details Location: Remote (must be located in the United States) Work Hours: EST business hours Employment Type: Contract to hire Core Stack: Python, AWS (Glue, Step Functions, Athena), SQL Pay $65 - $75 per hour depending on experience W2 only, no C2C Key Responsibilities Design end-to-end ETL/ELT architectures covering ingestion, transformation, validation, publication, monitoring, and operational support Analyze and profile source application data and map attributes to enterprise business domains Create source-to-target mappings, transformation rules, canonical models, and data contracts Build batch, incremental, streaming, API-based, file-based, and event-driven integration patterns Publish governed data products to enterprise data and analytics platforms Support certification of datasets as Authoritative Data Sources (ADS) Implement automated data quality controls, including completeness, validity, consistency, timeliness, reconciliation, and exception management Establish monitoring, alerting, restart/recovery, and auditability for production pipelines Ensure compliance with enterprise security, privacy, retention, and governance standards Produce technical designs, lineage documentation, data dictionaries, runbooks, and certification artifacts Required Qualifications 3+ years of hands-on data engineering, software engineering, or ETL development experience Strong SQL skills and proficiency in Python Experience building ETL/ELT pipelines across multiple enterprise systems Experience integrating relational databases, APIs, event streams, files, and transactional application data Strong understanding of data modeling, including canonical models, dimensional models, reference data, and schema evolution Experience with data quality frameworks, reconciliation controls, lineage, and metadata management Understanding of data governance, data ownership, data stewardship, and authoritative source concepts Experience operating production data pipelines, including monitoring, troubleshooting, performance tuning, and incident response Strong communication skills with technical and business stakeholders Preferred Qualifications AWS services: S3, Lambda, Glue, Step Functions, EventBridge, DMS, Athena, Redshift, CloudWatch Experience with Denodo, data virtualization, enterprise data catalogs, or similar governed data platforms Experience supporting ADS certification, data governance reviews, and lineage documentation Experience in insurance, financial services, wealth management, or other regulated environments Familiarity with event-driven architectures, CDC patterns, and near real-time processing Familiarity with CI/CD, infrastructure as code, and automated testing",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/cloud-data-engineer-aws-at-jsr-tech-consulting-4496218237",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": 65000,
+      "salary_max": 75000,
+      "tech_tags": [
+        "redshift",
+        "python",
+        "sql",
+        "aws"
+      ],
+      "score": 60,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Talent Glider",
+      "title": "Data Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-talent-glider-4486918004",
+      "posted_at": "2026-11-27T00:00:00+00:00",
+      "description": "Key Responsibilities Build and maintain data pipelines (ETL/ELT) to ingest data from multiple sources Develop and optimize SQL queries for analytics and reporting use cases Assist in managing and scaling data warehouses and data lakes Perform data validation, cleansing, and quality monitoring Collaborate with Data Analysts, Data Scientists, and Product teams Support cloud-based data solutions on AWS, GCP, or Azure Document data models, pipelines, and technical workflows Troubleshoot and resolve pipeline failures or data discrepancies Follow best practices related to data security, governance, and compliance Required Qualifications Master s degree (required) in Data Science, Computer Science, Information Systems, Engineering, Analytics, or a related field Strong proficiency in SQL (joins, window functions, aggregations) Working knowledge of Python for data processing and automation Understanding of data modeling, ETL concepts, and database design Familiarity with relational databases such as PostgreSQL, MySQL, SQL Server, or Oracle Exposure to at least one cloud platform (AWS, GCP, or Azure) Knowledge of Git or other version control systems Strong analytical thinking and problem-solving skills Excellent written and verbal communication skills",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-talent-glider-4486918004",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "python",
+        "sql",
+        "aws",
+        "azure",
+        "gcp"
+      ],
+      "score": 35,
+      "directness": 35
+    }
+  ]
+}
