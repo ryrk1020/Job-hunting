@@ -1,3 +1,1 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
-60,35,2026-11-30T00:00:00+00:00,linkedin,JSR Tech Consulting,Cloud Data Engineer (AWS),United States,https://www.linkedin.com/jobs/view/cloud-data-engineer-aws-at-jsr-tech-consulting-4496218237,65000,75000,3,"redshift,python,sql,aws",data,False,
-35,35,2026-11-27T00:00:00+00:00,linkedin,Talent Glider,Data Engineer,United States,https://www.linkedin.com/jobs/view/data-engineer-at-talent-glider-4486918004,,,0,"python,sql,aws,azure,gcp",data,False,
