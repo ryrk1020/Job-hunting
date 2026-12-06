@@ -1,7 +1,7 @@
 # Latest Jobs (1)
 
-_Generated 2026-12-05 15:10 UTC_
+_Generated 2026-12-06 15:08 UTC_
 
 | # | Score | Posted | Source | Company | Title | Location | Link |
 |---|-------|--------|--------|---------|-------|----------|------|
-| 1 | 130 | 2026-12-03 | linkedin | MACHINE LEARNING TECHNOLOGIES LLC | Data Engineer | Dallas, TX | [apply](https://www.linkedin.com/jobs/view/data-engineer-at-machine-learning-technologies-llc-4497503040) |
+| 1 | 50 | 2026-12-04 | linkedin | Tata Consultancy Services | Azure Databricks Engineer | Eden Prairie, MN | [apply](https://www.linkedin.com/jobs/view/azure-databricks-engineer-at-tata-consultancy-services-4471961760) |

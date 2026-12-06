@@ -1,29 +1,34 @@
 {
-  "generated_at": "2026-12-05T15:10:01.826092+00:00",
+  "generated_at": "2026-12-06T15:08:51.009826+00:00",
   "count": 1,
   "jobs": [
     {
       "source": "linkedin",
-      "company": "MACHINE LEARNING TECHNOLOGIES LLC",
-      "title": "Data Engineer",
-      "location": "Dallas, TX",
-      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-machine-learning-technologies-llc-4497503040",
-      "posted_at": "2026-12-03T00:00:00+00:00",
-      "description": "Home About Adaptive AI Industries Consulting Jobs Portal Contact Us Home About Adaptive AI Industries Consulting Jobs Portal Contact Us Job Description Job Overview Job ID: J57488 Job Title: Data Engineer Location: Dallas, TX Duration: 10 Months + Extension Domain Exposure: Retail Client: To Be Discussed Later Employment Type: W-2, 1099, C2C Work Authorization: US Citizen, Green Card, H-1B, OPT-EAD, CPT, Other View All Jobs Similar Jobs Data Engineer - Charlotte, NC DATA ENGINEER - Dallas, TX Senior Data Analyst - New York, NY GCP DevOps &amp; AI/Data Engine... - Alpharetta, GA Data Engineer - Savannah, GA Job Title: Data Engineer Location: Dallas, TX Duration: 10 Months + Extension Bill Rate: $88/hour (C2C) Job Type: W-2, 1099, C2C Client: To Be Discussed Later Work Authorization: US Citizen, Green Card, OPT-EAD, CPT, H-1B, H4-EAD, Other Job Description We are looking for a Data Engineer to design, develop, and maintain scalable data pipelines, data models, and enterprise data solutions that support analytics, reporting, and business decision-making. This position will be a contract and remote . What You’ll Do Design, develop, and maintain robust data pipelines and ETL processes to support the movement, transformation, and storage of data across multiple systems Build and optimize data models, databases, and data warehouse solutions to support business intelligence and analytics initiatives Collaborate with IT, product, analytics, and business stakeholders to gather requirements and deliver effective data solutions Monitor project progress, communicate status updates, and identify technical risks or issues to development leads and stakeholders Implement and enforce data governance, data quality, integrity, and compliance standards Design and support data security controls, including access management, encryption, and data masking Perform data analysis and provide actionable insights to support strategic and operational decision-making Mentor junior data engineers and promote engineering best practices Participate in all stages of the data lifecycle, including requirements gathering, architecture, design, development, testing, deployment, and production support Support continuous improvement initiatives while leveraging modern data technologies and design patterns Apply Now Equal Opportunity Employer We are an equal opportunity employer. All aspects of employment including the decision to hire, promote, discipline, or discharge, will be based on merit, competence, performance, and business needs. We do not discriminate on the basis of race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, national origin, citizenship/ immigration status, veteran status, or any other status protected under federal, state, or local law. Home | About | Adaptive AI | Industries | Consulting | Contact Us © 2004-2026, Machine Learning Technologies LLC, or its affiliates",
+      "company": "Tata Consultancy Services",
+      "title": "Azure Databricks Engineer",
+      "location": "Eden Prairie, MN",
+      "url": "https://www.linkedin.com/jobs/view/azure-databricks-engineer-at-tata-consultancy-services-4471961760",
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "description": "Job Description seeking a Data Engineer with strong hands-on experience in Azure Cloud, Azure Databricks, PySpark, Azure Data Factory (ADF), Delta Lake, and Unity Catalog. The ideal candidate will be responsible for designing, developing, and optimizing scalable data pipelines and cloud-based data solutions, with expertise in ETL/ELT processing, data modeling, performance tuning, and data governance. The role requires proficiency in Python, SQL, GitHub, and CI/CD practices, along with experience working with large-scale datasets in enterprise environments. This is an individual contributor role that demands strong analytical and problem-solving skills, the ability to work independently, and ownership of end-to-end solution delivery while collaborating effectively with cross-functional teams and business stakeholders. Expertise In Azure Databricks, PySpark, Delta Lake Azure Data Factory (ADF) and ADLS Gen2 Experience Working On Large-scale, Cloud-native Data Platforms (Azure Preferred) Exposure to AI/LLM or agentic frameworks (Databricks AI/ML, Codex, Claude, etc.) Strong experience building REST or GraphQL APIs Experience With Kubernetes (AKS Preferred) For API Deployment Understanding of API security, contracts, error handling, and performance Strong understanding of data governance, security, and CI/CD practicesPrimary skill for the API Role with AI Builder Salary Range: $110,000-$120,000 a year TCS Employee Benefits Summary Discretionary Annual Incentive. Comprehensive Medical Coverage: Medical &amp; Health, Dental &amp; Vision, Disability Planning &amp; Insurance, Pet Insurance Plans. Family Support: Maternal &amp; Parental Leaves. Insurance Options: Auto &amp; Home Insurance, Identity Theft Protection. Convenience &amp; Professional Growth: Commuter Benefits & Certification & amp; Training Reimbursement. Time Off: Vacation, Time Off, Sick Leave &amp; Holidays. Legal &amp; Financial Assistance: Legal Assistance, 401K Plan, Performance Bonus, College Fund, Student Loan Refinancing. Qualifications: BACHELOR OF COMPUTER SCIENCE",
       "remote": false,
-      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-machine-learning-technologies-llc-4497503040",
+      "raw_id": "https://www.linkedin.com/jobs/view/azure-databricks-engineer-at-tata-consultancy-services-4471961760",
       "extra": {},
       "matched_groups": [
         "data"
       ],
-      "preferred_location": true,
+      "preferred_location": false,
       "required_years": 0,
-      "salary_min": null,
-      "salary_max": null,
+      "salary_min": 110000,
+      "salary_max": 120000,
       "tech_tags": [
-        "gcp"
+        "databricks",
+        "spark",
+        "python",
+        "sql",
+        "azure",
+        "kubernetes"
       ],
-      "score": 130,
+      "score": 50,
       "directness": 35
     }
   ]

@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-12-06T15:08:51.012587+00:00",
+  "count": 1,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "Tata Consultancy Services",
+      "title": "Azure Databricks Engineer",
+      "location": "Eden Prairie, MN",
+      "url": "https://www.linkedin.com/jobs/view/azure-databricks-engineer-at-tata-consultancy-services-4471961760",
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "description": "Job Description seeking a Data Engineer with strong hands-on experience in Azure Cloud, Azure Databricks, PySpark, Azure Data Factory (ADF), Delta Lake, and Unity Catalog. The ideal candidate will be responsible for designing, developing, and optimizing scalable data pipelines and cloud-based data solutions, with expertise in ETL/ELT processing, data modeling, performance tuning, and data governance. The role requires proficiency in Python, SQL, GitHub, and CI/CD practices, along with experience working with large-scale datasets in enterprise environments. This is an individual contributor role that demands strong analytical and problem-solving skills, the ability to work independently, and ownership of end-to-end solution delivery while collaborating effectively with cross-functional teams and business stakeholders. Expertise In Azure Databricks, PySpark, Delta Lake Azure Data Factory (ADF) and ADLS Gen2 Experience Working On Large-scale, Cloud-native Data Platforms (Azure Preferred) Exposure to AI/LLM or agentic frameworks (Databricks AI/ML, Codex, Claude, etc.) Strong experience building REST or GraphQL APIs Experience With Kubernetes (AKS Preferred) For API Deployment Understanding of API security, contracts, error handling, and performance Strong understanding of data governance, security, and CI/CD practicesPrimary skill for the API Role with AI Builder Salary Range: $110,000-$120,000 a year TCS Employee Benefits Summary Discretionary Annual Incentive. Comprehensive Medical Coverage: Medical &amp; Health, Dental &amp; Vision, Disability Planning &amp; Insurance, Pet Insurance Plans. Family Support: Maternal &amp; Parental Leaves. Insurance Options: Auto &amp; Home Insurance, Identity Theft Protection. Convenience &amp; Professional Growth: Commuter Benefits & Certification & amp; Training Reimbursement. Time Off: Vacation, Time Off, Sick Leave &amp; Holidays. Legal &amp; Financial Assistance: Legal Assistance, 401K Plan, Performance Bonus, College Fund, Student Loan Refinancing. Qualifications: BACHELOR OF COMPUTER SCIENCE",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/azure-databricks-engineer-at-tata-consultancy-services-4471961760",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": 110000,
+      "salary_max": 120000,
+      "tech_tags": [
+        "databricks",
+        "spark",
+        "python",
+        "sql",
+        "azure",
+        "kubernetes"
+      ],
+      "score": 50,
+      "directness": 35
+    }
+  ]
+}

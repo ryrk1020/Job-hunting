@@ -1,2 +1,2 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
-130,35,2026-12-03T00:00:00+00:00,linkedin,MACHINE LEARNING TECHNOLOGIES LLC,Data Engineer,"Dallas, TX",https://www.linkedin.com/jobs/view/data-engineer-at-machine-learning-technologies-llc-4497503040,,,0,gcp,data,True,
+50,35,2026-12-04T00:00:00+00:00,linkedin,Tata Consultancy Services,Azure Databricks Engineer,"Eden Prairie, MN",https://www.linkedin.com/jobs/view/azure-databricks-engineer-at-tata-consultancy-services-4471961760,110000,120000,0,"databricks,spark,python,sql,azure,kubernetes",data,False,
