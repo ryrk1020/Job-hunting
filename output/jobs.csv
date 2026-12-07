@@ -1,2 +1,6 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
-50,35,2026-12-04T00:00:00+00:00,linkedin,Tata Consultancy Services,Azure Databricks Engineer,"Eden Prairie, MN",https://www.linkedin.com/jobs/view/azure-databricks-engineer-at-tata-consultancy-services-4471961760,110000,120000,0,"databricks,spark,python,sql,azure,kubernetes",data,False,
+135,35,2026-12-05T00:00:00+00:00,linkedin,Children's Health,"Analytics Engineer II (Microsoft Fabric, Epic Cogito, Power BI)","Dallas, TX",https://www.linkedin.com/jobs/view/analytics-engineer-ii-microsoft-fabric-epic-cogito-power-bi-at-children-s-health-4482144377,,,3,"snowflake,databricks,dbt,tableau,power bi,sql",data,True,
+110,35,2026-12-07T00:00:00+00:00,linkedin,Infosys,ML Engineer Analytics,"Richardson, TX",https://www.linkedin.com/jobs/view/ml-engineer-analytics-at-infosys-4496498321,,,0,python,data,True,
+75,55,2026-12-06T14:40:06+00:00,remoteok,CFRA Research,"Data Scientist, Equity Research",Asia,https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676,,,3,"python,sql,aws",data,False,
+65,35,2026-12-02T00:00:00+00:00,linkedin,Yami,Big Data Engineer,"Brea, CA",https://www.linkedin.com/jobs/view/big-data-engineer-at-yami-4496976625,70000,100000,2,"spark,hadoop,python,aws",data,False,
+40,35,2026-12-01T00:00:00+00:00,linkedin,PayPal,Data Scientist,"Austin, TX",https://www.linkedin.com/jobs/view/data-scientist-at-paypal-4497225764,106000,157300,1,,data,False,
