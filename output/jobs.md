@@ -1,11 +1,11 @@
 # Latest Jobs (5)
 
-_Generated 2026-12-07 18:07 UTC_
+_Generated 2026-12-08 17:39 UTC_
 
 | # | Score | Posted | Source | Company | Title | Location | Link |
 |---|-------|--------|--------|---------|-------|----------|------|
-| 1 | 135 | 2026-12-05 | linkedin | Children's Health | Analytics Engineer II (Microsoft Fabric, Epic Cogito, Power BI) | Dallas, TX | [apply](https://www.linkedin.com/jobs/view/analytics-engineer-ii-microsoft-fabric-epic-cogito-power-bi-at-children-s-health-4482144377) |
-| 2 | 110 | 2026-12-07 | linkedin | Infosys | ML Engineer Analytics | Richardson, TX | [apply](https://www.linkedin.com/jobs/view/ml-engineer-analytics-at-infosys-4496498321) |
-| 3 | 75 | 2026-12-06 | remoteok | CFRA Research | Data Scientist, Equity Research | Asia | [apply](https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676) |
-| 4 | 65 | 2026-12-02 | linkedin | Yami | Big Data Engineer | Brea, CA | [apply](https://www.linkedin.com/jobs/view/big-data-engineer-at-yami-4496976625) |
-| 5 | 40 | 2026-12-01 | linkedin | PayPal | Data Scientist | Austin, TX | [apply](https://www.linkedin.com/jobs/view/data-scientist-at-paypal-4497225764) |
+| 1 | 105 | 2026-12-08 | linkedin | Amazon Web Services (AWS) | Data Engineer II, AWS Analytics Engineering | Seattle, WA | [apply](https://www.linkedin.com/jobs/view/data-engineer-ii-aws-analytics-engineering-at-amazon-web-services-aws-4491541919) |
+| 2 | 80 | 2026-12-08 | linkedin | TalentHop | Data &amp; Analytics Engineer | United States | [apply](https://www.linkedin.com/jobs/view/data-analytics-engineer-at-talenthop-4496898810) |
+| 3 | 75 | 2026-12-04 | linkedin | Amazon | Data Engineer II | Austin, TX | [apply](https://www.linkedin.com/jobs/view/data-engineer-ii-at-amazon-4498585451) |
+| 4 | 70 | 2026-12-07 | linkedin | Crewlia | Data Engineer (Remote) | United States | [apply](https://www.linkedin.com/jobs/view/data-engineer-remote-at-crewlia-4499264840) |
+| 5 | 40 | 2026-12-02 | linkedin | Career Soft Solutions Inc | Data Engineer | Minneapolis, MN | [apply](https://www.linkedin.com/jobs/view/data-engineer-at-career-soft-solutions-inc-4495431156) |
