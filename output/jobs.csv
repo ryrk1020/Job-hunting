@@ -1,6 +1,4 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
-105,35,2026-12-08T00:00:00+00:00,linkedin,Amazon Web Services (AWS),"Data Engineer II, AWS Analytics Engineering","Seattle, WA",https://www.linkedin.com/jobs/view/data-engineer-ii-aws-analytics-engineering-at-amazon-web-services-aws-4491541919,,,3,"spark,hadoop,redshift,python,sql,aws",data,False,
-80,35,2026-12-08T00:00:00+00:00,linkedin,TalentHop,Data &amp; Analytics Engineer,United States,https://www.linkedin.com/jobs/view/data-analytics-engineer-at-talenthop-4496898810,85000,135000,0,"dbt,redshift,python,sql,aws",data,False,
-75,35,2026-12-04T00:00:00+00:00,linkedin,Amazon,Data Engineer II,"Austin, TX",https://www.linkedin.com/jobs/view/data-engineer-ii-at-amazon-4498585451,,,3,"redshift,sql,aws",data,False,
-70,35,2026-12-07T00:00:00+00:00,linkedin,Crewlia,Data Engineer (Remote),United States,https://www.linkedin.com/jobs/view/data-engineer-remote-at-crewlia-4499264840,,,0,"spark,python,sql,aws",data,False,
-40,35,2026-12-02T00:00:00+00:00,linkedin,Career Soft Solutions Inc,Data Engineer,"Minneapolis, MN",https://www.linkedin.com/jobs/view/data-engineer-at-career-soft-solutions-inc-4495431156,,,0,"snowflake,databricks",data,False,
+95,35,2026-12-07T00:00:00+00:00,linkedin,NeerInfo Solutions,Snowflake Developer,"Richardson, TX",https://www.linkedin.com/jobs/view/snowflake-developer-at-neerinfo-solutions-4499437160,,,0,"snowflake,python,sql,azure",data,True,
+90,100,2026-12-08T20:58:56+00:00,greenhouse,coinbase,Data Analytics Engineer,Remote - USA,https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396,,,1,"snowflake,databricks,airflow,dbt,tableau,python,sql",data,False,
+40,35,2026-12-04T00:00:00+00:00,linkedin,TikTok,"Data Engineer, E-Commerce","Seattle, WA",https://www.linkedin.com/jobs/view/data-engineer-e-commerce-at-tiktok-4497554481,,,0,"spark,kafka,hadoop,sql",data,False,

@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-09T19:56:34.247474+00:00",
+  "count": 3,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "NeerInfo Solutions",
+      "title": "Snowflake Developer",
+      "location": "Richardson, TX",
+      "url": "https://www.linkedin.com/jobs/view/snowflake-developer-at-neerinfo-solutions-4499437160",
+      "posted_at": "2026-12-07T00:00:00+00:00",
+      "description": "Required Skill and Experience • Extensive years of hands-on Snowflake experience. • Work directly with utility business and technology teams to understand operational challenges and translate them into practical Snowflake solutions. • Support discovery workshops, rapid prototypes, proofs of value, and production implementation. • Connect business priorities with engineering execution across customer service, energy procurement, safety, risk, and operational performance use cases. • Snowflake Engineering and Data Development • Design and build scalable data pipelines, data products, analytics datasets, and applications on the Snowflake Data Cloud. • Develop advanced SQL, Snowpark, Python, stored procedures, user-defined functions, and reusable engineering components. • Build raw, staging, curated, semantic, and consumption-ready data layers using dimensional, Data Vault, or data-product patterns. • Implement automated data quality, reconciliation, lineage, metadata, observability, and audit controls. • Apply RBAC, masking policies, row access policies, secure views, and least-privilege practices. • Tune SQL, warehouse sizing, clustering, caching, storage, and workload patterns for reliable performance. • Build monitoring, alerting, incident diagnostics, root-cause analysis, and production support playbooks. • Partner with architects, product owners, engineers, analysts, security teams, and client stakeholders. • Experience with Azure Data Factory, ADLS Gen2, Key Vault, Event Hubs, and Azure DevOps or GitHub. • Ability to work in an ambiguous customer environment and deliver demonstrable business outcomes.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/snowflake-developer-at-neerinfo-solutions-4499437160",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "python",
+        "sql",
+        "azure"
+      ],
+      "score": 95,
+      "directness": 35
+    },
+    {
+      "source": "greenhouse",
+      "company": "coinbase",
+      "title": "Data Analytics Engineer",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
+      "posted_at": "2026-12-08T20:58:56+00:00",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt; &lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Join the Governance &amp;amp; Analytics team within IT as a Data Analytics Engineer and help build the governed data layer that EE &amp;amp; IT leadership uses to make decisions. The team ingests source data, models it into tested and version-controlled Snowflake tables, and exposes it through BI tools so every number in a leadership forum can be traced, tested, and trusted. You&#39;ll build and maintain the pipelines and models behind those numbers for assigned business domains.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Build and maintain ETL/ELT pipelines in dbt and Airflow that load source system data into Snowflake with tested, reliable, and timely delivery.&lt;/li&gt; &lt;li&gt;Design modular, reusable data models (star and snowflake schemas) for assigned business domains that serve as the single source of truth for downstream teams.&lt;/li&gt; &lt;li&gt;Strengthen data quality by writing tests, monitoring checks, and documentation, and by resolving pipeline failures and data issues at their source.&lt;/li&gt; &lt;li&gt;Partner with Engineering, Product, and analyst stakeholders to identify data gaps, clarify requirements, and deliver data products that support ad hoc analysis and business metrics.&lt;/li&gt; &lt;li&gt;Support dashboards and visualization layers in tools like Hex, Looker, or Tableau by preparing and validating the datasets behind them.&lt;/li&gt; &lt;li&gt;Develop reusable Python scripts and internal tooling that automate recurring data work and reduce time to insight for other teams.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;1+ years of experience in data engineering, analytics engineering, or a similar role building and maintaining production data pipelines.&lt;/li&gt; &lt;li&gt;Working proficiency in SQL for complex transformations and query optimization, and in Python for scripting and automation.&lt;/li&gt; &lt;li&gt;Hands-on experience with dbt or Airflow, and with a cloud data warehouse such as Snowflake or Databricks.&lt;/li&gt; &lt;li&gt;Familiarity with data modeling patterns (star and snowflake schemas) and with version-controlled workflows in GitHub, including pull requests and CI/CD.&lt;/li&gt; &lt;li&gt;Demonstrated ability to document source system data flows and turn undocumented team knowledge into maintained written documentation.&lt;/li&gt; &lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;Job ID: P79048&lt;/p&gt; &lt;p&gt;#LI-Remote&lt;/p&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;strong&gt;Pay Transparency Notice:&lt;/strong&gt;&lt;strong&gt;&lt;em&gt; &lt;/em&gt;&lt;/strong&gt;Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).&amp;nbsp;&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;Annual base salary range (excluding equity and bonus):&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$117,385&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$138,100 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;ul&gt; &lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;strong&gt;&lt;em&gt;Application Limit: &lt;/em&gt;&lt;/strong&gt;Candidates may submit a maximum of 3 applications within a 6-month period.&lt;/li&gt; &lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Equal Opportunity Employer: &lt;/strong&gt;Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt; &lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;US Applicants: &lt;/strong&gt;View&lt;a href=&quot;https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf&quot;&gt; Employee Rights&lt;/a&gt;,&lt;a href=&quot;https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf&quot;&gt; Know Your Rights&lt;/a&gt;, and&lt;a href=&quot;https://static-assets.coinbase.com/e-verify.pdf&quot;&gt; E-Verify&lt;/a&gt; Notice of Participation.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt; &lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Accommodations: &lt;/strong&gt;If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com.&amp;nbsp;Need screen reading technology?&lt;a href=&quot;https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn&quot;&gt; Click here&lt;/a&gt; to download a free compatible screen reader and view the&lt;a href=&quot;http://www.chromevox.com/tutorial/&quot;&gt;&lt;strong&gt; &lt;/strong&gt;tutorial&lt;/a&gt;.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt; &lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Data Privacy &amp;amp; Arbitration: &lt;/strong&gt;By submitting your application, you agree to our&lt;a href=&quot;https://www.coinbase.com/legal/applicant_privacy_notice&quot;&gt; Candidate Privacy Notice&lt;/a&gt;. US applicants: By submitting your application, you agree to&lt;a href=&quot;https://www.coinbase.com/legal/application-arbitration-agreement&quot;&gt; Arbitration of Disputes&lt;/a&gt;.&lt;br&gt;&lt;/em&gt;&lt;/span&gt;&lt;/li&gt; &lt;/ul&gt; &lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;",
+      "remote": false,
+      "raw_id": "8447396",
+      "extra": {
+        "departments": [
+          "Enterprise Applications"
+        ],
+        "metadata": [
+          {
+            "id": 166433,
+            "name": "Team",
+            "value": "Platform",
+            "value_type": "single_select"
+          },
+          {
+            "id": 11090754,
+            "name": "HM Employee ID (WD)",
+            "value": "206383",
+            "value_type": "short_text"
+          },
+          {
+            "id": 3174030,
+            "name": "Careersite Department (for job postings)",
+            "value": "Enterprise Applications",
+            "value_type": "single_select"
+          },
+          {
+            "id": 13234829,
+            "name": "mule_sourcers_counter_custom",
+            "value": "0.0",
+            "value_type": "number"
+          },
+          {
+            "id": 13234830,
+            "name": "mule_recruiters_counter_custom",
+            "value": "0.0",
+            "value_type": "number"
+          }
+        ]
+      },
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 1,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "airflow",
+        "dbt",
+        "tableau",
+        "python",
+        "sql"
+      ],
+      "score": 90,
+      "directness": 100
+    },
+    {
+      "source": "linkedin",
+      "company": "TikTok",
+      "title": "Data Engineer, E-Commerce",
+      "location": "Seattle, WA",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-e-commerce-at-tiktok-4497554481",
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "description": "Responsibilities As a data engineer in the Data Platform E-Commerce team, you will have the opportunity to build, optimize and grow one of the largest data platforms in the world. You'll have the opportunity to gain hands-on experience on all kinds of systems in the data platform ecosystem. Your work will have a direct and huge impact on the company's core products as well as hundreds of millions of users. Responsibilities - What You'll Do • Design and build data transformations efficiently and reliably for different purposes (e.g. reporting, growth analysis, multi-dimensional analysis); • Design and implement reliable, scalable, robust and extensible big data systems that support core products and business; • Establish solid design and best engineering practice for engineers as well as non-technical people. Qualifications Minimum Qualifications: • BS or MS degree in Computer Science or related technical field or equivalent practical experience; • Experience in the Big Data technologies(Hadoop, M/R, Hive, Spark, Metastore, Presto, Flume, Kafka, ClickHouse, Flink etc.); • Experience with performing data analysis, data ingestion and data integration; • Experience with ETL(Extraction, Transformation &amp; Loading) and architecting data systems; • Experience with schema design, data modeling and SQL queries; • Passionate and self-motivated about technologies in the Big Data area. About TikTok TikTok is the leading destination for short-form mobile video. At TikTok, our mission is to inspire creativity and bring joy. TikTok's global headquarters are in Los Angeles and Singapore, and we also have offices in New York City, London, Dublin, Paris, Berlin, Dubai, Jakarta, Seoul, and Tokyo.​ Why Join Us Inspiring creativity is at the core of TikTok's mission. Our innovative product is built to help people authentically express themselves, discover and connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and bring joy - a mission we work towards every day.​ We strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company. Every challenge is an opportunity to learn and innovate as one team. We're resilient and embrace challenges as they come. By constantly iterating and fostering an \"Always Day 1\" mindset, we achieve meaningful breakthroughs for ourselves, our company, and our users. When we create and grow together, the possibilities are limitless. Join us.​ ​ Diversity &amp; Inclusion​ TikTok is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At TikTok, our mission is to inspire creativity and bring joy. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.​ TikTok Accommodation TikTok is committed to providing reasonable accommodations in our recruitment processes for candidates with disabilities, pregnancy, sincerely held religious beliefs or other reasons protected by applicable laws. If you need assistance or a reasonable accommodation, please reach out to us at https://tinyurl.com/RA-request​ Job Information 【For Pay Transparency】Compensation Description (Annually) The base salary range for this position in the selected city is $153900 - $300960 annually.​ Compensation may vary outside of this range depending on a number of factors, including a candidate’s qualifications, skills, competencies and experience, and location. Base pay is one part of the Total Package that is provided to compensate and recognize employees for their work, and this role may be eligible for additional discretionary bonuses/incentives, and restricted stock units.​ Benefits may vary depending on the nature of employment and the country work location. Employees have day one access to medical, dental, and vision insurance, a 401(k) savings plan with company match, paid parental leave, short-term and long-term disability coverage, life insurance, wellbeing benefits, among others. Employees also receive 10 paid holidays per year, 10 paid sick days per year and 17 days of Paid Personal Time (prorated upon hire with increasing accruals by tenure).​ The Company reserves the right to modify or change these benefits programs at any time, with or without notice.​ For Los Angeles County (unincorporated) Candidates:​ Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and negative relationship on the following job duties, potentially resulting in the withdrawal of the conditional offer of employment:​ 1. Interacting and occasionally having unsupervised contact with internal/external clients and/or colleagues;​ 2. Appropriately handling and managing confidential information including proprietary and trade secret information and access to information technology systems; and​ 3. Exercising sound judgment.​",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-e-commerce-at-tiktok-4497554481",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "spark",
+        "kafka",
+        "hadoop",
+        "sql"
+      ],
+      "score": 40,
+      "directness": 35
+    }
+  ]
+}

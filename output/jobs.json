@@ -1,138 +1,123 @@
 {
-  "generated_at": "2026-12-08T17:39:41.997678+00:00",
-  "count": 5,
+  "generated_at": "2026-12-09T19:56:34.244602+00:00",
+  "count": 3,
   "jobs": [
     {
       "source": "linkedin",
-      "company": "Amazon Web Services (AWS)",
-      "title": "Data Engineer II, AWS Analytics Engineering",
-      "location": "Seattle, WA",
-      "url": "https://www.linkedin.com/jobs/view/data-engineer-ii-aws-analytics-engineering-at-amazon-web-services-aws-4491541919",
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "description": "Description The AWS Analytics Engineering (AAE) organization is the analytics backbone of AWS. We build and operate the data platform that powers business decisions across more than 250 AWS services. Every insight surfaced to AWS product leadership, from service adoption trends to revenue drivers, flows through systems our team designs, builds, and maintains. We operate at massive scale, processing petabytes of data daily through thousands of jobs spanning transformations, reporting queries, ingestions, and infrastructure management scripts. Our engineers work directly with source systems to procure data, convert it into structured formats, build large-scale processing pipelines, design analytical data models, and maintain infrastructure with the highest security and compliance standards. We are seeking a Data Engineer II to join our team. You will own data pipelines and analytical models within one or more data domains, improve the quality and accessibility of high-value datasets, and contribute to architectural improvements that support how AWS leaders make decisions. You will partner with service teams across AWS to clarify data requirements, implement data contracts and ingestion flows, and deliver scalable analytical datasets for customers across the organization. The ideal candidate is an experienced data engineer who independently delivers reliable solutions to difficult data problems and seeks direction when broader architectural decisions require it. You have strong SQL, ETL, data modeling, and programming skills, with experience using cloud-based data services such as AWS EMR, Glue, Redshift, and Lambda. Experience applying AI/ML technologies, including LLMs and agentic workflows, to data engineering use cases is valuable. You are comfortable working through loosely defined requirements, collaborating with technical and business partners, and building secure, maintainable data solutions at AWS scale. Key job responsibilities Design, build, and optimize logical data models and data pipelines for difficult datasets in the team's area. Translate loosely defined business requirements into secure, testable, maintainable, and efficient data solutions. Own the quality and operational health of assigned datasets and pipelines. Establish monitoring, alarming, runbooks, data validation, and SLA tracking, and participate in the team's on-call rotation. Contribute to data architecture and design decisions for the solutions you own. Apply established patterns and make sound trade-offs among delivery speed, scalability, maintainability, security, and cost. Build and operate infrastructure for assigned data solutions using automation and team standards. Anticipate access and processing needs, troubleshoot failures, and remove recurring operational bottlenecks. Partner with AWS service teams and analytics customers to clarify requirements, define data contracts, resolve data quality issues, and improve self-service access to trusted datasets. Own projects or substantial project components from design through launch and ongoing operations. Identify dependencies and risks, coordinate with peers and partner teams, and escalate when broader alignment or architectural guidance is needed. Apply data engineering best practices for code quality, testing, documentation, naming, dependency management, data certification, security, and auditability. Participate in code reviews and design discussions, provide constructive technical feedback, share knowledge, and begin mentoring less-experienced engineers. Identify limitations in existing data solutions and implement or propose improvements. Contribute to reusable patterns and larger architectural initiatives led by senior engineers. Explore and apply AI/ML technologies, including LLMs and agentic workflows, to improve data discovery, pipeline development, operational support, and analytics productivity. Basic Qualifications 3+ years of data engineering experience Experience with data modeling, warehousing and building ETL pipelines Experience working with databases and SQL Experience in at least one modern scripting or programming language, such as Python, Java, Scala, or NodeJS Experience in analyzing and interpreting data with Redshift, Oracle, NoSQL etc. Experience building/operating highly available, distributed systems of data extraction, ingestion, and processing of large data sets Experience managing projects and working independently Bachelor's degree or above in computer science, engineering, analytics, mathematics, statistics, IT or equivalent, or Bachelor's degree in computer science, engineering, mathematics or equivalent Preferred Qualifications Experience with AWS technologies like Redshift, S3, AWS Glue, EMR, Kinesis, FireHose, Lambda, and IAM roles and permissions Experience with big data technologies such as: Hadoop, Hive, Spark, EMR Experience operating large data warehouses Knowledge of professional software engineering &amp; best practices for full software development life cycle, including coding standards, software architectures, code reviews, source control management, continuous deployments, testing, and operational excellence Experience with AI/ML technologies Experience providing technical leadership and mentoring other engineers for best practices on data engineering - Experience with generative AI, LLM applications, agentic workflows, or tool integration Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits. USA, WA, Seattle - 132,100.00 - 178,800.00 USD annually Company - Amazon Development Center U.S., Inc. Job ID: A10603754",
-      "remote": false,
-      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-ii-aws-analytics-engineering-at-amazon-web-services-aws-4491541919",
-      "extra": {},
-      "matched_groups": [
-        "data"
-      ],
-      "preferred_location": false,
-      "required_years": 3,
-      "salary_min": null,
-      "salary_max": null,
-      "tech_tags": [
-        "spark",
-        "hadoop",
-        "redshift",
-        "python",
-        "sql",
-        "aws"
-      ],
-      "score": 105,
-      "directness": 35
-    },
-    {
-      "source": "linkedin",
-      "company": "TalentHop",
-      "title": "Data &amp; Analytics Engineer",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/data-analytics-engineer-at-talenthop-4496898810",
-      "posted_at": "2026-12-08T00:00:00+00:00",
-      "description": "This is a Fully Remote Job About Our Client: HomeVision operates in the mortgage industry, addressing the challenge of a complex and often frustrating financial process. The organization develops automation-focused tools aimed at improving the quality and efficiency of document review throughout the mortgage process. With a team of approximately 50 people, it is focused on modernizing this critical financial experience. About the Opportunity: The DATA &amp; ANALYTICS ENGINEER role is centered on creating end-to-end data solutions that drive business decisions and customer value. This position involves full ownership of data projects, including building pipelines to ingest raw data into the data warehouse and defining models and metrics used across the organization. The role has direct impact on product effectiveness and operational insights. Responsibilities: Build and maintain data pipelines ingesting XML, protobuf, and event data into Redshift with high standards for quality and performance Model data using dbt and develop a semantic layer ensuring consistent metrics across internal analytics, customer reporting, and agent queries Influence how data drives business and product decisions Develop AI-driven automation to detect source changes and draft pipeline updates Requirements: Proficiency in SQL and Python Experience with data modeling, ETL and ELT concepts Skills in data analysis and dashboard design Experience building and running pipelines on cloud warehouses; familiarity with AWS basics Understanding that AI agents rely on accurate data models and definitions Curiosity and a product-centric mindset Excellent communication and attention to detail Self-starter with a growth mindset Pay Range and Compensation Package: Annual salary range: $85,000 - $135,000 depending on location, experience, and talent level Competitive salary and equity package Benefits &amp; Perks: Medical, dental and vision coverage 401(k) plan with company match Paid maternity and paternity leave Flexible vacation policy Equal Opportunity Statement: Our client is an equal opportunity employer. They celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, or national origin. Note: TalentHop is a recruitment partner of this role. Please note that all employment decisions, including candidate assessment, interviews, hiring, compensation, and employment terms, are made exclusively by the hiring employer.",
-      "remote": false,
-      "raw_id": "https://www.linkedin.com/jobs/view/data-analytics-engineer-at-talenthop-4496898810",
-      "extra": {},
-      "matched_groups": [
-        "data"
-      ],
-      "preferred_location": false,
-      "required_years": 0,
-      "salary_min": 85000,
-      "salary_max": 135000,
-      "tech_tags": [
-        "dbt",
-        "redshift",
-        "python",
-        "sql",
-        "aws"
-      ],
-      "score": 80,
-      "directness": 35
-    },
-    {
-      "source": "linkedin",
-      "company": "Amazon",
-      "title": "Data Engineer II",
-      "location": "Austin, TX",
-      "url": "https://www.linkedin.com/jobs/view/data-engineer-ii-at-amazon-4498585451",
-      "posted_at": "2026-12-04T00:00:00+00:00",
-      "description": "Description Are you passionate about building data infrastructure that powers real business decisions at massive scale? As a Data Engineer II at Amazon, you will design, build, and optimize data pipelines and architectures that turn raw information into reliable, high-quality datasets used by analysts, scientists, and engineering teams. You will work across the full data lifecycle — from ingestion and transformation to modeling and delivery — tackling complex problems in distributed systems and large-scale data processing. This is an opportunity to own significant portions of our data architecture, drive measurable improvements in data quality and accessibility, and collaborate with talented peers to shape the way Amazon leverages data. Key job responsibilities Design, build, and maintain scalable ETL/ELT pipelines and data infrastructure, ensuring stability, performance, and efficient resource usage across large and complex datasets. Create coherent logical and physical data models that accurately represent business requirements, enforce data integrity, and support downstream analytics and machine learning workloads. Write clean, well-documented code using SQL and scripting languages to extract, transform, and manipulate data, while applying performance tuning techniques such as indexing, partitioning, and query optimization. Collaborate with analysts, scientists, and engineering peers to translate business needs into pragmatic data solutions, balancing customer requirements with long-term architectural goals. Improve data processes by building tools for data lineage tracking, quality monitoring, and discoverability, and evaluate opportunities to integrate generative AI tools to augment productivity and output quality. A day in the life You might start your morning reviewing pipeline health dashboards and resolving any data quality alerts before diving into a design discussion with teammates on an upcoming data model. After lunch, you pair with a scientist to refine a feature engineering workflow, then spend the afternoon writing and reviewing code for a new ETL job. Throughout, you contribute to code reviews, mentor newer team members, and propose enhancements that leave our data solutions more reliable and easier to maintain. About The Team Our team is focused on delivering trusted, high-quality data products that enable teams across Amazon to make faster, better-informed decisions. We value collaboration, technical craftsmanship, and a genuine commitment to operational excellence. Whether you are optimizing storage, processing semi-structured data streams, or building self-service intelligence infrastructure, your work will have a direct impact on how Amazon operates. We are looking for curious, thoughtful engineers who want to grow their skills while helping shape the future of data at Amazon. Basic Qualifications 3+ years of data engineering experience 1+ years of developing and operating large-scale data structures for business intelligence analytics using ETL/ELT processes experience 1+ years of developing and operating large-scale data structures for business intelligence analytics using OLAP technologies experience 1+ years of developing and operating large-scale data structures for business intelligence analytics using data modeling experience 1+ years of developing and operating large-scale data structures for business intelligence analytics using SQL experience 3+ years of in the job offered or a related occupation experience 1+ years of developing and operating large-scale data structures for business intelligence analytics using each of the following: ETL (Extract, Transform, Load)/ELT (Extract, Load, Transform) processes experience Bachelor's degree or foreign equivalent in Computer Science, Engineering, Information Systems, Mathematics, or a related field Experience with data modeling, warehousing and building ETL pipelines Preferred Qualifications Experience with AWS technologies like Redshift, S3, AWS Glue, EMR, Kinesis, FireHose, Lambda, and IAM roles and permissions Experience with non-relational databases / data stores (object storage, document or key-value stores, graph databases, column-family databases) Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits. USA, AZ, Tempe - 132,100.00 - 178,800.00 USD annually USA, TX, Austin - 132,100.00 - 178,800.00 USD annually USA, WA, Bellevue - 132,100.00 - 178,800.00 USD annually Company - Amazon.com Services LLC Job ID: A10621166",
-      "remote": false,
-      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-ii-at-amazon-4498585451",
-      "extra": {},
-      "matched_groups": [
-        "data"
-      ],
-      "preferred_location": false,
-      "required_years": 3,
-      "salary_min": null,
-      "salary_max": null,
-      "tech_tags": [
-        "redshift",
-        "sql",
-        "aws"
-      ],
-      "score": 75,
-      "directness": 35
-    },
-    {
-      "source": "linkedin",
-      "company": "Crewlia",
-      "title": "Data Engineer (Remote)",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/data-engineer-remote-at-crewlia-4499264840",
+      "company": "NeerInfo Solutions",
+      "title": "Snowflake Developer",
+      "location": "Richardson, TX",
+      "url": "https://www.linkedin.com/jobs/view/snowflake-developer-at-neerinfo-solutions-4499437160",
       "posted_at": "2026-12-07T00:00:00+00:00",
-      "description": "Role: Data Engineer Location: Remote (eligible applicants in supported countries) Type: Full Time Overview Build the data infrastructure behind AI products and research. You will create dependable pipelines, storage systems, and cloud architecture that help teams work confidently with large-scale data. The listed base salary range is $100,000 $150,000 USD. The source also lists equity eligibility, possible performance-based bonuses under company policy, and benefits including health-insurance premium reimbursement, paid time off, and a 401(k) plan with company match. Role Responsibilities Build and maintain scalable pipelines that ingest, process, and transform data from multiple sources. Develop distributed workflows using Spark and cloud-native tools. Create reliable SQL and NoSQL storage solutions and AWS data architecture. Write efficient Python and SQL for extraction, transformation, validation, and analysis. Improve data quality, monitoring, automation, orchestration, and operational reliability. Work with researchers, data scientists, and engineers on data-intensive products and experiments. Requirements Strong Python, SQL, and distributed-data-processing skills, including Apache Spark. Hands-on AWS data-services and cloud-native data-architecture experience. Experience with SQL and NoSQL databases and large distributed datasets. Strong knowledge of data partitioning, performance optimization, and scalable data architecture. Application Process (Takes 15 Min) Easy Apply on LinkedIn Check email for next steps Apply Now!",
+      "description": "Required Skill and Experience • Extensive years of hands-on Snowflake experience. • Work directly with utility business and technology teams to understand operational challenges and translate them into practical Snowflake solutions. • Support discovery workshops, rapid prototypes, proofs of value, and production implementation. • Connect business priorities with engineering execution across customer service, energy procurement, safety, risk, and operational performance use cases. • Snowflake Engineering and Data Development • Design and build scalable data pipelines, data products, analytics datasets, and applications on the Snowflake Data Cloud. • Develop advanced SQL, Snowpark, Python, stored procedures, user-defined functions, and reusable engineering components. • Build raw, staging, curated, semantic, and consumption-ready data layers using dimensional, Data Vault, or data-product patterns. • Implement automated data quality, reconciliation, lineage, metadata, observability, and audit controls. • Apply RBAC, masking policies, row access policies, secure views, and least-privilege practices. • Tune SQL, warehouse sizing, clustering, caching, storage, and workload patterns for reliable performance. • Build monitoring, alerting, incident diagnostics, root-cause analysis, and production support playbooks. • Partner with architects, product owners, engineers, analysts, security teams, and client stakeholders. • Experience with Azure Data Factory, ADLS Gen2, Key Vault, Event Hubs, and Azure DevOps or GitHub. • Ability to work in an ambiguous customer environment and deliver demonstrable business outcomes.",
       "remote": false,
-      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-remote-at-crewlia-4499264840",
+      "raw_id": "https://www.linkedin.com/jobs/view/snowflake-developer-at-neerinfo-solutions-4499437160",
       "extra": {},
       "matched_groups": [
         "data"
       ],
-      "preferred_location": false,
-      "required_years": 0,
-      "salary_min": null,
-      "salary_max": null,
-      "tech_tags": [
-        "spark",
-        "python",
-        "sql",
-        "aws"
-      ],
-      "score": 70,
-      "directness": 35
-    },
-    {
-      "source": "linkedin",
-      "company": "Career Soft Solutions Inc",
-      "title": "Data Engineer",
-      "location": "Minneapolis, MN",
-      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-career-soft-solutions-inc-4495431156",
-      "posted_at": "2026-12-02T00:00:00+00:00",
-      "description": "Job Title: Data Engineer Client Location: Minneapolis, MN (Hybrid Onsite) Project Duration: Long Term Contract With Possible Extension Note: Visa Independent Candidates Only (USC, GC) Job Description: Pipeline development design, build, and maintain scalable ELTETL pipelines from source systems EHR, scheduling, claims, revenue cycle into the cloud data platform, supporting both batch and near real time use cases. Orchestration build and maintain reliable, monitored workflows across the pipeline lifecycle, with clear SLAs, alerting, and failure recovery. Data modeling develops curated, well documented data models that support analytics, reporting, and downstream AIML consumption. Data quality governance implements automated data quality checks, lineage tracking, and access controls appropriate for protected health information PHI, including the elevated protections required for behavioral health and substance use disorder SUD records. Cross functional partnership work with analytics, RCM, clinical operations, and product teams to translate business needs provider load balancing, denial underpayment detection, MBC measurement into reliable data products. Platform optimization monitors and tune compute and storage cost and performance across the data platform as a routine part of the role, not an afterthought. AI readiness prepares and exposes curated, governed data for AI assisted and agentic workflows e.g., AI assisted documentation, predictive models safely, and without granting raw source system access. Operational support participates in an on-call rotation for pipeline issues affecting clinical or revenue critical reporting. Must Have Skills Databricks Snowflake Healthcare",
-      "remote": false,
-      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-career-soft-solutions-inc-4495431156",
-      "extra": {},
-      "matched_groups": [
-        "data"
-      ],
-      "preferred_location": false,
+      "preferred_location": true,
       "required_years": 0,
       "salary_min": null,
       "salary_max": null,
       "tech_tags": [
         "snowflake",
-        "databricks"
+        "python",
+        "sql",
+        "azure"
+      ],
+      "score": 95,
+      "directness": 35
+    },
+    {
+      "source": "greenhouse",
+      "company": "coinbase",
+      "title": "Data Analytics Engineer",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
+      "posted_at": "2026-12-08T20:58:56+00:00",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt; &lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;Join the Governance &amp;amp; Analytics team within IT as a Data Analytics Engineer and help build the governed data layer that EE &amp;amp; IT leadership uses to make decisions. The team ingests source data, models it into tested and version-controlled Snowflake tables, and exposes it through BI tools so every number in a leadership forum can be traced, tested, and trusted. You&#39;ll build and maintain the pipelines and models behind those numbers for assigned business domains.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;Build and maintain ETL/ELT pipelines in dbt and Airflow that load source system data into Snowflake with tested, reliable, and timely delivery.&lt;/li&gt; &lt;li&gt;Design modular, reusable data models (star and snowflake schemas) for assigned business domains that serve as the single source of truth for downstream teams.&lt;/li&gt; &lt;li&gt;Strengthen data quality by writing tests, monitoring checks, and documentation, and by resolving pipeline failures and data issues at their source.&lt;/li&gt; &lt;li&gt;Partner with Engineering, Product, and analyst stakeholders to identify data gaps, clarify requirements, and deliver data products that support ad hoc analysis and business metrics.&lt;/li&gt; &lt;li&gt;Support dashboards and visualization layers in tools like Hex, Looker, or Tableau by preparing and validating the datasets behind them.&lt;/li&gt; &lt;li&gt;Develop reusable Python scripts and internal tooling that automate recurring data work and reduce time to insight for other teams.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;1+ years of experience in data engineering, analytics engineering, or a similar role building and maintaining production data pipelines.&lt;/li&gt; &lt;li&gt;Working proficiency in SQL for complex transformations and query optimization, and in Python for scripting and automation.&lt;/li&gt; &lt;li&gt;Hands-on experience with dbt or Airflow, and with a cloud data warehouse such as Snowflake or Databricks.&lt;/li&gt; &lt;li&gt;Familiarity with data modeling patterns (star and snowflake schemas) and with version-controlled workflows in GitHub, including pull requests and CI/CD.&lt;/li&gt; &lt;li&gt;Demonstrated ability to document source system data flows and turn undocumented team knowledge into maintained written documentation.&lt;/li&gt; &lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;Job ID: P79048&lt;/p&gt; &lt;p&gt;#LI-Remote&lt;/p&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;strong&gt;Pay Transparency Notice:&lt;/strong&gt;&lt;strong&gt;&lt;em&gt; &lt;/em&gt;&lt;/strong&gt;Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).&amp;nbsp;&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;Annual base salary range (excluding equity and bonus):&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$117,385&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$138,100 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;ul&gt; &lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;strong&gt;&lt;em&gt;Application Limit: &lt;/em&gt;&lt;/strong&gt;Candidates may submit a maximum of 3 applications within a 6-month period.&lt;/li&gt; &lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Equal Opportunity Employer: &lt;/strong&gt;Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt; &lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;US Applicants: &lt;/strong&gt;View&lt;a href=&quot;https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf&quot;&gt; Employee Rights&lt;/a&gt;,&lt;a href=&quot;https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf&quot;&gt; Know Your Rights&lt;/a&gt;, and&lt;a href=&quot;https://static-assets.coinbase.com/e-verify.pdf&quot;&gt; E-Verify&lt;/a&gt; Notice of Participation.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt; &lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Accommodations: &lt;/strong&gt;If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com.&amp;nbsp;Need screen reading technology?&lt;a href=&quot;https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn&quot;&gt; Click here&lt;/a&gt; to download a free compatible screen reader and view the&lt;a href=&quot;http://www.chromevox.com/tutorial/&quot;&gt;&lt;strong&gt; &lt;/strong&gt;tutorial&lt;/a&gt;.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt; &lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Data Privacy &amp;amp; Arbitration: &lt;/strong&gt;By submitting your application, you agree to our&lt;a href=&quot;https://www.coinbase.com/legal/applicant_privacy_notice&quot;&gt; Candidate Privacy Notice&lt;/a&gt;. US applicants: By submitting your application, you agree to&lt;a href=&quot;https://www.coinbase.com/legal/application-arbitration-agreement&quot;&gt; Arbitration of Disputes&lt;/a&gt;.&lt;br&gt;&lt;/em&gt;&lt;/span&gt;&lt;/li&gt; &lt;/ul&gt; &lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;",
+      "remote": false,
+      "raw_id": "8447396",
+      "extra": {
+        "departments": [
+          "Enterprise Applications"
+        ],
+        "metadata": [
+          {
+            "id": 166433,
+            "name": "Team",
+            "value": "Platform",
+            "value_type": "single_select"
+          },
+          {
+            "id": 11090754,
+            "name": "HM Employee ID (WD)",
+            "value": "206383",
+            "value_type": "short_text"
+          },
+          {
+            "id": 3174030,
+            "name": "Careersite Department (for job postings)",
+            "value": "Enterprise Applications",
+            "value_type": "single_select"
+          },
+          {
+            "id": 13234829,
+            "name": "mule_sourcers_counter_custom",
+            "value": "0.0",
+            "value_type": "number"
+          },
+          {
+            "id": 13234830,
+            "name": "mule_recruiters_counter_custom",
+            "value": "0.0",
+            "value_type": "number"
+          }
+        ]
+      },
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 1,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "airflow",
+        "dbt",
+        "tableau",
+        "python",
+        "sql"
+      ],
+      "score": 90,
+      "directness": 100
+    },
+    {
+      "source": "linkedin",
+      "company": "TikTok",
+      "title": "Data Engineer, E-Commerce",
+      "location": "Seattle, WA",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-e-commerce-at-tiktok-4497554481",
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "description": "Responsibilities As a data engineer in the Data Platform E-Commerce team, you will have the opportunity to build, optimize and grow one of the largest data platforms in the world. You'll have the opportunity to gain hands-on experience on all kinds of systems in the data platform ecosystem. Your work will have a direct and huge impact on the company's core products as well as hundreds of millions of users. Responsibilities - What You'll Do • Design and build data transformations efficiently and reliably for different purposes (e.g. reporting, growth analysis, multi-dimensional analysis); • Design and implement reliable, scalable, robust and extensible big data systems that support core products and business; • Establish solid design and best engineering practice for engineers as well as non-technical people. Qualifications Minimum Qualifications: • BS or MS degree in Computer Science or related technical field or equivalent practical experience; • Experience in the Big Data technologies(Hadoop, M/R, Hive, Spark, Metastore, Presto, Flume, Kafka, ClickHouse, Flink etc.); • Experience with performing data analysis, data ingestion and data integration; • Experience with ETL(Extraction, Transformation &amp; Loading) and architecting data systems; • Experience with schema design, data modeling and SQL queries; • Passionate and self-motivated about technologies in the Big Data area. About TikTok TikTok is the leading destination for short-form mobile video. At TikTok, our mission is to inspire creativity and bring joy. TikTok's global headquarters are in Los Angeles and Singapore, and we also have offices in New York City, London, Dublin, Paris, Berlin, Dubai, Jakarta, Seoul, and Tokyo.​ Why Join Us Inspiring creativity is at the core of TikTok's mission. Our innovative product is built to help people authentically express themselves, discover and connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and bring joy - a mission we work towards every day.​ We strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company. Every challenge is an opportunity to learn and innovate as one team. We're resilient and embrace challenges as they come. By constantly iterating and fostering an \"Always Day 1\" mindset, we achieve meaningful breakthroughs for ourselves, our company, and our users. When we create and grow together, the possibilities are limitless. Join us.​ ​ Diversity &amp; Inclusion​ TikTok is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At TikTok, our mission is to inspire creativity and bring joy. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.​ TikTok Accommodation TikTok is committed to providing reasonable accommodations in our recruitment processes for candidates with disabilities, pregnancy, sincerely held religious beliefs or other reasons protected by applicable laws. If you need assistance or a reasonable accommodation, please reach out to us at https://tinyurl.com/RA-request​ Job Information 【For Pay Transparency】Compensation Description (Annually) The base salary range for this position in the selected city is $153900 - $300960 annually.​ Compensation may vary outside of this range depending on a number of factors, including a candidate’s qualifications, skills, competencies and experience, and location. Base pay is one part of the Total Package that is provided to compensate and recognize employees for their work, and this role may be eligible for additional discretionary bonuses/incentives, and restricted stock units.​ Benefits may vary depending on the nature of employment and the country work location. Employees have day one access to medical, dental, and vision insurance, a 401(k) savings plan with company match, paid parental leave, short-term and long-term disability coverage, life insurance, wellbeing benefits, among others. Employees also receive 10 paid holidays per year, 10 paid sick days per year and 17 days of Paid Personal Time (prorated upon hire with increasing accruals by tenure).​ The Company reserves the right to modify or change these benefits programs at any time, with or without notice.​ For Los Angeles County (unincorporated) Candidates:​ Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and negative relationship on the following job duties, potentially resulting in the withdrawal of the conditional offer of employment:​ 1. Interacting and occasionally having unsupervised contact with internal/external clients and/or colleagues;​ 2. Appropriately handling and managing confidential information including proprietary and trade secret information and access to information technology systems; and​ 3. Exercising sound judgment.​",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-e-commerce-at-tiktok-4497554481",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "spark",
+        "kafka",
+        "hadoop",
+        "sql"
       ],
       "score": 40,
       "directness": 35
