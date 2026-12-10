@@ -1,4 +1,1 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
-95,35,2026-12-07T00:00:00+00:00,linkedin,NeerInfo Solutions,Snowflake Developer,"Richardson, TX",https://www.linkedin.com/jobs/view/snowflake-developer-at-neerinfo-solutions-4499437160,,,0,"snowflake,python,sql,azure",data,True,
-90,100,2026-12-08T20:58:56+00:00,greenhouse,coinbase,Data Analytics Engineer,Remote - USA,https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396,,,1,"snowflake,databricks,airflow,dbt,tableau,python,sql",data,False,
-40,35,2026-12-04T00:00:00+00:00,linkedin,TikTok,"Data Engineer, E-Commerce","Seattle, WA",https://www.linkedin.com/jobs/view/data-engineer-e-commerce-at-tiktok-4497554481,,,0,"spark,kafka,hadoop,sql",data,False,
