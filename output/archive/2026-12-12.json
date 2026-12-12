@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-12T21:30:56.027625+00:00",
+  "count": 4,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "Hilti North America",
+      "title": "Data Engineer",
+      "location": "Plano, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-hilti-north-america-4498352339",
+      "posted_at": "2026-12-10T00:00:00+00:00",
+      "description": "Build Smarter Pipelines, Drive Operational Excellence The Data Engineer will collaborate with and support cross-functional leaders and reporting experts to enhance HNA Operations analytics landscape. The position is responsible for leading data architecture and pipeline development for improved efficiency and accessibility. This position will focus on designing and maintaining data pipelines to automate processes, enhancing productivity and minimizing errors from manual, repeatable tasks; supporting data access and workflow management for operational systems; and providing actionable insights into organizational performance (e.g., warehouse performance, inventory, Hilti Store inventory, freight spend, and chemical inventory). What You'll Do Design and create technical solutions in various systems to achieve results across Operations in support of process excellence. Identify solutions that exist in core systems (SAP, BI, Salesforce) as well as provide innovative design/ programming alternatives (Python, Scala, Java, SQL server, etc.) to address process gaps. Conduct analysis, partnering with functions to quantify opportunities/results, and then create reports utilizing Power BI, Global Data Lake, Azure Data Factory, Microsoft Fabric, SAP S/4 HANA, SAP Query, and BI. Design reports, tables, and queries to enable assessment and results tracking as well as continue to support existing technical tools. Apply solid understanding of business model to focus on process improvements, failure analysis, and identification of productivity gain opportunities. Must be able to partner cross-functionally with team members in various departments and function in a strong team environment within Operations. Stay up to date on innovation in design processes and technologies. Additional duties as assigned. What You’ll Bring This position is not eligible for employer-sponsored work authorization or visa sponsorship (including initial, transfer, or extension), and candidates must be authorized to work in the United States at the time of application and remain authorized for the duration of employment without the need for sponsorship. Bachelor's degree in computer science, Data Engineering, MIS, Statistics, or Finance (or equivalent work experience), required Master's degree in computer science, Data Engineering, MIS, Statistics, or Finance, preferred Minimum five (5) years of development and data engineering experience programming in PowerShell, SQL, Scala, Python, Java, required Experience with business intelligence software (Power BI, SAP Analytics Cloud, Tableau, etc.), preferred Advanced SAP Technical reporting ability, including creating and analyzing reports for streamlining and simplification Experience with data modeling, warehousing and building ETL pipelines Experience with data integration tools (Azure Data Factory, SSIS, Alteryx, SAP Data Services, etc.) Experience with Azure Data Services (Microsoft Fabric, Azure Data Factory, Microsoft Purview, etc.), Microsoft Power Automate, &amp; Alteryx, preferred Advanced knowledge of SAP &amp; Business Warehouse, preferred Rich architecture knowledge based on experience and training/education, required Competence in API design and development, preferred Experience working with cloud solutions and contributing to data modernization efforts Strong communication skills (written and verbal) with the ability to share and explain insights and create documentation materials for appropriate audiences What’s In It for You In addition to a competitive base salary and bonus potential, we offer a robust benefits package including a generous paid time off policy that includes vacation, personal days, health &amp; wellness, and 2 days per year to give back in your local community, paid family leave, educational reimbursement, 401(k) matching, medical/dental/vision coverage, and a variety of other benefits to fit the needs of our employees. Why Hilti Hilti is a global leader in construction innovation, with more than 34,000 team members across 120 countries. Guided by our purpose, Making Construction Better, we’re driven to keep learning, growing, and finding new ways to make a lasting impact. Here, you’ll be empowered to use your strengths, work with a global and inclusive team, and take on meaningful challenges. At Hilti, you’ll have the chance to make your ideas, achievements, and growth real through purpose, passion, and teamwork. Commitment to Inclusion At Hilti, inclusion is a key focus in how we work, lead, and grow together. We are committed to embracing diversity of thought and creating an environment that is inclusive of everyone, everywhere. We continuously strive to ensure every voice is valued and every team member feels empowered to contribute. By building on this foundation, we strengthen our teams, our innovation, and our impact, making construction better together. Legal Notice Hilti, Inc is committed to employing a diverse workforce. Qualified applicants will receive consideration without regard to race, color, religion, sex, national origin, age, sexual orientation, gender identity, gender expression, veteran status, or disability.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-hilti-north-america-4498352339",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "tableau",
+        "power bi",
+        "python",
+        "sql",
+        "azure"
+      ],
+      "score": 105,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Ncounter Technology Recruitment",
+      "title": "Data Engineer",
+      "location": "Houston, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-ncounter-technology-recruitment-4500132569",
+      "posted_at": "2026-12-11T00:00:00+00:00",
+      "description": "Software Engineer, Data Infrastructure $174,000 - $181,000| Permanent | Houston Build a global storage platform that puts petabytes of data to work in quantitative research. Ncounter is hiring experienced software engineers for a global quantitative investment firm building a new distributed storage platform. You’ll help shape how data moves from ingestion into storage and how researchers access it to run large-scale compute jobs and backtests. What you’ll be doing Build high-performance data services. Develop and tune C++ microservices that give research and trading teams fast, reliable access to large datasets. Choose the right storage for each workload. Tune everything from high-speed flash and databases to file, object and archive storage. Keep data available at petabyte scale. Design for resilience and data durability, and automate how storage is deployed, monitored and scaled across regions. Build the frameworks that run research workloads. Develop high-performance Python software that schedules distributed compute jobs, allocates resources and helps jobs recover from failures. Work directly with researchers and engineers. Profile real workloads and tackle bottlenecks in data retrieval, storage or job execution. What you’ll bring Experience building or running large-scale storage, data or distributed compute platforms, alongside strong Linux and debugging skills. A background in C++ data infrastructure , with experience developing microservices or asynchronous, multithreaded applications, or in high-performance Python , building software for distributed compute environments. Hands-on experience with technologies such as Ceph, Lustre, MinIO or Kafka , or equivalent tools. For compute-focused engineers, experience with Docker or Kubernetes and CI/CD automation . Job scheduling, autoscaling, observability and performance profiling are all relevant. Apply through Ncounter with your CV and preferred location, or get in touch for a confidential conversation.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-ncounter-technology-recruitment-4500132569",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": 174000,
+      "salary_max": 181000,
+      "tech_tags": [
+        "kafka",
+        "python",
+        "kubernetes"
+      ],
+      "score": 85,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "eClerx",
+      "title": "Lifecycle Data Capabilities Analyst",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/lifecycle-data-capabilities-analyst-at-eclerx-4492991269",
+      "posted_at": "2026-12-12T00:00:00+00:00",
+      "description": "Job Description Lifecycle Data Capabilities Analyst Location: Austin, San Jose, New York, Chicago (Remote) Type: Full-time Job Summary Prove out and drive adoption of new audience, predictive and platform-intelligence capabilities. This means designing the pilots and POCs, setting evaluation criteria and go/no-go recommendations, and confirming each capability is used in campaigns once it’s in production. Responsibilities Shape Picasso 2.0 for audiences outside Adobe. Define the inactive and prospect audience criteria with Marketing Ops, support activation to the priority Paid destinations (Meta and Google first), and confirm that rule changes reach activated audiences within 48 hours. Run the Scheduled Segments pilot. Set the force-evaluation baseline, measure same-day latency for spend-and-get and LEAP follow-ups, assess Adobe’s frequency limits and cost, and write the production go/no-go recommendation. Evaluate Customer AI and Audience AI. Compare the scores with the existing high-value and habituated flags, support the go/no-go decision, and build an adoption plan with marketing so the scores reach at least one retention campaign and one growth campaign. Run the Adobe Collaboration POC within its time box. Score it on match rate, latency, privacy controls, cost and maintenance effort against a custom Epsilon pipeline, and feed the decision into the partner audience-sharing standard and its first two-way exchange. Build the usage- and performance-based removal analyzer across attributes, segments and journeys. Define the underperformance KPIs and flagging thresholds by journey type, build the audience-first journey view, and classify the 178 low-volume consumer journeys. Lead data asset value tracing. Agree the keep, promote, review and remove criteria and the incrementality method with Analytics, link assets to KPI contribution, and share promoted assets with marketing. Define and test the Adobe message reconstruction approach with Compliance. Validate a sample of sent messages against the agreed standard, covering email and push. Own adoption reporting across every new capability (Picasso audiences, Customer AI scores, Epsilon attributes and Collaboration exchanges), so each one gets used once it ships. Eligibility Requirements 8-10 years in marketing analytics, product analytics or MarTech solutions. Strong SQL (BigQuery). Working knowledge of Adobe RT-CDP and AJO, including segmentation, journey metadata and send and engagement data. Experienced in designing pilots and POCs with clear success criteria and turning results into decision documents. Comfortable with Propensity Modeling concepts and with incrementality or attribution methods. Able to build automated reporting and to drive adoption with marketers and Marketing Ops. In the US, the target base salary for this role is $120,000-$150,000. Compensation is based on a range of factors that include relevant experience, knowledge, skills, other job-related qualifications, and geography. We expect the majority of candidates who are offered roles at our company to fall throughout the range based on these factors How To Apply Click \"Apply Now\" to submit your resume through our career site Be sure to include any relevant experience that aligns with the role. Qualified candidates will be contacted by a member of our recruitment team for next steps About EClerx eClerx is a leading provider of productized services, bringing together people, technology and domain expertise to amplify business results. The firm provides business process management, automation, and analytics services to a number of Fortune 2000 enterprises, including some of the world’s leading financial services, communications, retail, fashion, media &amp; entertainment, manufacturing, travel &amp; leisure, and technology companies. Incorporated in 2000, eClerx is traded on both the Bombay and National Stock Exchanges of India. The firm employs more than 19,000 people across Australia, Canada, France, Germany, Switzerland, Egypt. India, Italy, Netherlands, Peru, Philippines, Singapore, Thailand, the UK, and the USA. For more information, visit www.eclerx.com You can also find us on: https://www.linkedin.com/company/eclerx/ https://www.indeed.com/cmp/Eclerx/about https://www.glassdoor.com/eClerx eClerx is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability or protected veteran status, or any other legally protected basis, in accordance with applicable law. We are also committed to protecting and safeguarding your personal data. Please find our policy here",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/lifecycle-data-capabilities-analyst-at-eclerx-4492991269",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": 120000,
+      "salary_max": 150000,
+      "tech_tags": [
+        "bigquery",
+        "sql"
+      ],
+      "score": 75,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "US Tech Solutions",
+      "title": "Data Engineer- #26-31188",
+      "location": "Glendale, CA",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-%2326-31188-at-us-tech-solutions-4500149996",
+      "posted_at": "2026-12-11T00:00:00+00:00",
+      "description": "Duration: 12 months W2 contract with possibility of conversion to fulltime. Schedule: Job Description: As a Data Engineer, you will help build and maintain data solutions that enable analytics, reporting, and business decision-making across the organization. Working alongside data engineers, architects, product managers, and data consumers, you will develop reliable data pipelines, support data modeling efforts, and contribute to a scalable and efficient data platform. This role offers an opportunity to grow your technical expertise while working with modern cloud data technologies in a collaborative environment. Responsibilities: Develop and maintain data platform pipelines and data integration processes. Support the implementation of conceptual, logical, and physical data models. Build and maintain data transformations using dbt and contribute to scalable, reliable data solutions. Collaborate with data engineers, data scientists, analysts, and cross-functional teams to deliver data products. Apply data engineering concepts and technologies, including AWS services (S3, Lambda, SNS, SQS), Iceberg, Snowflake, dbt, and Airflow. Participate in Agile/Scrum ceremonies and contribute to team planning and continuous improvement efforts. Work with product managers, architects, and engineers to support the Core Data Platform roadmap. Follow established standards and best practices for data pipelines, naming conventions, and platform development. Monitor and support the quality, reliability, and operational health of data platform datasets and pipelines. Contribute to documentation of data assets, processes, and platform standards. Partner with stakeholders to understand business requirements and support delivery of data solutions. Maintain documentation to support data quality, governance, and operational requirements. Experience: 2-5 years of experience developing and supporting data pipelines. Skillsets: Understanding of data modeling concepts, including dimensional modeling and data normalization principles. Proficiency in at least one programming language, such as Python. Strong SQL skills and ability to analyze and work with complex datasets. Experience with data orchestration tools such as Airflow. Experience working with Snowflake or similar cloud data platforms. Understanding of OLTP and OLAP concepts. Familiarity with Agile and Scrum methodologies. Apply data engineering concepts and technologies, including AWS services (S3, Lambda, SNS, SQS), Iceberg, Snowflake, dbt, and Airflow. Education: Bachelor&rsquo;s degree in computer science, Information Systems, or equivalent industry experience. Additional Qualifications: Strong analytical and problem-solving skills. Comfortable working in a collaborative, fast-paced environment. Strong written and verbal communication skills. Willingness to learn new technologies and expand technical skill sets. Detail-oriented with strong troubleshooting and organizational skills. US Tech Solutions is a global staff augmentation firm providing a wide range of talent on-demand and total workforce solutions. To know more about US Tech Solutions, please visit www.ustechsolutions.com. US Tech Solutions is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, colour, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran. AI Statement: By applying, you acknowledge that AI-assisted tools may be used during hiring.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-%2326-31188-at-us-tech-solutions-4500149996",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 2,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "airflow",
+        "dbt",
+        "python",
+        "sql",
+        "aws"
+      ],
+      "score": 70,
+      "directness": 35
+    }
+  ]
+}
