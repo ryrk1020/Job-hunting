@@ -1,5 +1,1 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
-105,35,2026-12-10T00:00:00+00:00,linkedin,Hilti North America,Data Engineer,"Plano, TX",https://www.linkedin.com/jobs/view/data-engineer-at-hilti-north-america-4498352339,,,0,"tableau,power bi,python,sql,azure",data,True,
-85,35,2026-12-11T00:00:00+00:00,linkedin,Ncounter Technology Recruitment,Data Engineer,"Houston, TX",https://www.linkedin.com/jobs/view/data-engineer-at-ncounter-technology-recruitment-4500132569,174000,181000,0,"kafka,python,kubernetes",data,False,
-75,35,2026-12-12T00:00:00+00:00,linkedin,eClerx,Lifecycle Data Capabilities Analyst,"Austin, TX",https://www.linkedin.com/jobs/view/lifecycle-data-capabilities-analyst-at-eclerx-4492991269,120000,150000,0,"bigquery,sql",data,False,
-70,35,2026-12-11T00:00:00+00:00,linkedin,US Tech Solutions,Data Engineer- #26-31188,"Glendale, CA",https://www.linkedin.com/jobs/view/data-engineer-%2326-31188-at-us-tech-solutions-4500149996,,,2,"snowflake,airflow,dbt,python,sql,aws",data,False,
