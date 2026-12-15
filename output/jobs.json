@@ -1,5 +1,41 @@
 {
-  "generated_at": "2026-12-13T20:49:29.338488+00:00",
-  "count": 0,
-  "jobs": []
+  "generated_at": "2026-12-15T00:11:53.419254+00:00",
+  "count": 1,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "Evlo AI",
+      "title": "Data Engineer",
+      "location": "Minneapolis, MN",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-evlo-ai-4500914800",
+      "posted_at": "2026-12-13T00:00:00+00:00",
+      "description": "About The Role The role builds and maintains the data infrastructure that powers analytics and product decisions across the business - batch and streaming pipelines, warehouse modeling, and the tooling that keeps data reliable at scale. You will work closely with analytics engineers, data scientists, and product teams to turn raw event streams and third-party sources into trustworthy, well-modeled datasets that downstream teams can build on without fear. Key Responsibilities Design, build, and operate ETL/ELT pipelines in Python, SQL, and Airflow (or Dagster) processing millions of events daily Model dimensional and wide-table datasets in Snowflake or BigQuery using dbt, with clear testing, documentation, and lineage Own data quality end-to-end: implement freshness checks, anomaly detection, and automated alerting with tools like Great Expectations or Monte Carlo Optimize warehouse performance and cost - partitioning, clustering, query tuning, and incremental materialization strategies Build and maintain streaming ingestion pipelines using Kafka or Kinesis for near-real-time use cases Partner with analytics engineers and stakeholders to define metrics, sanity-check transformations, and unblock analysis Contribute to team standards: code review, CI/CD for data assets, and infrastructure-as-code with Terraform What We Are Looking For 3+ years of experience in data engineering or backend engineering with significant data infrastructure ownership Expert-level SQL and strong Python; experience writing production code with tests and version control Hands-on experience with a modern warehouse (Snowflake, BigQuery, or Redshift) and an orchestration tool (Airflow, Dagster, Prefect) Track record of building and maintaining dbt models or equivalent transformation layers in production Experience with streaming or event-driven architectures (Kafka, Kinesis, Pub/Sub) and cloud platforms (AWS, GCP, or Azure) Bachelor's degree in Computer Science, Engineering, or equivalent practical experience Bonus: experience with data cataloging/observability tools, Spark or Flink, and building reverse-ETL or data activation workflows",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-evlo-ai-4500914800",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "spark",
+        "airflow",
+        "dbt",
+        "kafka",
+        "redshift",
+        "bigquery",
+        "python",
+        "sql",
+        "aws",
+        "azure",
+        "gcp"
+      ],
+      "score": 60,
+      "directness": 35
+    }
+  ]
 }

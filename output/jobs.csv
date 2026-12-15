@@ -1,1 +1,2 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
+60,35,2026-12-13T00:00:00+00:00,linkedin,Evlo AI,Data Engineer,"Minneapolis, MN",https://www.linkedin.com/jobs/view/data-engineer-at-evlo-ai-4500914800,,,3,"snowflake,spark,airflow,dbt,kafka,redshift,bigquery,python,sql,aws,azure,gcp",data,False,
