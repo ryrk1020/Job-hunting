@@ -1,2 +1,4 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
-60,35,2026-12-13T00:00:00+00:00,linkedin,Evlo AI,Data Engineer,"Minneapolis, MN",https://www.linkedin.com/jobs/view/data-engineer-at-evlo-ai-4500914800,,,3,"snowflake,spark,airflow,dbt,kafka,redshift,bigquery,python,sql,aws,azure,gcp",data,False,
+85,35,2026-12-14T00:00:00+00:00,linkedin,Amazon,"Data Engineer II, Veritas, Security Tools Foundation","Austin, TX",https://www.linkedin.com/jobs/view/data-engineer-ii-veritas-security-tools-foundation-at-amazon-4501913123,,,3,"spark,airflow,hadoop,redshift,sql,aws",data,False,
+75,100,2026-12-15T07:29:32+00:00,greenhouse,reddit,Machine Learning Platform Engineer,Remote - United States,https://job-boards.greenhouse.io/reddit/jobs/8486997,,,3,"spark,python,kubernetes",data,False,
+70,35,2026-12-15T00:00:00+00:00,linkedin,Lockheed Martin,Data Scientist - E2,"Grand Prairie, TX",https://www.linkedin.com/jobs/view/data-scientist-e2-at-lockheed-martin-4500727959,,52000,2,"databricks,tableau,python",data,False,
