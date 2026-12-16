@@ -1,7 +1,85 @@
 {
-  "generated_at": "2026-12-16T02:00:05.191133+00:00",
-  "count": 3,
+  "generated_at": "2026-12-16T16:45:24.689958+00:00",
+  "count": 9,
   "jobs": [
+    {
+      "source": "linkedin",
+      "company": "Koch",
+      "title": "Data Analyst",
+      "location": "Plano, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-koch-4499505900",
+      "posted_at": "2026-12-12T00:00:00+00:00",
+      "description": "Your Job This role sets and drives LIFT’s data and AI strategy — turning fragmented real estate, HR, security/badge, occupancy, and financial data into trusted, decision-ready intelligence, and moving LIFT’s AI experimentation from ideas to measured value. It is the primary link between LIFT’s service-line leaders (demand) and our technical partners in Koch Technology and JLL Technology (supply). Our Team LIFT is Koch’s leveraged capability for corporate real estate, combining business knowledge, real estate expertise, data, and technology to create long-term value. What You Will Do Translate service-line needs into a prioritized data and AI roadmap grounded in economic thinking — value first, technology as the enabler, not the starting point Partner with Transaction Management, Lease Administration, Occupancy Planning &amp; Management, Facilities Management, Experience Services, Capital and Finance leaders to frame functional and high-level technical requirements and set realistic expectations Serve as the business-side owner of prioritization across service-line demand and Koch Tech / JLL Tech capacity to sequence, negotiate, and make trade-offs explicit against a single, visible intake and backlog Set the strategy and prioritization for LIFT’s Databricks data lake and analytics/BI direction, while platform build and administration transition to Koch Tech Build on current experimentation and emerging points of view, separating useful AI opportunities from hype and moving the highest-value, feasible use cases into controlled pilots Coordinate delivery through technical resources in Koch Tech and JLL Tech for high-impact pipelines and integrations Leverage LIFT’s core data domains (property information, financials, occupancy/utilization, operations, and HR-adjacent data) as assets to grow and mature to match business demand Define ownership, quality standards, source-of-truth decisions, and responsible AI controls Effectively partner with stakeholders to close material gaps in domains LIFT depends on but does not fully own. Who You Are (Basic Qualifications) Experience leading data/analytics strategy and turning business problems into prioritized, value-based roadmaps Experience working in a modern data platform (Databricks or equivalent) Experience leveraging Power BI, Tableau, or similar business intelligence tools Experience with data architecture concepts including data lakes, data warehouses, ETL/ELT, APIs, and modern data integration patterns. Experience translating between business leaders and technical teams across organizational boundaries, without formal authority What Will Put You Ahead Experience with AI/GenAI experimentation and use-case prioritization (e.g., conversational analytics, document/lease intelligence) Experience working in corporate real estate, occupancy, or portfolio data domains Experience integrating data across multiple source systems (real estate, HR, security/badge/entry) At Koch companies, we are entrepreneurs. This means we openly challenge the status quo, find new ways to create value and get rewarded for our individual contributions. Any compensation range provided for a role is an estimate determined by available market data. The actual amount may be higher or lower than the range provided considering each candidate's knowledge, skills, abilities, and geographic location. If you have questions, please speak to your recruiter about the flexibility and detail of our compensation philosophy. Hiring Philosophy All Koch companies value diversity of thought, perspectives, aptitudes, experiences, and backgrounds. We are Military Ready and Second Chance employers. Learn more about our hiring philosophy here. Who We Are Koch creates and innovates a wide spectrum of products and services that make life better. Our work spans a vast number of industries across the world including engineered technology, refining, chemicals and polymers, pulp and paper, glass, electronics and many more. Headquartered in Wichita, Kansas, Koch employs about 120,000 employees across the globe. At Koch, employees are empowered to do what they do best to make life better. Learn how our business philosophy helps employees unleash their potential while creating value for themselves and the company. Our Benefits Our goal is for each employee, and their families, to live fulfilling and healthy lives. We provide essential resources and support to build and maintain physical, financial, and emotional strength - focusing on overall wellbeing so you can focus on what matters most. Our benefits plan includes - medical, dental, vision, flexible spending and health savings accounts, life insurance, ADD, disability, retirement, paid vacation/time off, educational assistance, and may also include infertility assistance, paid parental leave and adoption assistance. Specific eligibility criteria is set by the applicable Summary Plan Description, policy or guideline and benefits may vary by geographic region. If you have questions on what benefits apply to you, please speak to your recruiter. Additionally, everyone has individual work and personal needs. We seek to enable the best work environment that helps you and the business work together to produce superior results. Equal Opportunities Equal Opportunity Employer, including disability and protected veteran status. Except where prohibited by state law, some offers of employment are conditioned upon successfully passing a drug test. This employer uses E-Verify. Please click here for additional information. (For Illinois E-Verify information click here, aquí, or tu).",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-analyst-at-koch-4499505900",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "databricks",
+        "tableau",
+        "power bi"
+      ],
+      "score": 125,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Motorola Solutions",
+      "title": "Speech and Network Data Scientist",
+      "location": "Richardson, TX",
+      "url": "https://www.linkedin.com/jobs/view/speech-and-network-data-scientist-at-motorola-solutions-4501984648",
+      "posted_at": "2026-12-14T00:00:00+00:00",
+      "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that’s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future. Department Overview Motorola Solutions, Inc. Job Description Develop and implement analytics techniques to transform data into meaningful information to support business goals. Develop statistical and machine learning solutions to analyze performance, reliability, and operational efficiency of large-scale AI-powered voice platforms deployed across distributed retail and hospitality environments. Collect, clean, integrate, and preprocess structured and semi-structured data generated from speech engines, edge devices, wireless access points, application servers, and cloud infrastructure to support advanced analytics and data-driven operational improvements. Design and maintain scalable data pipelines for ingestion, transformation, and storage of high-volume telemetry, speech recognition, device health, network performance, and application logs using cloud-based big data technologies. Analyze speech recognition and conversational AI performance by evaluating speech engine latency, command acceptance rates, confidence scores, transcription quality, and inference metrics across thousands of distributed edge devices. Monitor monthly, weekly, and daily latency percentiles (P50 through P95) to ensure speech processing performance consistently meets established service-level objectives. Perform store-level and enterprise-wide analytics by segmenting performance metrics across retail brands, geographic regions, and individual locations to identify recurring operational patterns, localized anomalies, and environmental factors affecting speech recognition accuracy. Analyze transcription datasets to identify underperforming voice commands, misrecognition patterns, acoustic variability, and location-specific language characteristics, enabling targeted improvements to speech models and deployment configurations. Develop predictive models and anomaly detection algorithms to proactively identify degradation in speech engine performance, edge device health, wireless connectivity, and infrastructure reliability before customer impact occurs. Analyze wireless network and device telemetry including Access Point (AP) connectivity, Wi-Fi signal quality, packet loss, roaming behavior, channel utilization, network latency, device uptime, edge gateway health, and connectivity stability to determine root causes affecting speech application performance. Correlate speech recognition metrics with wireless infrastructure, network performance, and hardware diagnostics to distinguish application-related issues from network or device-related failures and recommend corrective actions. Design analytical frameworks to evaluate distributed deployments by correlating speech engine performance with device configurations, firmware versions, operating environments, network topology, and cloud service availability. Collaborate with cross-functional stakeholders to define analytical requirements and deliver data-driven recommendations for improving AI platform performance and operational efficiency. Design, develop, and implement AI-powered conversational applications utilizing Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), semantic search, embeddings, and vector databases to enable natural language querying of structured and unstructured enterprise datasets while delivering context-aware responses. Perform exploratory data analysis, statistical hypothesis testing, feature engineering, model validation, and performance evaluation to support machine learning initiatives and operational decision-making. Develop dashboards, automated reports, and interactive visualizations presenting speech analytics, device performance, wireless network health, operational KPIs, and predictive insights for technical and business stakeholders. Deploy, monitor, maintain, and continuously improve machine learning models and analytical solutions within cloud-based production environments following MLOps and DevOps best practices. Telecommuting permitted up to 2 days per week. Basic Requirements Masters degree + 24 months experieince. Travel Requirements None Relocation Provided None Position Type Experienced Referral Payment Plan No Our U.S. Benefits Include Incentive Bonus Plans Medical, Dental, Vision benefits 401K with Company Match 10 Paid Holidays Generous Paid Time Off Packages Employee Stock Purchase Plan Paid Parental &amp; Family Leave and more! EEO Statement Motorola Solutions is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion or belief, sex, sexual orientation, gender identity, national origin, disability, veteran status or any other legally-protected characteristic. We are proud of our people-first and community-focused culture, empowering every Motorolan to be their most authentic self and to do their best work to deliver on the promise of a safer world. If you’d like to join our team but feel that you don’t quite meet all of the preferred skills, we’d still love to hear why you think you’d be a great addition to our team. We’re committed to providing an inclusive and accessible recruiting experience for candidates with disabilities, or other physical or mental health conditions. To request an accommodation, please complete this Reasonable Accommodations Form so we can assist you.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/speech-and-network-data-scientist-at-motorola-solutions-4501984648",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [],
+      "score": 105,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Archer",
+      "title": "Data Engineering, AI Adoption and Productivity",
+      "location": "Columbus, OH",
+      "url": "https://www.linkedin.com/jobs/view/data-engineering-ai-adoption-and-productivity-at-archer-4501896227",
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "description": "Archer is collaborating with J.P. Morgan to connect them with exceptional professionals for this role. Job Description Job Description We are seeking a Data Science Senior Associate focused on building and operating resilient datasets, pipelines, and reusable metrics that support hypothesis-driven analyses and experiments across the product development lifecycle (PDLC) In this role, you will be hands-on in designing, developing, and maintaining data products that are reliable, observable, and well-documented—enabling partners across product, engineering, and analytics to measure what's driving value, where friction exists, and how operating-model changes impact outcomes as teams adopt more agentic ways of working. You'll contribute to engineering standards and help raise the quality bar through strong delivery and collaboration. Job Responsibilities Build and operate scalable batch/streaming pipelines with SLAs, monitoring, and incident response participation (as needed). Create and maintain trusted data products (dimensions, event models, marts) with clear ownership and documentation. Deliver metrics and feature-ready datasets for AI adoption/productivity measurement; manage definition changes over time. Implement data quality and governance controls (validation, reconciliation, lineage, access, retention, auditability). Orchestrate workflows in Airflow (or equivalent), including backfills and retries. Model/transform data using SQL and dbt (or equivalent) for trusted reporting and repeatable measurement. Write production-grade Python/PySpark with testing, performance tuning, and maintainable design. Partner with cross-functional stakeholders to define requirements, success criteria, and metric interpretation across finance, PDLC/SDLC, and AI tool logs. Contribute to engineering best practices (version control, code review, CI/CD, runbooks) and improve observability and cost/performance. Mentor peers through reviews, documentation, and knowledge sharing (no formal people management). Required Qualifications Bachelor's degree in Computer Science, Engineering, or equivalent practical experience. 3+ years building production data solutions; strong ownership and delivery. Strong engineering fundamentals (OOP, testing, development lifecycle). Strong data modeling skills (dimensional, normalized, event-based). Experience with Databricks and/or Spark/PySpark. Strong SQL; experience with dbt (or equivalent) and building testable data codebases. Experience operating orchestration pipelines (Airflow or equivalent). Proven ability to build and maintain reliable metrics as sources/definitions evolve. Effective delivery in ambiguous, multi-stakeholder environments. Preferred Qualifications Experience with modern lakehouse/warehouse patterns and broader cloud data platforms (e.g., Databricks, Snowflake). Experience with BI/semantic layers and metrics management practices. Exposure to experimentation or hypothesis-driven analytics approaches (e.g., measurement design to support tests, rollouts, and pre/post evaluation); deep causal specialization not required. Experience improving observability (data freshness/SLA monitoring, lineage, alerting) and contributing to operational maturity (runbooks, incident follow-ups). ABOUT US Chase is a leading financial services firm, helping nearly half of America's households and small businesses achieve their financial goals through a broad range of financial products. Our mission is to create engaged, lifelong relationships and put our customers at the heart of everything we do. We also help small businesses, nonprofits and cities grow, delivering solutions to solve all their financial needs. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation. Equal Opportunity Employer/Disability/Veterans About The Team Our Consumer &amp; Community Banking division serves our Chase customers through a range of financial services, including personal banking, credit cards, mortgages, auto financing, investment advice, small business loans and payment processing. We're proud to lead the U.S. in credit card sales and deposit growth and have the most-used digital solutions – all while ranking first in customer satisfaction. The CCB Data &amp; Analytics team responsibly leverages data across Chase to build competitive advantages for the businesses while providing value and protection for customers. The team encompasses a variety of disciplines from data governance and strategy to reporting, data science and machine learning. We have a strong partnership with Technology, which provides cutting edge data and analytics infrastructure. The team powers Chase with insights to create the best customer and business outcomes.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineering-ai-adoption-and-productivity-at-archer-4501896227",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "spark",
+        "airflow",
+        "dbt",
+        "python",
+        "sql"
+      ],
+      "score": 105,
+      "directness": 35
+    },
     {
       "source": "linkedin",
       "company": "Amazon",
@@ -29,7 +107,8 @@
         "aws"
       ],
       "score": 85,
-      "directness": 35
+      "directness": 35,
+      "alt_sources": []
     },
     {
       "source": "greenhouse",
@@ -60,7 +139,62 @@
         "kubernetes"
       ],
       "score": 75,
-      "directness": 100
+      "directness": 100,
+      "alt_sources": []
+    },
+    {
+      "source": "linkedin",
+      "company": "OpenAI",
+      "title": "Data Engineer, People Innovation Labs",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-people-innovation-labs-at-openai-4501254702",
+      "posted_at": "2026-12-14T00:00:00+00:00",
+      "description": "About The Team People Innovation Labs is an engineering, product, and design team within OpenAI’s People organization. We build software and AI agents that help OpenAI hire, develop, and support its people. Our products include OpenHouse, our internal knowledge and workflow platform, and the tools our recruiting teams use every day. About The Role We’re looking for a Data Engineer to build the People data warehouse in Databricks. You’ll bring data from our systems of record into a common set of trusted datasets that power employee-facing products like OpenHouse and help People Analytics answer questions about how our organization is growing. You’ll work alongside other data engineers, product engineers, and analysts. Together you’ll decide how to model changes over time, catch errors before they reach a product or report, and protect sensitive employee and candidate data. You can work from our San Francisco office on a hybrid schedule or remotely within the United States. What You’ll Do Design, build, and operate fault-tolerant pipelines that bring People data into our Databricks warehouse. Develop and document canonical datasets for People metrics and for measuring how employees use our products. Work with People Analytics, Compensation and Equity, Data Platform, and Data Science to understand their questions and agree on consistent definitions. Make architectural decisions with fellow engineers, from how to ingest changes in source systems to how to recover from a failed pipeline. Build in data quality checks and access controls to keep sensitive information accurate, secure, and available to the right people. You might thrive in this role if you Have built and maintained production data pipelines and warehouse models that others rely on. Write maintainable code in a language such as Python, Scala, or Java. Have worked with a warehouse such as Databricks or Snowflake and tools such as Fivetran, Airflow, Dagster, or Prefect. Understand distributed processing and storage systems such as Spark, Flink, Hadoop, or S3. Enjoy working with analysts and product engineers to trace a discrepancy back to its source and fix it. About OpenAI OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement. Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations. To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance. We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link. OpenAI Global Applicant Privacy Policy At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology. Compensation Range: $266K - $385K",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-people-innovation-labs-at-openai-4501254702",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": 266000,
+      "salary_max": 385000,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "spark",
+        "airflow",
+        "hadoop",
+        "python"
+      ],
+      "score": 75,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Memorial Sloan Kettering Cancer Center",
+      "title": "Cellular Therapy Data Engineer",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/cellular-therapy-data-engineer-at-memorial-sloan-kettering-cancer-center-4500780861",
+      "posted_at": "2026-12-15T00:00:00+00:00",
+      "description": "About Us The people of Memorial Sloan Kettering Cancer Center (MSK) are united by a singular mission: ending cancer for life. Our specialized care teams provide personalized, compassionate, expert care to patients of all ages. Informed by basic research done at our Sloan Kettering Institute, scientists across MSK collaborate to conduct innovative translational and clinical research that is driving a revolution in our understanding of cancer as a disease and improving the ability to prevent, diagnose, and treat it. MSK is dedicated to training the next generation of scientists and clinicians, who go on to pursue our mission at MSK and around the globe. Exciting opportunity at MSK: Join our team as a Cellular Therapy Data Engineer! This position will be hosted within the Biostatistics Service and dedicated to Cellular Therapy Research at MSK. The Cellular Therapy Service provides life-saving treatment to patients with advanced malignancies, including CAR-T cell therapy, and collaborates with institutions globally to lead groundbreaking research in this area. Role Overview Partner with Biostatistics and the Cellular Therapy Team to develop, optimize, and expand data pipelines supporting cancer research. Manage and integrate data from multiple sources, including institutional REDCap databases and datasets from collaborating research centers. Ensure data quality, accuracy, consistency, and accessibility across research datasets. Collaborate with clinicians, statisticians, and cross-functional teams to translate evolving research needs into effective data engineering and analytical solutions. Utilize R, Python, and SQL to develop, maintain, and enhance data pipelines, databases, and analytical workflows. Identify opportunities to improve data infrastructure, streamline processes, and support scalable research solutions. Independently drive data-related initiatives and contribute to research projects advancing innovative cellular therapies. Participate in and potentially lead research projects in collaboration with multidisciplinary teams. Key Qualifications Skilled in one or more programming languages commonly used in data-intensive systems, such as R or Python Familiarity with data storage and management systems such as SQL and NoSQL databases, object storage, data lakes, and data warehouses PhD in a computational science or Masters degree with 2+ years experience. Proficiency in statistical thinking will be a significant asset. Core Skills Excellent communication and interpersonal skills, with the ability to effectively collaborate with clinicians, statisticians, and multidisciplinary research teams. Strong analytical and problem-solving abilities, with a proactive approach to identifying challenges and developing effective solutions. Ability to work independently, take initiative, and manage projects with minimal supervision. Strong organizational and time management skills, with the ability to prioritize competing responsibilities and meet deadlines. High attention to detail and a commitment to maintaining accuracy and quality in research data. Adaptability to evolving research priorities, with a willingness to learn new technologies and approaches. Ability to build strong working relationships and contribute effectively to a collaborative, team-oriented environment. Additional Information Schedule: Hybrid Location: 633 Third Avenue, NYC Reporting to: Biostatistics Service Leader Helpful Links Compensation Philosophy Benefits Pay Range: $124,000.00 - $204,700.00 FSLA Status: Exempt Closing At MSK, we believe in fair, competitive pay that reflects your job, experience, and skills. MSK is an equal opportunity and affirmative action employer committed to diversity and inclusion in all aspects of recruiting and employment. All qualified individuals are encouraged to apply and will receive consideration without regard to race, color, gender, gender identity or expression, sexual orientation, national origin, age, religion, creed, disability, veteran status or any other factor which cannot lawfully be used as a basis for an employment decision. Federal law requires employers to provide reasonable accommodation to qualified individuals with disabilities. Please tell us if you require a reasonable accommodation to apply for a job or to perform your job. Examples of reasonable accommodation include making a change to the application process or work procedures, providing documents in an alternate format, using a sign language interpreter, or using specialized equipment.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/cellular-therapy-data-engineer-at-memorial-sloan-kettering-cancer-center-4500780861",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 2,
+      "salary_min": 124000,
+      "salary_max": 204700,
+      "tech_tags": [
+        "python",
+        "sql"
+      ],
+      "score": 75,
+      "directness": 35
     },
     {
       "source": "linkedin",
@@ -86,6 +220,35 @@
         "python"
       ],
       "score": 70,
+      "directness": 35,
+      "alt_sources": []
+    },
+    {
+      "source": "linkedin",
+      "company": "Amazon",
+      "title": "Business Intelligence Engineer II, ORBIT - Capacity Planning BI",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/business-intelligence-engineer-ii-orbit-capacity-planning-bi-at-amazon-4500896089",
+      "posted_at": "2026-12-10T00:00:00+00:00",
+      "description": "Description Are you passionate about turning complex data into clear, actionable insights that drive business decisions? Amazon is looking for a Business Intelligence Engineer II to design and build scalable analytics solutions that empower teams to make smarter, faster decisions. In this role, you will own mid-to-large BI solutions, creating robust data models, performant pipelines, and intuitive visualizations that directly influence how the business operates. You will collaborate with cross-functional partners—including data engineers, scientists, and business stakeholders—to translate ambiguous problems into well-structured deliverables. If you thrive on solving challenging data problems and want your work to have measurable impact at scale, we would love to hear from you. Key job responsibilities Design and build scalable data models, ETL pipelines, and curated datasets that form the foundation of your team's analytics infrastructure, ensuring data quality, performance, and maintainability. Develop dashboards, reports, and self-service analytics tools using industry visualization platforms, enabling stakeholders to access timely insights and make informed decisions. Partner with business stakeholders, data engineers, and data scientists to refine requirements, recommend analytical approaches, and deliver BI solutions that address both current needs and anticipated future requests. Apply SQL expertise and basic statistical methods to conduct deep-dive analyses, identify root causes, and surface trends that inform strategic and operational priorities. Evaluate opportunities to integrate generative AI tools into analytics workflows, refining outputs for accuracy and applying responsible practices to augment productivity and solution quality. About The Team This role is within broader Amazon Logistics (AMZL) ORBIT (Operations Reporting, Business Intelligence, and Technology) team working under the WW Capacity Planning BIA team. The WW Capacity Planning BI &amp; Analytics team partners with the business and BI teams across AMZL Business to build analytical products and generate business insights that help these planning teams produce accurate and optimal capacity within the intra-week, short-term, and mid-term planning horizons. Basic Qualifications 3+ years of analyzing and interpreting data with Redshift, Oracle, NoSQL etc. experience 1+ years of SQL, ETL or Oracle experience 1+ years of processing large, multi-dimensional datasets from multiple sources experience 1+ years of performing statistical analysis experience 1+ years of developing automated reporting experience 3+ years of in the job offered or a related occupation experience 1+ years of using SQL, ETL (Extract, Transform, Load), or Oracle experience Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, Statistics, Economics, or a related field Experience with data visualization using Tableau, Quicksight, or similar tools Experience with data modeling, warehousing and building ETL pipelines Experience in Statistical Analysis packages such as R, SAS and Matlab Experience using SQL to pull data from a database or data warehouse and scripting experience (Python) to process data for modeling Preferred Qualifications Experience with AWS solutions such as EC2, DynamoDB, S3, and Redshift Experience in data mining, ETL, etc. and using databases in a business environment with large-scale, complex datasets Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits. USA, TX, Austin - 99,500.00 - 160,000.00 USD annually Company - Amazon.com Services LLC Job ID: A10625819",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/business-intelligence-engineer-ii-orbit-capacity-planning-bi-at-amazon-4500896089",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "redshift",
+        "tableau",
+        "python",
+        "sql",
+        "aws"
+      ],
+      "score": 50,
       "directness": 35
     }
   ]
