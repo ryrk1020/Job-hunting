@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-12-18T12:00:19.645591+00:00",
+  "count": 2,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "MACHINE LEARNING TECHNOLOGIES LLC",
+      "title": "GCP Data Engineer",
+      "location": "Plano, TX",
+      "url": "https://www.linkedin.com/jobs/view/gcp-data-engineer-at-machine-learning-technologies-llc-4503950076",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "description": "Home About Adaptive AI Industries Consulting Jobs Portal Contact Us Home About Adaptive AI Industries Consulting Jobs Portal Contact Us Job Description Job Overview Job ID: J58585 Job Title: GCP Data Engineer Location: Plano, TX Duration: 12 Months + Extension Domain Exposure: Utilities/ Energy Client: To Be Discussed Later Employment Type: W-2, 1099, C2C Work Authorization: US Citizen, Green Card, H-1B, OPT-EAD, CPT, Other View All Jobs Similar Jobs Full-Stack Engineer - New Orleans, LA Senior Lead Agentic AI Engi... - Charlotte, NC SRE - Production Support En... - San Ramon, CA Application Security Engine... - Phoenix, AZ AI Engineer - San Antonio, TX Job Title: GCP Data Engineer Location: Plano, TX Duration: 12 Months + Extension Bill Rate: $82/hour (C2C) Job Type: W-2, 1099, C2C Client: To Be Discussed Later Work Authorization: US Citizen, Green Card, OPT-EAD, CPT, H-1B, H4-EAD, Other Role And Responsibilities Work closely with application development and data engineers on day-to-day tasks. Participate in project planning and implementation. Coordinate with Data Scientists, Product Managers and business leaders to understand data needs and deliver on those needs. Create and maintain optimal data pipeline architecture. Assemble large, complex data sets that meet functional / non-functional business requirements. Identify, design, and implement internal process improvements: automating manual processes, optimizing data delivery, re-designing infrastructure for greater scalability, etc. Build the infrastructure required for optimal extraction, transformation, and loading of data from a wide variety of data sources using SQL and other data sources. Build analytics tools that utilize the data pipeline to provide actionable insights into customer acquisition, operational efficiency and other key business performance metrics. Work with stakeholders including the Executive, Product, Data and Design teams to assist with data-related technical issues and support their data infrastructure needs. Improve, optimize and identify opportunities for efficient software development processes. Help achieve milestones as per sprint plan and prioritize to manage ad-hoc requests in parallel with ongoing sprints. Apply Now Equal Opportunity Employer We are an equal opportunity employer. All aspects of employment including the decision to hire, promote, discipline, or discharge, will be based on merit, competence, performance, and business needs. We do not discriminate on the basis of race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, national origin, citizenship/ immigration status, veteran status, or any other status protected under federal, state, or local law. Home | About | Adaptive AI | Industries | Consulting | Contact Us © 2004-2026, Machine Learning Technologies LLC, or its affiliates",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/gcp-data-engineer-at-machine-learning-technologies-llc-4503950076",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "sql",
+        "gcp"
+      ],
+      "score": 115,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Kforce Inc",
+      "title": "Data Engineer",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-kforce-inc-4503286859",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "description": "Responsibilities Kforce's client is seeking an experienced Data Engineer to design, develop, and optimize data infrastructure and systems that support efficient data processing, integration, and analysis. This role focuses on building scalable data pipelines, implementing data transformation solutions, and ensuring data quality and security. The ideal candidate will have strong technical expertise, analytical problem-solving skills, and the ability to collaborate with stakeholders to deliver effective data solutions. This role will be required to be onsite. We are hiring within Chicago, NY, DC and Dallas. Key Responsibilities: Design, develop, and maintain data infrastructure, pipelines, and integration solutions Utilize Azure Data Factory, Azure Databricks, and Snowflake for data engineering and analytics Develop data architecture and modeling strategies to optimize data storage and processing Build and maintain data lakes and data warehouses Implement database security, data governance, and quality standards Perform data validation, performance tuning, and query optimization Collaborate with stakeholders to understand business requirements and deliver scalable solutions Troubleshoot complex data challenges and recommend improvements Requirements Preferred educational background in Computer Science, Data Science, Engineering, Information Systems, Mathematics, or a related field Experience with Azure Data Factory, Microsoft Azure Databricks, and Snowflake Data Warehouse Strong knowledge of data engineering, data modeling, and ETL/ELT pipeline development Proficiency in database management, data architecture, and data integration Understanding of data security, anonymization, and governance best practices Strong analytical, problem-solving, and communication skills Ability to work independently, navigate ambiguity, and collaborate across teams The pay range is the lowest to highest compensation we reasonably in good faith believe we would pay at posting for this role. We may ultimately pay more or less than this range. Employee pay is based on factors like relevant education, qualifications, certifications, experience, skills, seniority, location, performance, union contract and business needs. This range may be modified in the future. We offer comprehensive benefits including medical/dental/vision insurance, HSA, FSA, 401(k), and life, disability &amp; ADD insurance to eligible employees. Salaried personnel receive paid time off. Hourly employees are not eligible for paid time off unless required by law. Hourly employees on a Service Contract Act project are eligible for paid sick leave. Note: Pay is not considered compensation until it is earned, vested and determinable. The amount and availability of any compensation remains in Kforce's sole discretion unless and until paid and may be modified in its discretion consistent with the law. This job is not eligible for bonuses, incentives or commissions. Kforce is an Equal Opportunity/Affirmative Action Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, pregnancy, sexual orientation, gender identity, national origin, age, protected veteran status, or disability status. By clicking “Apply Today” you agree to receive calls, AI-generated calls, text messages or emails from Kforce and its affiliates, and service providers. Note that if you choose to communicate with Kforce via text messaging the frequency may vary, and message and data rates may apply. Carriers are not liable for delayed or undelivered messages. You will always have the right to cease communicating via text by using key words such as STOP.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-kforce-inc-4503286859",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "azure"
+      ],
+      "score": 70,
+      "directness": 35
+    }
+  ]
+}
