@@ -1,3 +1,6 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
-115,35,2026-12-17T00:00:00+00:00,linkedin,MACHINE LEARNING TECHNOLOGIES LLC,GCP Data Engineer,"Plano, TX",https://www.linkedin.com/jobs/view/gcp-data-engineer-at-machine-learning-technologies-llc-4503950076,,,0,"sql,gcp",data,True,
-70,35,2026-12-17T00:00:00+00:00,linkedin,Kforce Inc,Data Engineer,"New York, NY",https://www.linkedin.com/jobs/view/data-engineer-at-kforce-inc-4503286859,,,0,"snowflake,databricks,azure",data,False,
+130,35,2026-12-17T00:00:00+00:00,linkedin,Lockheed Martin,Data Scientist Asc - Early Career,"Fort Worth, TX",https://www.linkedin.com/jobs/view/data-scientist-asc-early-career-at-lockheed-martin-4502011142,,52000,0,"tableau,python,sql",data,True,
+85,35,2026-12-14T00:00:00+00:00,linkedin,"PMO Partners, LLC",IT Data Engineer,"Irving, TX",https://www.linkedin.com/jobs/view/it-data-engineer-at-pmo-partners-llc-4500311307,,,0,"sql,azure",data,True,
+65,35,2026-12-18T00:00:00+00:00,linkedin,UT MD Anderson,Data Scientist Immunotherapy Platform,"Houston, TX",https://www.linkedin.com/jobs/view/data-scientist-immunotherapy-platform-at-ut-md-anderson-4504112613,,,3,python,data,False,
+60,35,2026-12-19T00:00:00+00:00,linkedin,The University of Texas at Austin,Acoustics Data Science Analyst (ESA),"Austin, TX",https://www.linkedin.com/jobs/view/acoustics-data-science-analyst-esa-at-the-university-of-texas-at-austin-4504178769,88500,120000,2,python,data,False,
+45,35,2026-12-15T00:00:00+00:00,linkedin,Cognizant,AI Data Quality Engineer,"Charlotte, NC",https://www.linkedin.com/jobs/view/ai-data-quality-engineer-at-cognizant-4501855050,130000,150000,0,"snowflake,informatica,sql",data,False,
