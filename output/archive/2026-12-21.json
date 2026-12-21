@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-21T14:03:29.717846+00:00",
+  "count": 4,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "Arkhya Tech Inc.",
+      "title": "Data Engineer (Healthcare)",
+      "location": "Irving, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-healthcare-at-arkhya-tech-inc-4504182714",
+      "posted_at": "2026-12-18T00:00:00+00:00",
+      "description": "Required Stack - Python, SQL, REST APIs, ETL/ELT, Azure Data Factory, data connectors, healthcare data formats, source onboarding, data mapping, integration workflows",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-healthcare-at-arkhya-tech-inc-4504182714",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "python",
+        "sql",
+        "azure"
+      ],
+      "score": 95,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Data Engineer",
+      "location": "Stamford, CT",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-deloitte-4503484593",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "description": "Are you an experienced, passionate pioneer in technology who wants to work in a collaborative environment? As an experienced Data Engineer you will have the ability to share new ideas and collaborate on projects as a consultant without the extensive demands of travel. If so, consider an opportunity with Deloitte under our Project Delivery Talent Model. Project Delivery Model (PDM) is a talent model that is tailored specifically for long-term, onsite client service delivery. Recruiting for this role ends on Feb,01 2027. Work You'll Do/Responsibilities As part of the Data &amp; Analytics Foundry you will support numerous business product teams in designing, building, and operating modern data products and platforms across a scale delivery program (onshore/offshore). Your focus will be on delivering reliable, performant, and cost-effective data pipelines and curated datasets to enable analytics and downstream applications. Key responsibilities include: Architect, build, and operate scalable batch and near-real-time data pipelines on AWS. Design robust ingestion patterns from source systems into S3 and into Snowflake. Develop transformation layers and curated datasets in Snowflake, including dimensional/data product modeling for analytics and downstream applications. Implement orchestration and workflow automation on AWS with retries, backfills, and idempotency. Build reusable Python components for ingestion, validation, and transformations; enforce standards via code reviews and testing. Optimize Snowflake performance and cost warehouse sizing, concurrency patterns, query tuning, clustering/micro-partition considerations, and workload isolation. Partner with stakeholders to translate requirements into well-defined datasets and data contracts. Communicate regularly with Engagement Managers (Directors), project team members, and representatives from various functional and / or technical teams, including escalating any matters that require additional attention and consideration from engagement management Independently and collaboratively lead client engagement workstreams focused on improvement, optimization, and transformation of processes including implementing leading practice workflows, addressing deficits in quality, and driving operational outcomes The Team AI&amp; Data - AI &amp; Engineering leverages cutting-edge engineering capabilities to build, deploy, and operate integrated/verticalized sector solutions in software, data, AI, network, and hybrid cloud infrastructure. These solutions are powered by engineering for business advantage, transforming mission-critical operations. We enable clients to stay ahead with the latest advancements by transforming engineering teams and modernizing technology &amp; data platforms. Our delivery models are tailored to meet each client's unique requirements. Qualifications Required 3+ years of experience as a Data Engineer delivering production-grade data pipelines and curated datasets. 3+ years of hands-on experience with SQL and Python, including Snowflake and/or PySpark for scalable data processing and ELT. 3+ years of experience designing, building, and operating batch and near-real-time data pipelines on cloud platforms (AWS preferred; Azure/GCP acceptable). Experience with data integration frameworks and orchestration tools. Proficiency in designing and implementing Lakehouse/warehouse architectures and ELT patterns. Knowledge of DevOps principles: CI/CD pipelines, version control, Infrastructure-as-Code. Ability to optimize data storage, partitioning, file formats (Delta, Parquet), and performance. Understanding of data quality, data governance, and metadata management. Bachelor's degree, preferably in Computer Science, Information Technology, Computer Engineering, or related IT discipline; or equivalent experience. Limited immigration sponsorship may be available. Ability to travel 10%, on average, based on the work you do and the clients and industries/sectors you serve. Preferred Agile delivery experience (3 - 7 years). Analytical ability to manage multiple projects and prioritize tasks into manageable work products. Can operate independently or with minimum supervision. Excellent written and communication skills. Ability to deliver technical demonstrations. The wage range for this role takes into account the wide range of factors that are considered in making compensation decisions including but not limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs. The disclosed range estimate has not been adjusted for the applicable geographic differential associated with the location at which the position may be filled. At Deloitte, it is not typical for an individual to be hired at or near the top of the range for their role and compensation decisions are dependent on the facts and circumstances of each case. A reasonable estimate of the current range is $71,300 to $123,000. You may also be eligible to participate in a discretionary annual incentive program, subject to the rules governing the program, whereby an award, if any, depends on various factors, including, without limitation, individual and organizational performance.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-deloitte-4503484593",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": 71300,
+      "salary_max": 123000,
+      "tech_tags": [
+        "snowflake",
+        "spark",
+        "python",
+        "sql",
+        "aws",
+        "azure",
+        "gcp"
+      ],
+      "score": 75,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Data Engineer",
+      "location": "Charlotte, NC",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-deloitte-4503475979",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "description": "Are you an experienced, passionate pioneer in technology who wants to work in a collaborative environment? As an experienced Data Engineer you will have the ability to share new ideas and collaborate on projects as a consultant without the extensive demands of travel. If so, consider an opportunity with Deloitte under our Project Delivery Talent Model. Project Delivery Model (PDM) is a talent model that is tailored specifically for long-term, onsite client service delivery. Recruiting for this role ends on Feb,01 2027. Work You'll Do/Responsibilities As part of the Data &amp; Analytics Foundry you will support numerous business product teams in designing, building, and operating modern data products and platforms across a scale delivery program (onshore/offshore). Your focus will be on delivering reliable, performant, and cost-effective data pipelines and curated datasets to enable analytics and downstream applications. Key responsibilities include: Architect, build, and operate scalable batch and near-real-time data pipelines on AWS. Design robust ingestion patterns from source systems into S3 and into Snowflake. Develop transformation layers and curated datasets in Snowflake, including dimensional/data product modeling for analytics and downstream applications. Implement orchestration and workflow automation on AWS with retries, backfills, and idempotency. Build reusable Python components for ingestion, validation, and transformations; enforce standards via code reviews and testing. Optimize Snowflake performance and cost warehouse sizing, concurrency patterns, query tuning, clustering/micro-partition considerations, and workload isolation. Partner with stakeholders to translate requirements into well-defined datasets and data contracts. Communicate regularly with Engagement Managers (Directors), project team members, and representatives from various functional and / or technical teams, including escalating any matters that require additional attention and consideration from engagement management Independently and collaboratively lead client engagement workstreams focused on improvement, optimization, and transformation of processes including implementing leading practice workflows, addressing deficits in quality, and driving operational outcomes The Team AI&amp; Data - AI &amp; Engineering leverages cutting-edge engineering capabilities to build, deploy, and operate integrated/verticalized sector solutions in software, data, AI, network, and hybrid cloud infrastructure. These solutions are powered by engineering for business advantage, transforming mission-critical operations. We enable clients to stay ahead with the latest advancements by transforming engineering teams and modernizing technology &amp; data platforms. Our delivery models are tailored to meet each client's unique requirements. Qualifications Required 3+ years of experience as a Data Engineer delivering production-grade data pipelines and curated datasets. 3+ years of hands-on experience with SQL and Python, including Snowflake and/or PySpark for scalable data processing and ELT. 3+ years of experience designing, building, and operating batch and near-real-time data pipelines on cloud platforms (AWS preferred; Azure/GCP acceptable). Experience with data integration frameworks and orchestration tools. Proficiency in designing and implementing Lakehouse/warehouse architectures and ELT patterns. Knowledge of DevOps principles: CI/CD pipelines, version control, Infrastructure-as-Code. Ability to optimize data storage, partitioning, file formats (Delta, Parquet), and performance. Understanding of data quality, data governance, and metadata management. Bachelor's degree, preferably in Computer Science, Information Technology, Computer Engineering, or related IT discipline; or equivalent experience. Limited immigration sponsorship may be available. Ability to travel 10%, on average, based on the work you do and the clients and industries/sectors you serve. Preferred Agile delivery experience (3 - 7 years). Analytical ability to manage multiple projects and prioritize tasks into manageable work products. Can operate independently or with minimum supervision. Excellent written and communication skills. Ability to deliver technical demonstrations. The wage range for this role takes into account the wide range of factors that are considered in making compensation decisions including but not limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs. The disclosed range estimate has not been adjusted for the applicable geographic differential associated with the location at which the position may be filled. At Deloitte, it is not typical for an individual to be hired at or near the top of the range for their role and compensation decisions are dependent on the facts and circumstances of each case. A reasonable estimate of the current range is $71,300 to $123,000. You may also be eligible to participate in a discretionary annual incentive program, subject to the rules governing the program, whereby an award, if any, depends on various factors, including, without limitation, individual and organizational performance.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-deloitte-4503475979",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": 71300,
+      "salary_max": 123000,
+      "tech_tags": [
+        "snowflake",
+        "spark",
+        "python",
+        "sql",
+        "aws",
+        "azure",
+        "gcp"
+      ],
+      "score": 75,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Data Engineer",
+      "location": "Lansing, MI",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-deloitte-4503497060",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "description": "Are you an experienced, passionate pioneer in technology who wants to work in a collaborative environment? As an experienced Data Engineer you will have the ability to share new ideas and collaborate on projects as a consultant without the extensive demands of travel. If so, consider an opportunity with Deloitte under our Project Delivery Talent Model. Project Delivery Model (PDM) is a talent model that is tailored specifically for long-term, onsite client service delivery. Recruiting for this role ends on Feb,01 2027. Work You'll Do/Responsibilities As part of the Data &amp; Analytics Foundry you will support numerous business product teams in designing, building, and operating modern data products and platforms across a scale delivery program (onshore/offshore). Your focus will be on delivering reliable, performant, and cost-effective data pipelines and curated datasets to enable analytics and downstream applications. Key responsibilities include: Architect, build, and operate scalable batch and near-real-time data pipelines on AWS. Design robust ingestion patterns from source systems into S3 and into Snowflake. Develop transformation layers and curated datasets in Snowflake, including dimensional/data product modeling for analytics and downstream applications. Implement orchestration and workflow automation on AWS with retries, backfills, and idempotency. Build reusable Python components for ingestion, validation, and transformations; enforce standards via code reviews and testing. Optimize Snowflake performance and cost warehouse sizing, concurrency patterns, query tuning, clustering/micro-partition considerations, and workload isolation. Partner with stakeholders to translate requirements into well-defined datasets and data contracts. Communicate regularly with Engagement Managers (Directors), project team members, and representatives from various functional and / or technical teams, including escalating any matters that require additional attention and consideration from engagement management Independently and collaboratively lead client engagement workstreams focused on improvement, optimization, and transformation of processes including implementing leading practice workflows, addressing deficits in quality, and driving operational outcomes The Team AI&amp; Data - AI &amp; Engineering leverages cutting-edge engineering capabilities to build, deploy, and operate integrated/verticalized sector solutions in software, data, AI, network, and hybrid cloud infrastructure. These solutions are powered by engineering for business advantage, transforming mission-critical operations. We enable clients to stay ahead with the latest advancements by transforming engineering teams and modernizing technology &amp; data platforms. Our delivery models are tailored to meet each client's unique requirements. Qualifications Required 3+ years of experience as a Data Engineer delivering production-grade data pipelines and curated datasets. 3+ years of hands-on experience with SQL and Python, including Snowflake and/or PySpark for scalable data processing and ELT. 3+ years of experience designing, building, and operating batch and near-real-time data pipelines on cloud platforms (AWS preferred; Azure/GCP acceptable). Experience with data integration frameworks and orchestration tools. Proficiency in designing and implementing Lakehouse/warehouse architectures and ELT patterns. Knowledge of DevOps principles: CI/CD pipelines, version control, Infrastructure-as-Code. Ability to optimize data storage, partitioning, file formats (Delta, Parquet), and performance. Understanding of data quality, data governance, and metadata management. Bachelor's degree, preferably in Computer Science, Information Technology, Computer Engineering, or related IT discipline; or equivalent experience. Limited immigration sponsorship may be available. Ability to travel 10%, on average, based on the work you do and the clients and industries/sectors you serve. Preferred Agile delivery experience (3 - 7 years). Analytical ability to manage multiple projects and prioritize tasks into manageable work products. Can operate independently or with minimum supervision. Excellent written and communication skills. Ability to deliver technical demonstrations. The wage range for this role takes into account the wide range of factors that are considered in making compensation decisions including but not limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs. The disclosed range estimate has not been adjusted for the applicable geographic differential associated with the location at which the position may be filled. At Deloitte, it is not typical for an individual to be hired at or near the top of the range for their role and compensation decisions are dependent on the facts and circumstances of each case. A reasonable estimate of the current range is $71,300 to $123,000. You may also be eligible to participate in a discretionary annual incentive program, subject to the rules governing the program, whereby an award, if any, depends on various factors, including, without limitation, individual and organizational performance.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-deloitte-4503497060",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": 71300,
+      "salary_max": 123000,
+      "tech_tags": [
+        "snowflake",
+        "spark",
+        "python",
+        "sql",
+        "aws",
+        "azure",
+        "gcp"
+      ],
+      "score": 75,
+      "directness": 35
+    }
+  ]
+}
