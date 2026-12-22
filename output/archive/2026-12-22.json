@@ -1,0 +1,257 @@
+{
+  "generated_at": "2026-12-22T13:27:38.912879+00:00",
+  "count": 8,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "Slalom",
+      "title": "Slalom Flex (Project-Based) - Data Engineer",
+      "location": "Dallas, TX",
+      "url": "https://www.linkedin.com/jobs/view/slalom-flex-project-based-data-engineer-at-slalom-4469078326",
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "description": "Who You’ll Work With You'll join our Slalom team to help deliver on complex Data and AI projects. What You’ll Do Develop and implement data solutions using Databricks Collaborate with cross-functional teams to design and optimize data pipelines Required Qualifications 3+ years of data engineering experience with 1+ years of hands-on data pipeline design and development experience with Databricks Proficient in designing and building robust, scalable configuration driven data pipelines Proficiency in Big Data Platforms (apache spark, presto, Amazon EMR) Experience with cloud data warehouses (Amazon redshift, snowflake, google BigQuery) Strong programming skills using SQL, Python, Java, etc Exposure with IaC tools such as terraform Familiarity with building DevOps, CI/CD pipelines Exposure to AI/ML tools such as MLflow, prompt engineering, modern data/AI agentic workflows Preferred Qualifications Databricks Certification About Us Slalom is a fiercely human business and technology consulting company that leads with outcomes to bring more value, in all ways, always. From strategy through delivery, our agile teams across 52 offices in 12 countries partner with clients to co-create powerful customer experiences, modern ways of working, and meaningful impact. What sets us apart? We believe work should be challenging and fulfilling, not perfect, but possible. That’s why we prioritize purpose, flexibility, connection, and recognition, so our people can thrive and love what they do, most days. Compensation and Benefits Slalom prides itself on helping team members thrive in their work and life. As a result, Slalom is proud to invest in benefits that include meaningful time off and paid holidays, parental leave, 401(k) with a match, a range of choices for highly subsidized health, dental, &amp; vision coverage, adoption and fertility assistance, and short/long-term disability. We also offer yearly $350 reimbursement account for any well-being-related expenses, as well as discounted home, auto, and pet insurance. Slalom is committed to fair and equitable compensation practices. For this role, t he hourly pay range is $50/hr to $80/hr. Actual compensation will depend upon an individual’s skills, experience, qualifications, location, and other relevant factors. The hourly pay range is subject to change and may be modified at any time. We will accept applicants until 9/25 or until the position is filled. We are committed to pay transparency and compliance with applicable laws. If you have questions or concerns about the pay range or other compensation information in this posting, please contact us at: peopleone@slalom.com . Please note, this recipient is not able to support recruitment inquiries beyond this purpose. EEO and Accommodations Slalom is an equal opportunity employer and is committed to attracting, developing and retaining highly qualified talent who empower our innovative teams through unique perspectives and experiences. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability status, protected veterans’ status, or any other characteristic protected by federal, state, or local laws. Slalom will also consider qualified applications with criminal histories, consistent with legal requirements. Slalom welcomes and encourages applications from individuals with disabilities. Reasonable accommodations are available for candidates during all aspects of the selection process. Please advise the talent acquisition team or contact accomodationrequest@slalom.com if you require accommodations during the interview process.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/slalom-flex-project-based-data-engineer-at-slalom-4469078326",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 3,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "spark",
+        "redshift",
+        "bigquery",
+        "python",
+        "sql"
+      ],
+      "score": 120,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "SailPoint",
+      "title": "Data Platform Engineer",
+      "location": "Dallas County, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-platform-engineer-at-sailpoint-4502790175",
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "description": "About SailPoint SailPoint is the leader in identity security for the cloud enterprise. Our identity security solutions secure and enable thousands of companies worldwide, giving our customers unmatched visibility into the entirety of their digital workforce and ensuring workers have the right access to do their job — no more, no less. Built on a foundation of AI and ML, our Identity Security Cloud platform delivers the right level of access to the right identities and resources at the right time, matching the scale, velocity, and changing needs of today's cloud-oriented modern enterprise. About the role Join the team building the SailPoint Next Gen Identity Data Platform, an industry-leading lakehouse and streaming foundation for identity security. It powers Identity Security Cloud, the Identity Graph, and analytics and ML products across SailPoint, so product teams can ingest, store, process, and serve identity data at SaaS scale. As a Data Platform Engineer , you will design, build, and operate critical pieces of that platform: batch and streaming pipelines, warehouse and lakehouse models, and the data services product teams depend on. The platform supports Identity Security Cloud, Non-Employee Risk Management, Machine Identity Security, Agent Identity Security, Data Access Security, and Cloud Infrastructure and Entitlement Management — so the shape of your data and the quality of your pipelines directly determine how fast, clear, and trustworthy those products feel to customers. This is a strong individual contributor role. You will own features and components end to end, raise the engineering bar for your team, and mentor more junior engineers. What you will do Design, build, and operate scalable ETL/ELT pipelines and data services on our managed lake-house. Own meaningful pipelines and datasets end to end — from requirements through production support. Build robust data models for the warehouse and lakehouse that support product features, analytics, and ML. Contribute to data architecture and design discussions; write and review design documents. Improve performance, reliability, and cost across Snowflake, Iceberg, Spark/Flink, and the storage and serving layers. Implement data quality checks, governance, lineage, and observability standards for the work you own. Partner with product, infrastructure, security, and analytics teams, and with data scientists and software engineers, to ship practical solutions. Set a strong example in code reviews and give constructive, high-signal feedback to peers. Mentor junior engineers and contribute to team practices, tooling, and onboarding. Use AI-assisted development practices to accelerate delivery while upholding code review, security, and data governance standards. Participate in the on-call rotation for data systems and turn incident learnings into lasting fixes. What you bring Required 3+ years of professional experience building production software, with substantial time in data engineering. 2+ years owning meaningful pipelines, datasets, or data services in production. Proficiency in at least one programming language: Java is a must. Working experience with distributed processing (batch and streaming) and production experience with Kafka, Flink and Spark is a must Strong hands-on experience with SQL, data modeling, and query optimization — ideally on Snowflake or a comparable cloud warehouse. Strong hands-on experience with dbt and Airflow, or close equivalents. Practical experience using AI-assisted software development tools (for example GitHub Copilot, Cursor, or Claude Code) in a professional engineering workflow — including data modeling, SQL/dbt, and pipeline development, testing, and documentation — with disciplined review before production use. Comfort working with cloud-native systems on AWS, Azure, or GCP. Knowledge of data governance, security, and compliance best practices. Demonstrated ability to deliver high-quality work independently and on time, including in unfamiliar areas of the codebase. Strong communication skills: you can write a clear design doc and explain tradeoffs to engineering and product partners. BS in Computer Science, Engineering, or equivalent practical experience. Preferred Background building data platforms at scale, including lakehouse patterns with Apache Iceberg. Exposure to graph-oriented data systems and large relationship datasets; interest in billion-scale problems is a plus. Experience with SLOs and modern observability for data systems (Grafana, Prometheus, Datadog) and with instrumenting data jobs for performance, quality, and cost visibility. Experience with Kubernetes, infrastructure as code (Terraform, CloudFormation), and continuous delivery for data systems. Operational tuning experience with Spark or Flink. Exposure to machine learning workflows and MLOps practices. Familiarity with IAM/IGA, compliance, security, or other privacy-sensitive product domains. Success looks like First 30 days — Onboard, learn the product and stack, meet stakeholders, set up environments, and land scoped reliability, performance, modeling, or pipeline-hardening work. By 90 days — Own meaningful features or pipelines end to end; contribute to design and reviews; start mentoring on dbt, Snowflake, and pipeline practice. By 6 months — Trusted owner of one or more platform areas with measurable impact; improve reliability, freshness, or cost with before/after metrics; share on-call; occasionally debug escalations that have stalled others; strengthen reviews, tooling, mentorship, and docs. Benefits and Compensation listed vary based on the location of your employment and the nature of your employment with SailPoint. As a part of the total compensation package, this role may be eligible for the SailPoint Corporate Bonus Plan or a role-specific commission, along with potential eligibility for equity participation. SailPoint maintains broad salary ranges for its roles to account for variations in knowledge, skills, experience, market conditions and locations, as well as reflect SailPoint’s differing products, industries, and lines of business. Candidates are typically placed into the range based on the preceding factors as well as internal peer equity. We estimate the base salary, for US-based employees, will be in this range from (min-max, USD): $69,200 - $116,584.00 Base salaries for employees based in other locations are competitive for the employee’s home location. Benefits Overview 1. Health and wellness coverage: Medical, dental, and vision insurance 2. Disability coverage: Short-term and long-term disability 3. Life protection: Life insurance and Accidental Death &amp; Dismemberment (AD&amp;D) 4. Additional life coverage options: Supplemental life insurance for employees, spouses, and children 5. Flexible spending accounts for health care, and dependent care; limited purpose flexible spending account 6. Financial security: 401(k) Savings and Investment Plan with company matching 7. Time off benefits: Flexible vacation policy 8. Holidays: 8 paid holidays annually 9. Sick leave 10. Parental support: Paid parental leave 11. Employee Assistance Program (EAP) and Care Counselors 12. Voluntary benefits: Legal Assistance, Critical Illness, Accident, Hospital Indemnity and Pet Insurance options 13. Health Savings Account (HSA) with employer contribution SailPoint is an equal opportunity employer and we welcome all qualified candidates to apply to join our team. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or any other category protected by applicable law. Alternative methods of applying for employment are available to individuals unable to submit an application through this site because of a disability. Contact applicationassistance@sailpoint.com or mail to 11120 Four Points Dr, Suite 100, Austin, TX 78726, to discuss reasonable accommodations. NOTE: Any unsolicited resumes sent by candidates or agencies to this email will not be considered for current openings at SailPoint.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-platform-engineer-at-sailpoint-4502790175",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 3,
+      "salary_min": 69200,
+      "salary_max": 116584,
+      "tech_tags": [
+        "snowflake",
+        "spark",
+        "airflow",
+        "dbt",
+        "kafka",
+        "sql",
+        "aws",
+        "azure",
+        "gcp",
+        "kubernetes"
+      ],
+      "score": 115,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Moxie Pest Control",
+      "title": "UI/UX Business Intelligence Developer",
+      "location": "Irving, TX",
+      "url": "https://www.linkedin.com/jobs/view/ui-ux-business-intelligence-developer-at-moxie-pest-control-4502322801",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "description": "Summary Moxie is seeking a Business Intelligence Developer with a strong eye for design and solid working SQL to join our Business Intelligence team within the Data department. The role designs and builds the internal web applications and dashboards that help Moxie teams make faster, better decisions with trusted data. This is a fully onsite position at our Irving, TX headquarters. A core focus of this position is designing intuitive interfaces that present data clearly and follow industry best practices, building them with AI-assisted development tools, and keeping them accurate by tracing data issues back to their source. Responsibilities Data Visualization and User Experience: Design dashboards and web application interfaces that non-technical users can understand at a glance. Choose the right chart, layout, and interaction for each question, following data visualization best practices and our brand standards. Gather feedback from users and improve applications based on how they are used. Set visualization and UX standards for the team and coach other developers on them. Web Application Development: Build and maintain internal Python/Flask web applications with HTML, CSS, JavaScript, and D3 front ends, using AI coding tools such as Claude Code. Review AI-assisted code for correctness, usability, and performance before it ships. Build and maintain a shared library of reusable components and page templates. SQL and Data Support: Trace data errors in applications back to their SQL source and fix them. Write SQL and business calculations, such as rates, period-over-period changes, and rolling averages. Handle report tickets and small data extracts. Collaboration and Communication: Work with Engineering when a data issue starts in upstream pipelines or tables. Explain metric logic and design decisions to non-technical stakeholders. Experience Job Requirements 2+ years building dashboards, web interfaces, or data visualizations for business users. Preferred Qualifications A portfolio or code sample showing exceptional data visualization and UI/UX judgment in a working web interface; this is the first thing we review. HTML, CSS, and JavaScript, with experience building clean, responsive interfaces. Working SQL: joins, CTEs, aggregations, and debugging a query that returns the wrong number. Experience using AI coding tools such as Claude Code, Cursor, or Copilot to build and refine interfaces. Git-based workflows. Ability to explain metric logic and design decisions to non-technical stakeholders. Nice To Have Qualifications D3 or a comparable charting library; design tools such as Figma; accessibility practice. Tableau, Power BI, or a similar BI tool. Python (Flask or similar). Snowflake, dimensional modeling, or a semantic layer tool. Experience running usability tests or gathering structured user feedback. , About Us: Moxie Pest Control is on the lookout for dedicated individuals to join our dynamic team. This is a fantastic opportunity for those who appreciate hands-on work and are eager to build a rewarding career in pest control and home services.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/ui-ux-business-intelligence-developer-at-moxie-pest-control-4502322801",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 2,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "tableau",
+        "power bi",
+        "python",
+        "sql"
+      ],
+      "score": 75,
+      "directness": 35
+    },
+    {
+      "source": "greenhouse",
+      "company": "robinhood",
+      "title": "Analytics Engineer, Finance & Strategy",
+      "location": "Menlo Park, CA",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&gh_jid=8464636",
+      "posted_at": "2026-12-21T19:20:19+00:00",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;Join us in building the future of finance.&lt;/h2&gt; &lt;p&gt;Our mission is to democratize finance for all. &lt;a href=&quot;https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048&quot; target=&quot;_blank&quot;&gt;An estimated $124 trillion of assets&lt;/a&gt; will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the team + role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.&amp;nbsp;&lt;/p&gt; &lt;p&gt;The Finance and Strategy Data Science team&#39;s mission is to help Robinhood make better business decisions, faster. We are a specialized Data Science group within Robinhood&#39;s Finance and Strategy organization, focused on three areas. Net Promoter Score (NPS) programs measure how customers experience our products. Competitive benchmarking shows how Robinhood performs against the market. AI and data foundations turn these signals into trusted, self-serve insight for leadership and partner teams. We work where data science, data engineering, and business strategy meet, and we partner closely with Finance, Strategy, Product, Engineering, Marketing, and Research. Teams across Robinhood use the datasets, pipelines, and AI tools we build, and we put ethics at the center of everything we do.&lt;/p&gt; &lt;p&gt;As an Analytics Engineer, you will develop frameworks and tools to assess and improve how we track the customer experience, and how it stacks up against industry peers. You will design and develop reliable ETL (extract, transform, load) pipelines, data models, and analytics tools that bring together customer feedback, competitive intelligence, and market data. You will also help build the AI-powered workflows that give leaders trusted answers faster. This is more than a build role: you will work directly with executives and general managers (GMs) across Robinhood, and partner with product teams to turn what the data shows into decisions. You will help define metrics, shape datasets, and set the standards for how we measure company and product performance, and the systems you create will change how quickly and confidently Robinhood makes decisions!&lt;/p&gt; &lt;p&gt;At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.&lt;/p&gt; &lt;p&gt;This role is based in our Menlo Park office(s), with in-person attendance expected at least 3 days per week.&amp;nbsp;&lt;/p&gt; &lt;h2&gt;What you’ll do&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;Partner with product, engineering, and data science teams to define and deliver analytics projects, from metric development to fully automated reporting.&lt;/li&gt; &lt;li&gt;Build AI bots and multi-agent workflows that run in production, so leaders get trusted insights faster.&lt;/li&gt; &lt;li&gt;Design and maintain data pipelines and models using tools such as Airflow and Spark, keeping them accurate, reliable, and fast at scale.&lt;/li&gt; &lt;li&gt;Build analytics products from data ingestion through visualization, along with the internal frameworks and tooling that make reliable data easier to find and use across Robinhood.&lt;/li&gt; &lt;li&gt;Turn raw data into clear recommendations for leadership, support NPS and benchmarking programs by building the technical capabilities behind them, and share analytics best practices so teams can answer their own questions.&lt;/li&gt; &lt;/ul&gt; &lt;h2&gt;What you bring&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;3+ years of experience in analytics engineering, data engineering, or data science, with a clear understanding of how analytics work supports business decisions.&lt;/li&gt; &lt;li&gt;Advanced SQL, Python, and Apache Spark (PySpark, Spark SQL) skills for data processing and transformation.&lt;/li&gt; &lt;li&gt;Experience building and optimizing ETL pipelines with orchestration tools such as Airflow.&lt;/li&gt; &lt;li&gt;Experience building AI into analytics products, such as bots powered by large language models (LLMs) or agentic workflows running in production.&lt;/li&gt; &lt;li&gt;Experience with data visualization tools (e.g., Superset, Looker, Tableau), version control (e.g., GitHub), and CI/CD (continuous integration and continuous delivery) workflows.&lt;/li&gt; &lt;/ul&gt; &lt;h2&gt;What we offer&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;Challenging, high-impact work to grow your career&lt;/li&gt; &lt;li&gt;Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching&lt;/li&gt; &lt;li&gt;Top Tier benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents&lt;/li&gt; &lt;li&gt;Access to the Robinhood Employee Fund that gives eligible US employees the opportunity to invest in a private employee fund that provides exposure to Robinhood Ventures funds.&lt;/li&gt; &lt;li&gt;Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not.&amp;nbsp;&lt;/li&gt; &lt;li&gt;Lifestyle wallet - a highly flexible benefits spending account for wellness, learning, and more&lt;/li&gt; &lt;li&gt;Employer-paid life &amp;amp; disability insurance, fertility benefits, and mental health benefits&lt;/li&gt; &lt;li&gt;Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!&lt;/li&gt; &lt;li&gt;Exceptional office experience with catered meals, events, and comfortable workspaces.&amp;nbsp;&lt;/li&gt; &lt;/ul&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;strong&gt;In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.&lt;/p&gt; &lt;p&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Base Pay Range:&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$154,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$181,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;title&quot;&gt;Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$135,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$159,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;title&quot;&gt;Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$120,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$141,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;Click &lt;a href=&quot;https://careers.robinhood.com/benefits&quot; target=&quot;_blank&quot;&gt;here&lt;/a&gt; to learn more about our Total Rewards, which vary by region and entity.&lt;/p&gt; &lt;p&gt;If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;AI Usage Disclosure:&lt;/strong&gt; Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Application Limit:&lt;/strong&gt; Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.&lt;/p&gt; &lt;p&gt;Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&amp;nbsp;&lt;a href=&quot;https://careers.robinhood.com/applicantprivacypolicy&quot; target=&quot;_blank&quot;&gt;Privacy Policy&lt;/a&gt; for your country of application.&lt;/p&gt;&lt;/div&gt;",
+      "remote": false,
+      "raw_id": "8464636",
+      "extra": {
+        "departments": [
+          "Corporate Strategy"
+        ],
+        "metadata": [
+          {
+            "id": 4288026,
+            "name": "Careers Page Bucket",
+            "value": "DATA/AI/ML",
+            "value_type": "single_select"
+          }
+        ]
+      },
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "spark",
+        "airflow",
+        "tableau",
+        "python",
+        "sql"
+      ],
+      "score": 80,
+      "directness": 100
+    },
+    {
+      "source": "linkedin",
+      "company": "Amazon",
+      "title": "Data Engineer I, Veritas, Security Tools Foundation",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-i-veritas-security-tools-foundation-at-amazon-4503917093",
+      "posted_at": "2026-12-18T00:00:00+00:00",
+      "description": "Description Amazon Security (AmSec) is looking for a Data Engineer I to join a team of highly skilled individuals working on our initiatives in resource and application discovery within Amazon security. Our product, Veritas, is a foundational service within Amazon security that provides data for security initiatives like security reviews, threat modeling and detection, access control and incident response. You will be part of a AmSec organization that spans over ten countries worldwide, catering to a wide variety of customer use cases, including security intelligence, application security, incident response, security operations, risk and compliance, acquisitions and subsidiaries, and external partner security. You will work closely with a diverse range of roles, such as Software Development Engineers, Data Scientist, Data Engineers, Technical Program Managers, Product managers and our Security Engineer customers, to build high quality datasets for security investigations, application modeling, and more. You’ll primarily work with AWS services such as EMR, Glue, Athena, Redshift, S3, SNS, SQS, Apache Airflow, along with some internal tools. You’ll also be part of our transformation journey to build data objects by leveraging AI. Our data lake contains over 500 datasets from various sources, with some handling daily volumes exceeding PBs. As Data Engineer, you will be gathering and understanding data requirements, partnering with software engineers, and collaborating across roles and teams to create the necessary data infrastructure and high quality pipelines to drive our team's initiatives. We have high-visibility data ingestion goals in a fast-paced, operational environment. The ideal candidate should enjoy the challenge of operating complex and mission-critical systems under ambiguity. Key job responsibilities Develop and influence the teams’ data strategy and data storage roadmap through working closely with partners Lead designs for data governance strategy, define data schema and develop tools to enable more efficient data sharing with customers which adhere to highly confidential data handling guidelines. Continually improve the data quality and operations, via automation and building full CI/CD data pipelines Recognize and adopt best practices in data integrity, data model, testing, analysis, validation, and documentation. Build end-to-end data pipelines to ingest and transform data from different types of data sources and systems Utilize AI/LLM to automate manual and redundant data engineering task Evaluate and implement various big-data technologies and solutions (e.g. Redshift, Iceberg, Hive/EMR, Spark, SNS, SQS) to optimize processing of extremely large datasets Understand and analyze business processes, logical data models and relational database implementations Write high performing and optimized SQL queries About The Team Why Amazon Security? At Amazon, security is central to maintaining customer trust and delivering delightful customer experiences. Our organization is responsible for creating and maintaining a high bar for security across all of Amazon’s products and services. We offer talented security professionals the chance to accelerate their careers with opportunities to build experience in a wide variety of areas including cloud, devices, retail, entertainment, healthcare, operations, and physical stores. Inclusive Team Culture In Amazon Security, it’s in our nature to learn and be curious. Ongoing DEI events and learning experiences inspire us to continue learning and to embrace our uniqueness. Addressing the toughest security challenges requires that we seek out and celebrate a diversity of ideas, perspectives, and voices. Training &amp; Career Growth We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, training, and other career-advancing resources here to help you develop into a better-rounded professional. Diverse Experiences Amazon Security values diverse experiences. Even if you do not meet all of the qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying. Work/Life Balance We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve. Basic Qualifications 1+ years of data engineering experience Experience with data modeling, warehousing and building ETL pipelines Experience with one or more query language (e.g., SQL, PL/SQL, DDL, MDX, HiveQL, SparkSQL, Scala) Experience with one or more scripting language (e.g., Python, KornShell) Preferred Qualifications Experience with big data technologies such as: Hadoop, Hive, Spark, EMR Experience with any ETL tool like, Informatica, ODI, SSIS, BODI, Datastage, etc. Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits. USA, CA, San Diego - 101,300.00 - 160,000.00 USD annually USA, TX, Austin - 101,300.00 - 160,000.00 USD annually USA, WA, Seattle - 101,300.00 - 160,000.00 USD annually Company - Amazon.com Services LLC Job ID: A10632128",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-i-veritas-security-tools-foundation-at-amazon-4503917093",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 1,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "spark",
+        "airflow",
+        "hadoop",
+        "redshift",
+        "informatica",
+        "python",
+        "sql",
+        "aws"
+      ],
+      "score": 75,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Yami",
+      "title": "Data Analyst",
+      "location": "Brea, CA",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-yami-4492121236",
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "description": "About Yami: Founded in 2013, Yami’s mission is to bring the world closer for everyone to experience and enjoy. We make it easy to discover exciting flavors and trending products from Asia. Named Inc. Magazine’s fastest growing start-up on the “Inc. 500 List,” we’re committed to connecting people with authentic food, beauty, home, and wellness experiences through our e-commerce platform, iOS, and Android apps. Job Summary: The Data Engineer (Big Data &amp; AI) will build and maintain Yami’s data platform and the data that powers our recommendation, search, and user profiling services. This role will be responsible for building offline and real-time data platforms, designing data warehouse models, developing ETL pipelines, delivering data features for the algorithm team, and using machine learning and large language models (LLMs) to find new insights in our data. The role will also keep the platform stable and reliable, and bring new big data and AI technologies into everyday use. This position is ideal for someone with hands-on big data development experience who wants to work at the meeting point of data engineering and AI in a fast-growing e-commerce business. Job Responsibilities: Data Platform &amp; Data Warehouse Development Handle core data requirements for the data platform, including building and maintaining offline and real-time data platforms. Design data warehouse models and develop ETL pipelines that meet business and analytics needs. Develop automated operations and data processing scripts to improve efficiency. Algorithm Support &amp; Feature Engineering Work with the algorithm team to develop and adapt data features for models. Use machine learning, LLMs, and other AI tools to analyze data in depth and uncover potential features, such as user profiles. Apply discovered features to recommendation, search, and other related services. Platform Stability &amp; Data Quality Ensure the stability of the data platform and the reliability of data quality. Identify problems in current systems and drive optimizations. Continuously improve the big data platform to raise data service capabilities and computing efficiency. Technology Innovation Keep up with cutting-edge technologies in big data and AI, such as LLM-based data processing and intelligent ETL. Lead the adoption of new technologies on the platform and turn them into practical improvements. Standards &amp; Team Development Establish data development standards and best practices. Write and maintain technical documentation. Provide technical guidance and mentorship to junior engineers. Required Qualifications: Bachelor’s degree or above in Computer Science, Mathematics, Statistics, or a related field. 2+ years of experience in big data development. Proficiency in big data ecosystems such as Spark, Flink, and Hive, with the ability to handle complex data processing. Strong Python skills, including data processing libraries such as pandas and numpy. Familiarity with Linux development environments and the ability to independently write automation and data processing scripts. Basic hands-on skills in machine learning and LLM applications, with the ability to use AI tools for feature mining and data analysis. Solid Java foundation and familiarity with backend service development. Strong data analysis and logical thinking skills. Preferred Qualifications: Experience in e-commerce. Experience with recommendation, search, or user profile projects. Hands-on experience with AWS EMR or related cloud services. Experience with real-time data warehousing. Experience building intelligent data analytics or self-service data platforms powered by LLMs. Familiarity with LLM fine-tuning, prompt engineering, and AI-automated data processing, with the ability to independently build AI-assisted data development workflows. Benefits &amp; Compensation: 401(k) matching Health insurance Vision insurance Paid time off (PTO): vacation, sick, and holidays On-site gym Employee discount Coffee and snacks $70k~$100k",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-analyst-at-yami-4492121236",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 2,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "spark",
+        "hadoop",
+        "python",
+        "aws"
+      ],
+      "score": 65,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Kiewit",
+      "title": "Data Engineer",
+      "location": "Omaha, NE",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-kiewit-4486511732",
+      "posted_at": "2026-12-18T00:00:00+00:00",
+      "description": "Requisition ID: 182999 Job Level: Mid Level Home District/Group: DHO Information Technology Group Department: Technology Group Market: Corporate Home Office Employment Type: Full Time Position Overview The Data Engineer is responsible for the development of ELT/ETL packages and scripts to move data from source applications to data Platforms for Reporting and Analytic functions District Overview Kiewit Technology Group builds solutions to enable and support our company's expansive operations. Our mission is to deliver project schedule and cost certainty by employing technology designed by and for the construction industry. Our team utilizes systems and tools that manage every part of Kiewit's business and the project lifecycle to improve planning and day-to-day execution in the field. We give our people real-time data to make faster, smarter decisions. Location This role is located on our Lenexa, KS or Omaha, NE campus and requires regular on site attendance. Responsibilities Build and support data pipelines that ingest, transform, validate, and publish data for analytics and enterprise data products. Implement data solutions across lakehouse, data lake, and cloud data warehouse platforms, following established architecture and design patterns. Develop reusable datasets and data transformations using technologies such as Databricks, Spark, Snowflake, and dbt. Follow team standards for data modeling, coding, testing, documentation, monitoring, and deployment. Configure and support scheduled data workflows using JAMS, Dagster, or similar orchestration platforms. Implement data-quality checks for completeness, accuracy, freshness, schema changes, and business rules. Profile source data and collaborate with data modelers, DBAs, and technical leads to identify data structures, performance needs, and required database changes. Apply Git-based development and established CI/CD practices to develop, test, document, schedule, and deploy data pipelines. Contribute to data platform practices for security, governance, metadata, lineage, reliability, and recovery. Work with product owners, architects, platform engineers, analysts, data scientists, and business stakeholders to translate requirements into maintainable data solutions. Coordinate with data producers and consumers to clarify data requirements, dependencies, ownership, and expectations. Produce and maintain solution documentation as a standard deliverable, including data flows, transformation logic, dependencies, operational procedures, and support guidance. Troubleshoot production issues, support business-critical workflows, and document findings and resolutions to help prevent recurring problems. Participate in production support, on-call duties, agile delivery activities, and post-deployment knowledge sharing. Participate in design and code reviews, incorporating feedback to improve the quality, performance, and maintainability of data solutions. Share technical knowledge with teammates and contribute to team learning and continuous improvement. Evaluate tools and approaches relevant to the team’s data platform, and recommend improvements through established technical review processes. Use AI-assisted development tools responsibly to support engineering, testing, and documentation. Qualifications 3+ years of experience in data engineering, analytics engineering, software engineering, or a related discipline, or equivalent practical experience. Advanced experience with Python and SQL. Demonstrated experience designing and operating scalable batch or streaming data pipelines. Strong understanding of data lake, lakehouse, cloud data warehouse, and dimensional data modeling concepts. Experience with, or demonstrated ability to quickly learn, Microsoft Azure, Databricks, and Snowflake. Experience with, or strong interest in learning, Dagster and dbt. Understanding of distributed data processing, data partitioning, schema evolution, and performance optimization. Experience implementing automated testing, monitoring, alerting, and operational controls for production data systems. Familiarity with source control, pull-request reviews, CI/CD, and automated deployment practices. Ability to lead technical discussions and communicate complex topics clearly to technical and nontechnical audiences. Demonstrated ability to work effectively across engineering, analytics, security, governance, and business teams. Strong problem-solving, ownership, prioritization, and decision-making skills. Preferred Qualifications Experience developing analytics solutions with dbt, including testing, documentation, deployment, and model optimization. Experience building or operating workflows with Dagster, Airflow, or a comparable orchestration platform. Experience with Azure DevOps or GitHub-based CI/CD workflows. Experience with Grafana or similar monitoring and observability platforms. Experience supporting data platforms in secure or large-enterprise environments. Experience using AI-assisted software engineering tools securely and effectively. Demonstrated experience mentoring engineers or leading technical initiatives. Other Requirements: Regular, reliable attendance Work productively and meet deadlines timely Communicate and interact effectively and professionally with supervisors, employees, and others individually or in a team environment. Perform work safely and effectively. Understand and follow oral and written instructions, including warning signs, equipment use, and other policies. Work during normal operating hours to organize and complete work within given deadlines. Work overtime and weekends as required. May work at various different locations and conditions may vary. We offer our fulltime staff employees a comprehensive benefits package that’s among the best in our industry, including top-tier medical, dental and vision plans covering eligible employees and dependents, voluntary wellness and employee assistance programs, life insurance, disability, retirement plans with matching, and generous paid time off. Equal Opportunity Employer, including disability and protected veteran status.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-kiewit-4486511732",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "spark",
+        "airflow",
+        "dbt",
+        "python",
+        "sql",
+        "azure"
+      ],
+      "score": 50,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "PURVIEW",
+      "title": "Databricks Engineer",
+      "location": "Washington, DC",
+      "url": "https://www.linkedin.com/jobs/view/databricks-engineer-at-purview-4502424699",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "description": "WE'RE HIRING: Databricks Engineer | Looking for experienced Databricks Engineers to join an exciting opportunity in the Banking, Financial Services &amp; Insurance (BFSI) domain! Location: Remote – NJ / Pittsburgh Area ✈️ Travel: One week per month (required) Domain: Banking / Financial Services / Insurance EXP :12+ Required Technical Skills Strong hands-on experience with Databricks and Apache Spark. Proficiency in Python, PySpark, and/or Scala. Experience building scalable ETL/ELT data pipelines. Strong knowledge of Delta Lake and Lakehouse architecture. Experience implementing Bronze, Silver, and Gold data layers. Spark performance tuning – partitioning, caching, join optimization, AQE, and shuffle management. Experience with AWS, Azure, or Google Cloud Platform cloud platforms. Data quality, validation, monitoring, and governance. Preferred Skills Azure Data Factory (ADF) and AWS data services. Airflow, REST APIs, and workflow orchestration. CI/CD, DataOps, and Terraform. MLflow, Docker, and Kubernetes. Banking, Financial Services, or Insurance domain experience. What We're Looking For A hands-on Databricks Engineer who can design, develop, optimize, and maintain enterprise-scale data pipelines while ensuring performance, reliability, and data quality.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/databricks-engineer-at-purview-4502424699",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "databricks",
+        "spark",
+        "airflow",
+        "python",
+        "aws",
+        "azure",
+        "gcp",
+        "kubernetes"
+      ],
+      "score": 25,
+      "directness": 35
+    }
+  ]
+}
