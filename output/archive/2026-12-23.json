@@ -1,0 +1,223 @@
+{
+  "generated_at": "2026-12-23T13:07:01.421550+00:00",
+  "count": 7,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "Vanguard",
+      "title": "Data Analyst, Specialist",
+      "location": "Dallas, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-specialist-at-vanguard-4503279619",
+      "posted_at": "2026-12-22T00:00:00+00:00",
+      "description": "Sales &amp; Advice Analytics team is seeking an experienced analyst to join us on our analytic journey. The team currently supports Human Channel &amp; Advice business leaders in Workplace division. Core deliverables include: strategic analytics work to support various Human Channel initiatives. Development/maintenance of dashboards to gauge and monitor sales performance. Our work encompasses data wrangling, reporting, dashboard development, strategy formulation, and advanced modeling. Collaboration with cross-functional teams is essential, as we partner with various analytics teams. Data Management and Analysis Acquire and compile structured and unstructured data, verifying its quality, accuracy, and reasonableness. Perform analyses of historical data to surface trends and insights using advanced analytical methods. Validate analytical techniques employed by other analysts. Develop expertise in key subject areas (e.g., audience targeting, client journey, marketing/sales channel usage). Reporting and Visualization Prepare and deliver visualizations and internal presentations that translate analytic insights into tangible, actionable solutions for business partners to implement. Develop, own, and manage recurring analytic or reporting processes. Project Management and Strategy Engage with internal partners to understand business strategy, questions, and goals. Bring structure to business requests, translate requirements into an analytical project approach, and lead projects through completion. Delegate tasks and provide tactical and strategic guidance to peers. Proactively identify opportunities within the business to contribute to its growth and success. Participate in special projects and perform other duties as assigned. Mentorship and Knowledge Sharing Mentor and coach junior analysts to elevate technical and storytelling capabilities. Foster a culture of continuous learning and innovation in analytics tools and methods. Proactively expand knowledge of business and analytics, share best practices, and document them. Serve as a subject matter expert for the team and the analytic organization. Cross-Functional Collaboration Partner with teams in PFSA, PFS, Finance etc. to deliver integrated insights. Participate in cross-divisional data projects and resolve operational challenges. Qualifications Experience: Over seven years in analytics, data science, or business intelligence. Education: Bachelor's degree in a relevant field; master’s or PhD preferred. Technical Skills: Proficiency in SQL, Tableau, Python, PySpark and cloud platforms like AWS and Snowflake. Communication Skills: Strong skills in communication, presentation development, and stakeholder engagement. Data Visualization: Experience with tools like Tableau and Power BI. Analytics/Modeling Knowledge: Strong understanding of analytics principles and strategies (e.g., A/B testing, traditional modeling techniques, forecasting etc.). Special Factors Sponsorship Vanguard is not offering visa sponsorship for this position. About Vanguard At Vanguard, we don't just have a mission—we're on a mission. To work for the long-term financial wellbeing of our clients. To lead through product and services that transform our clients' lives. To learn and develop our skills as individuals and as a team. From Malvern to Melbourne, our mission drives us forward and inspires us to be our best. How We Work Vanguard has implemented a hybrid working model for the majority of our crew members, designed to capture the benefits of enhanced flexibility while enabling in-person learning, collaboration, and connection. We believe our mission-driven and highly collaborative culture is a critical enabler to support long-term client outcomes and enrich the employee experience.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-analyst-specialist-at-vanguard-4503279619",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "spark",
+        "tableau",
+        "power bi",
+        "python",
+        "sql",
+        "aws"
+      ],
+      "score": 145,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Marlabs",
+      "title": "Data Platform Engineer",
+      "location": "Plano, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-platform-engineer-at-marlabs-4504034209",
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "description": "Hiring Fulltime Data Platform Engineer, Plano, TX - NO C2C Job Description: 1. Project Overview A greenfield initiative to build an enterprise data platform by integrating data from multiple internal systems (GSCM, SEASI, SMART, BOSS, etc.) using Medallion Architecture (Bronze/Silver/Gold). The platform will provide business-specific Data Marts accessible through AI Agents via MCP (Model Context Protocol). Existing Alteryx workflows will be migrated to code-based data pipelines using dbt and Python. 2. Technical Environment Private Cloud (On-premises) Kubernetes S3-compatible Object Storage (MinIO) Apache Iceberg / REST Catalog dbt, Python, Apache Airflow Trino / Presto / Spark / DuckDB 3. Key Responsibilities Data Ingestion : Build data pipelines to ingest data from MS SQL Server (BOSS), Oracle, and other source systems into the Bronze layer, supporting CDC-based incremental processing. Data Transformation : Develop Silver and Gold data models using dbt, including data cleansing, standardization, deduplication, data quality testing, and migration of existing Alteryx workflows. Lakehouse Management : Implement and manage Apache Iceberg tables and REST Catalog, supporting schema evolution and time-travel capabilities. Workflow Orchestration : Develop and maintain Apache Airflow DAGs for scheduling, dependency management, and failure notifications. AI Integration : Develop MCP servers to enable AI Agents to access Gold Data Marts through catalog/metadata, ontology, and query execution interfaces. Data Governance &amp; Reporting : Manage metadata and data lineage using OpenMetadata and automate Excel-based reporting using Python (openpyxl). 4. Required Qualifications 3+ years of hands-on experience in production data engineering environments . Strong SQL skills , including window functions, CTEs, and query optimization. Practical experience with dbt, including data modeling, incremental strategies, macros, and testing. Proficiency in Python for data processing and automation (e.g., pandas). Hands-on experience developing and managing Apache Airflow DAGs . Experience with at least one analytical engine: Trino/Presto, Spark, or DuckDB . Experience with at least one Lakehouse table format: Apache Iceberg, Delta Lake, or Hudi . Understanding of Medallion Architecture and dimensional data modeling (Star Schema). Experience integrating RDBMS sources (MS SQL Server, Oracle) through CDC or batch processing",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-platform-engineer-at-marlabs-4504034209",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 3,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "spark",
+        "airflow",
+        "dbt",
+        "python",
+        "sql",
+        "kubernetes"
+      ],
+      "score": 110,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "KPG99 INC",
+      "title": "AWS Data Engineer",
+      "location": "Malvern, PA",
+      "url": "https://www.linkedin.com/jobs/view/aws-data-engineer-at-kpg99-inc-4504831667",
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "description": "Job Description Must Have Technical/Functional Skills Extensive relevant IT experience, with demonstrated expertise in designing, developing, and maintaining enterprise-scale data engineering solutions. Strong hands-on PySpark: DataFrame and Spark SQL APIs, UDFs and window functions Spark performance tuning: partitioning, shuffle reduction, broadcast joins, caching and memory management Spark Structured Streaming for near-real-time processing Reading and writing Parquet, ORC, Avro and JSON; handling large, skewed datasets Unit testing PySpark code (pytest) and debugging jobs through the Spark UI AWS Glue: PySpark ETL jobs, Crawlers, Data Catalog, workflows and job bookmarks Amazon EMR for Spark workloads, including cluster sizing and spot usage Amazon S3 data lake design: partitioning, lifecycle policies and file formats Amazon Redshift (including Spectrum) and Athena; schema design and query tuning Lambda, Step Functions, Kinesis or MSK (Kafka); Lake Formation for governance Advanced Python, including packaging and reusable modules Strong SQL: complex joins, aggregations and window functions Data modeling: star/snowflake schemas, data lake and data warehouse concepts Incremental, CDC and batch ingestion patterns Orchestration with Apache Airflow (MWAA) or Step Functions, with retries and SLA monitoring CI/CD for data pipelines (GitHub Actions, Jenkins, CodePipeline); Git Infrastructure as code using Terraform or CloudFormation IAM, KMS encryption and secure data access Monitoring with CloudWatch; data quality checks and cost optimization Translate business and analytics requirements into data pipelines and data contracts Collaborate with analysts, BI, data science and business stakeholders Troubleshoot production failures, perform root cause analysis and maintain runbooks Document pipelines, data lineage and metadata Work in Agile, distributed teams with clear communication Awareness of data governance, security and regulatory compliance, particularly in BFSI Snowflake or Databricks experience Scala or JVM-based Spark development Docker and Kubernetes (EKS) AWS Certified Data Engineer – Associate or Solutions Architect certification Experience converting SQL logic into PySpark code Roles &amp; Responsibilities Design, build and maintain scalable batch and streaming ETL/ELT pipelines using PySpark on AWS Glue and Amazon EMR Ingest structured and unstructured data from databases, APIs, files and streaming sources, including incremental and CDC loads Transform and cleanse large datasets using PySpark DataFrames and Spark SQL Convert existing SQL logic into maintainable, tested PySpark code Design and manage the Amazon S3 data lake with partitioning, file formats (Parquet, ORC) and lifecycle policies Build and optimize data models and tables in Amazon Redshift and Athena Maintain the Glue Data Catalog and metadata to support discoverability and lineage Tune Spark jobs for partitioning, shuffle, memory and cost efficiency Implement data quality checks, validation rules and automated testing for pipelines Monitor pipelines with CloudWatch, set up alerting and meet agreed SLAs Troubleshoot production failures, perform root cause analysis and maintain runbooks Orchestrate workflows using Apache Airflow (MWAA) or AWS Step Functions with retry and error handling Build CI/CD pipelines for data code and deployments using GitHub Actions, Jenkins or CodePipeline Provision infrastructure as code using Terraform or CloudFormation Apply IAM least-privilege access, KMS encryption and Lake Formation controls to data assets Ensure data handling meets regulatory and compliance requirements, particularly in BFSI environments Gather requirements from analysts, BI, data science and business stakeholders and translate them into technical designs Work in Agile, distributed teams and provide regular status updates on progress and risks Document architecture, data flows and operational procedures Review code, share best practices and mentor junior engineers Generic Managerial Skills, If Any Strong analytical, problem-solving, troubleshooting, and communication skills. Ability to take technical ownership, make design decisions, manage dependencies and risks, and drive deliverables to completion. Ability to communicate effectively with both technical teams and business stakeholders.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/aws-data-engineer-at-kpg99-inc-4504831667",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "spark",
+        "airflow",
+        "kafka",
+        "redshift",
+        "python",
+        "sql",
+        "aws",
+        "kubernetes"
+      ],
+      "score": 85,
+      "directness": 35
+    },
+    {
+      "source": "greenhouse",
+      "company": "robinhood",
+      "title": "Analytics Engineer, Platforms Data Science",
+      "location": "Menlo Park, CA",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582",
+      "posted_at": "2026-12-22T23:00:51+00:00",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;Join us in building the future of finance.&lt;/h2&gt; &lt;p&gt;Our mission is to democratize finance for all. &lt;a href=&quot;https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048&quot; target=&quot;_blank&quot;&gt;An estimated $124 trillion of assets&lt;/a&gt; will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the team + role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;We are building an elite team, applying frontier technologies to the world&#39;s biggest financial problems. We&#39;re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn&#39;t a place for complacency, it&#39;s where ambitious people do the best work of their careers. We&#39;re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;The Platforms Data Science team&#39;s mission is to protect Robinhood customers and improve their experience with data. We work across money movement, fraud, financial crimes and customer experience (CX). Our data scientists build machine learning models that detect and prevent fraud and abuse, so product teams can launch new offerings safely. We partner closely with product, engineering, operations, legal, and compliance teams sharing one goal: making Robinhood safer and easier to use!&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;In the Analytics Engineer role, you will construct and maintain the core data infrastructure supporting the Platforms Data Science team. Your responsibilities include developing data pipelines, building dashboards, creating rules and dataset architecture for detecting fraud and financial crimes, and translating complex data into actionable product insights. Using AI agents and agentic workflows, you will deliver faster and help the whole team do the same. Collaborating with engineers, data scientists, and product partners, your work will protect our platform and customers and improve their experience.&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;This role is based in our Menlo Park, CA office, with in-person attendance expected at least 3 days per week.&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;p&gt;At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.&lt;/p&gt; &lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;Build and maintain data pipelines and data models using tools such as Spark, keeping them accurate, reliable, and fast at scale.&lt;/li&gt; &lt;li&gt;Create dashboards and reporting that show how money movement fraud, financial crimes, and customer experience are performing, for the team and for product partners.&lt;/li&gt; &lt;li&gt;Develop and refine the data and rules used to detect fraud and financial crimes, working with data scientists and engineers.&lt;/li&gt; &lt;li&gt;Analyze data and share clear insights that help product teams make the right decisions for customers.&lt;/li&gt; &lt;li&gt;Use AI agents and agentic workflows to speed up analytics work, and share what works so the whole team moves faster.&lt;/li&gt; &lt;/ul&gt; &lt;h2&gt;&lt;strong&gt;What you bring&lt;/strong&gt;&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;3+ years of experience in analytics engineering, data engineering, or data science, building data pipelines, models, and dashboards. Fraud, fincrimes, or fintech experience is welcome but not required.&lt;/li&gt; &lt;li&gt;Strong SQL and Python skills for analyzing and transforming data.&lt;/li&gt; &lt;li&gt;Experience with Apache Spark (PySpark, Spark SQL) for processing large datasets.&lt;/li&gt; &lt;li&gt;Experience using AI agents or agentic workflows that increased your team&#39;s speed and had a real-world impact.&lt;/li&gt; &lt;li&gt;Clear, confident communication, so you can explain your findings to technical and non-technical partners.&lt;/li&gt; &lt;/ul&gt; &lt;h2&gt;&lt;strong&gt;What we offer&lt;/strong&gt;&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;Challenging, high-impact work to grow your career&lt;/li&gt; &lt;li&gt;Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching&lt;/li&gt; &lt;li&gt;Top Tier benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents&lt;/li&gt; &lt;li&gt;Access to the Robinhood Employee Fund that gives eligible US employees the opportunity to invest in a private employee fund that provides exposure to Robinhood Ventures funds.&lt;/li&gt; &lt;li&gt;Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not.&lt;/li&gt; &lt;li&gt;Lifestyle wallet - a highly flexible benefits spending account for wellness, learning, and more&lt;/li&gt; &lt;li&gt;Employer-paid life &amp;amp; disability insurance, fertility benefits, and mental health benefits&lt;/li&gt; &lt;li&gt;Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!&lt;/li&gt; &lt;li&gt;Exceptional office experience with catered meals, events, and comfortable workspaces.&lt;/li&gt; &lt;/ul&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;strong&gt;In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.&lt;/p&gt; &lt;p&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;Base Pay Range:&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$154,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$181,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;title&quot;&gt;Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$135,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$159,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;title&quot;&gt;Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$120,000&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$141,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;Click &lt;a href=&quot;https://careers.robinhood.com/benefits&quot; target=&quot;_blank&quot;&gt;here&lt;/a&gt; to learn more about our Total Rewards, which vary by region and entity.&lt;/p&gt; &lt;p&gt;If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;AI Usage Disclosure:&lt;/strong&gt; Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Application Limit:&lt;/strong&gt; Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.&lt;/p&gt; &lt;p&gt;Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&amp;nbsp;&lt;a href=&quot;https://careers.robinhood.com/applicantprivacypolicy&quot; target=&quot;_blank&quot;&gt;Privacy Policy&lt;/a&gt; for your country of application.&lt;/p&gt;&lt;/div&gt;",
+      "remote": false,
+      "raw_id": "8502582",
+      "extra": {
+        "departments": [
+          "ENG Platforms"
+        ],
+        "metadata": [
+          {
+            "id": 4288026,
+            "name": "Careers Page Bucket",
+            "value": "DATA/AI/ML",
+            "value_type": "single_select"
+          }
+        ]
+      },
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "spark",
+        "python",
+        "sql"
+      ],
+      "score": 80,
+      "directness": 100
+    },
+    {
+      "source": "linkedin",
+      "company": "Jefferies",
+      "title": "Data Engineer - Loan IQ",
+      "location": "New York City Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-loan-iq-at-jefferies-4504049517",
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "description": "Data Engineer for Data warehousing and Reporting efforts Required Skills : Data modeling, data extraction, data structuring, data warehouse logical and physical design and implementation Required Toolset : Snowflake (and related tools such as DBT), Oracle, C#, SIGMA Desired toolset additions : AWS, SQL Server, Python Desired skills (extremely valuable) : Loan IQ platform, Loan IQ data model knowledge, previous experience reporting with Loan IQ, Clearpar Desired business knowledge : Syndicated loans and trading",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-loan-iq-at-jefferies-4504049517",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "dbt",
+        "python",
+        "sql",
+        "aws"
+      ],
+      "score": 60,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Amazon",
+      "title": "Data Engineer I, Advertising Demand Enablement &amp; Product Ops (DEPO)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-i-advertising-demand-enablement-product-ops-depo-at-amazon-4504301269",
+      "posted_at": "2026-12-19T00:00:00+00:00",
+      "description": "Description Our team builds and owns the core advertising datasets for Amazon DSP, used every day by product, sales and finance teams to make decisions. As a Data Engineer, you'll help build the trusted data foundation behind Amazon Ads analytics, serving both the people who ask business questions and the AI agents that increasingly answer them. You'll partner with software engineers, data scientists, analysts and product managers to turn business needs into reliable data products. It's a chance to learn modern data engineering at Amazon scale and see your work show up in the metrics and reviews that shape Amazon Ads. Key job responsibilities Design, build and maintain production ETL/ELT pipelines using SQL, Python, PySpark, AWS Glue and EMR to deliver reliable, scalable datasets for analytics and AI use cases Develop core datasets from internal data lakes and S3 sources to support product, sales and finance decision-making Model tables using sound dimensional modeling practices, working with structured and semi-structured data in Apache Iceberg on S3 Implement data quality checks, monitoring and alerting for owned tables, covering completeness, uniqueness and metric anomalies Define and document data definitions, schemas and metadata to support ad-hoc analysis, standard reporting and AI-driven analytics Follow engineering best practices, including code reviews, unit and integration testing, and CI/CD deployments through infrastructure as code Partner with PMs, analysts, data scientists and other engineering teams to gather requirements and deliver end-to-end data solutions Migrate legacy Redshift workloads to modern compute platforms, validating output parity before cutover Optimize pipeline performance and cost through partitioning, file compaction and right-sized compute Participate in the team's on-call rotation, troubleshooting and resolving pipeline and data issues Basic Qualifications 2+ years of data engineering experience Experience with data modeling, warehousing and building ETL pipelines Experience with SQL Experience with one or more query language (e.g., SQL, PL/SQL, DDL, MDX, HiveQL, SparkSQL, Scala) Experience with one or more scripting language (e.g., Python, KornShell) Currently has, or is in the process of obtaining, a Bachelor's degree or above in Computer Science, Computer Engineering, Information Management, Information Systems, or other related discipline Preferred Qualifications Experience with big data technologies such as: Hadoop, Hive, Spark, EMR Experience with any ETL tool like, Informatica, ODI, SSIS, BODI, Datastage, etc. Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits. USA, NY, New York - 111,400.00 - 185,000.00 USD annually Company - Amazon Advertising LLC Job ID: A10633563",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-i-advertising-demand-enablement-product-ops-depo-at-amazon-4504301269",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 2,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "spark",
+        "hadoop",
+        "redshift",
+        "informatica",
+        "python",
+        "sql",
+        "aws"
+      ],
+      "score": 50,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "MACHINE LEARNING TECHNOLOGIES LLC",
+      "title": "Kafka Application Developer",
+      "location": "Weehawken, NJ",
+      "url": "https://www.linkedin.com/jobs/view/kafka-application-developer-at-machine-learning-technologies-llc-4504420520",
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "description": "Home About Adaptive AI Industries Consulting Jobs Portal Contact Us Home About Adaptive AI Industries Consulting Jobs Portal Contact Us Job Description Job Overview Job ID: J58686 Job Title: Kafka Application Developer Location: Weehawken, NJ Duration: 24 Months + Extension Domain Exposure: Healthcare Client: To Be Discussed Later Employment Type: W-2, 1099, C2C Work Authorization: US Citizen, Green Card, H-1B, OPT-EAD, CPT, Other View All Jobs Similar Jobs Kafka Developer - Dallas, TX java Architect: Java micros... - Richmond, VA Big data Tech Lead - Hadoop... - Cary, NC Big Data/Hadoop Developer w... - Capgemini America, Inc., Chicago, IL Kafka Cloud Engineer - chicago, IL Job Title: Kafka Application Developer Location: Weehawken, NJ(Remote) Duration: 24 Months + Extension Bill Rate: $74/hour (C2C) Job Type: W-2, 1099, C2C Client: To Be Discussed Later Work Authorization: US Citizen, Green Card, OPT-EAD, CPT, H-1B, H4-EAD, Other Job Description: We are looking for an experienced Kafka Application Developer with strong hands-on expertise in Apache Kafka, Java, Spring Boot, and Spring Kafka. The candidate will be responsible for designing, developing, and maintaining real-time data streaming applications and event-driven architectures. Key Responsibilities: Develop Kafka producers and consumers using Java, Spring Boot, and Spring Kafka. Design and implement real-time data streaming and ingestion pipelines. Build Kafka Streams applications for data transformation, aggregation, filtering, and enrichment. Develop Kafka Connect integrations and implement CDC using Debezium. Integrate Kafka with databases, Snowflake, Databricks, and Apache Spark. Implement serialization and deserialization using JSON, Avro, and Protobuf. Optimize Kafka performance, troubleshoot consumer lag, message failures, and processing bottlenecks. Implement retries, dead-letter topics, SSL/TLS, and SASL security. Support unit testing, integration testing, CI/CD deployments, and production application support. Required Skills: Apache Kafka Java, Spring Boot, Spring Kafka Kafka Producers and Consumers Kafka Streams and Kafka Connect Debezium / Change Data Capture (CDC) JSON, Avro, Protobuf Snowflake / Databricks / Apache Spark Jenkins / GitHub Actions / Azure DevOps Apply Now Equal Opportunity Employer We are an equal opportunity employer. All aspects of employment including the decision to hire, promote, discipline, or discharge, will be based on merit, competence, performance, and business needs. We do not discriminate on the basis of race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, national origin, citizenship/ immigration status, veteran status, or any other status protected under federal, state, or local law. Home | About | Adaptive AI | Industries | Consulting | Contact Us © 2004-2026, Machine Learning Technologies LLC, or its affiliates",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/kafka-application-developer-at-machine-learning-technologies-llc-4504420520",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "spark",
+        "kafka",
+        "hadoop",
+        "azure"
+      ],
+      "score": 45,
+      "directness": 35
+    }
+  ]
+}

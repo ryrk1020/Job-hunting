@@ -1,14 +1,13 @@
-# Latest Jobs (8)
+# Latest Jobs (7)
 
-_Generated 2026-12-22 13:27 UTC_
+_Generated 2026-12-23 13:07 UTC_
 
 | # | Score | Posted | Source | Company | Title | Location | Link |
 |---|-------|--------|--------|---------|-------|----------|------|
-| 1 | 120 | 2026-12-21 | linkedin | Slalom | Slalom Flex (Project-Based) - Data Engineer | Dallas, TX | [apply](https://www.linkedin.com/jobs/view/slalom-flex-project-based-data-engineer-at-slalom-4469078326) |
-| 2 | 115 | 2026-12-16 | linkedin | SailPoint | Data Platform Engineer | Dallas County, TX | [apply](https://www.linkedin.com/jobs/view/data-platform-engineer-at-sailpoint-4502790175) |
-| 3 | 75 | 2026-12-17 | linkedin | Moxie Pest Control | UI/UX Business Intelligence Developer | Irving, TX | [apply](https://www.linkedin.com/jobs/view/ui-ux-business-intelligence-developer-at-moxie-pest-control-4502322801) |
-| 4 | 80 | 2026-12-21 | greenhouse | robinhood | Analytics Engineer, Finance & Strategy | Menlo Park, CA | [apply](https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&gh_jid=8464636) |
-| 5 | 75 | 2026-12-18 | linkedin | Amazon | Data Engineer I, Veritas, Security Tools Foundation | Austin, TX | [apply](https://www.linkedin.com/jobs/view/data-engineer-i-veritas-security-tools-foundation-at-amazon-4503917093) |
-| 6 | 65 | 2026-12-16 | linkedin | Yami | Data Analyst | Brea, CA | [apply](https://www.linkedin.com/jobs/view/data-analyst-at-yami-4492121236) |
-| 7 | 50 | 2026-12-18 | linkedin | Kiewit | Data Engineer | Omaha, NE | [apply](https://www.linkedin.com/jobs/view/data-engineer-at-kiewit-4486511732) |
-| 8 | 25 | 2026-12-17 | linkedin | PURVIEW | Databricks Engineer | Washington, DC | [apply](https://www.linkedin.com/jobs/view/databricks-engineer-at-purview-4502424699) |
+| 1 | 145 | 2026-12-22 | linkedin | Vanguard | Data Analyst, Specialist | Dallas, TX | [apply](https://www.linkedin.com/jobs/view/data-analyst-specialist-at-vanguard-4503279619) |
+| 2 | 110 | 2026-12-21 | linkedin | Marlabs | Data Platform Engineer | Plano, TX | [apply](https://www.linkedin.com/jobs/view/data-platform-engineer-at-marlabs-4504034209) |
+| 3 | 85 | 2026-12-21 | linkedin | KPG99 INC | AWS Data Engineer | Malvern, PA | [apply](https://www.linkedin.com/jobs/view/aws-data-engineer-at-kpg99-inc-4504831667) |
+| 4 | 80 | 2026-12-22 | greenhouse | robinhood | Analytics Engineer, Platforms Data Science | Menlo Park, CA | [apply](https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582) |
+| 5 | 60 | 2026-12-21 | linkedin | Jefferies | Data Engineer - Loan IQ | New York City Metropolitan Area | [apply](https://www.linkedin.com/jobs/view/data-engineer-loan-iq-at-jefferies-4504049517) |
+| 6 | 50 | 2026-12-19 | linkedin | Amazon | Data Engineer I, Advertising Demand Enablement &amp; Product Ops (DEPO) | New York, NY | [apply](https://www.linkedin.com/jobs/view/data-engineer-i-advertising-demand-enablement-product-ops-depo-at-amazon-4504301269) |
+| 7 | 45 | 2026-12-21 | linkedin | MACHINE LEARNING TECHNOLOGIES LLC | Kafka Application Developer | Weehawken, NJ | [apply](https://www.linkedin.com/jobs/view/kafka-application-developer-at-machine-learning-technologies-llc-4504420520) |
