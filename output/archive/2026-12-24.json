@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-24T13:10:38.140792+00:00",
+  "count": 3,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "Lockheed Martin",
+      "title": "Data Analyst - Level 2",
+      "location": "Fort Worth, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-level-2-at-lockheed-martin-4502894819",
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "description": "Standard Job Description You will be a Data Analyst - Level 2. What You Will Be Doing As a Data Analyst - Level 2 supporting the Sustainment Spares Modeling and Demand Planning Team in Fort Worth, TX, you will serve as a critical link between data, decision-making, and mission success. In this, you will apply your analytical skills to forecast spares needs, streamline supply chain operations, and support the sustainment of advanced defense systems. You’ll work closely with internal teams and external customers to identify data trends, automate processes, and recommend solutions that improve efficiency and readiness. This position offers a unique opportunity to blend technical expertise with real-world operational impact in a fast-paced, collaborative environment. Key Responsibilities Collaborate across internal teams and with external customers to assess and plan for spares and data needs that support mission readiness. Analyze large and complex datasets to uncover trends, inefficiencies, and opportunities for process improvement. Develop and automate data pipelines and reporting dashboards to streamline analytics and enhance decision-making. Evaluate maintenance plan changes for supportability and assess spare part compatibility for deploying aircraft. Support internal planning by tracking team deliverables and identifying risks or opportunities for better performance. Provide data-driven recommendations that enable quick, informed decisions by execution teams and leadership. Drive continuous improvement by identifying and implementing process automation solutions and efficiency enhancements. Participate in frequent customer engagements and provide data insights that align with their sustainment needs. Maintain awareness of evolving program requirements and integrate relevant data inputs to adjust forecasting models. What’s In It For You From onsite to remote, we offer flexible work schedules to comprehensive benefits investing in your future and security, Learn more about Lockheed Martin’s comprehensive benefits package here. Do you want to be part of a company culture that empowers employees to think big, lead with a growth mindset, and make the impossible a reality? We provide the resources and give you the flexibility to enable inspiration and focus - if you have the passion and courage to dream big, work hard, and have fun doing what you love then we want to build a better tomorrow with you. Further Information About This Opportunity This position is in Fort Worth, TX Discover Fort Worth . Basic Qualifications Bachelor’s degree from an accredited college, OR equivalent combination of education and experience Demonstrated Data Analytics experience, working with large datasets (i.e. system level extraction, formatting, ingestion/aggregation, and/or processing data) Demonstrated experience with statistics with strong analytical and problem-solving skills Demonstrated experience with programming and query development (i.e. C++, Python, SQL) Desired Skills Background in STEM related field, Operations Research, Statistics, Data Analytics, Applied Mathematics, Decision Sciences, Data Science, Computer Science, Data Engineering or Supply Chain Management Root-Cause Corrective-Action knowledge/ability Prior US Military background in logistics disciplines, primarily supply and/or maintenance is a plus Spares determination modeling or inventory analysis experience; Readiness Based Spares (RBS) experience a plus Excellent organizational skills, communication skills, ability to make presentations, and assertive personality in getting a response or action completed Experience with python, VBA or SQL, HANA and/or Tableau Experience mining SAP data such as inventory movements Demonstrated experience with project management (i.e. managing cost, schedule, deadlines) Pay Information Full-Time Salary Range: $70500.00 - $130900.00 At Lockheed Martin, we know mission success starts with taking care of our people. Our Total Rewards program is designed to attract top talent, support your well-being, and help you grow—both professionally and personally. The salary range for this position is as listed on the requisition. Please note that the salary information listed is a general guideline only. Lockheed Martin considers factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience, education/ training, key skills as well as market(work location) and business considerations when extending an offer. Benefits offered: Medical, Dental, Vision, Flexible work arrangements and schedules (e.g., 4x10), 401(k) match, Paid time off, Holidays, Parental Leave, EAP, Flexible Spending Accounts, Education Assistance, Life Insurance, Short-Term Disability, and Long-Term Disability. Annual short-term and/or long-term incentive compensation programs may be offered depending on the position. Payments under these annual programs are not guaranteed and can vary from year to year and are tied to a range of performance metrics. For (Washington state applicants only) Non-represented full-time employees: accrue at least 10 hours per month of Paid Time Off (PTO) to be used for incidental absences and other reasons; receive at least 90 hours for holidays. Represented full time employees accrue 6.67 hours of Vacation per month; accrue up to 52 hours of sick leave annually; receive at least 96 hours for holidays. PTO, Vacation, sick leave, and holiday hours are prorated based on start date during the calendar year.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-analyst-level-2-at-lockheed-martin-4502894819",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": 52000,
+      "tech_tags": [
+        "tableau",
+        "python",
+        "sql"
+      ],
+      "score": 95,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "TikTok",
+      "title": "Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-graduate-data-platfrom-tiktok-bp-2027-start-at-tiktok-4504910221",
+      "posted_at": "2026-12-23T00:00:00+00:00",
+      "description": "Responsibilities As a data engineer in the data platform team, you will have the opportunity to build, optimize and grow one of the largest data platforms in the world. You'll have the opportunity to gain hands-on experience on all kinds of systems in the data platform ecosystem. Your work will have a direct and huge impact on the company's core products as well as hundreds of millions of users. We are looking for talented individuals to join our team. As a graduate, you will get opportunities to pursue bold ideas, tackle complex challenges, and unlock limitless growth. Successful candidates must be able to commit to an onboarding date by the end of the year. Please state your availability and graduation date clearly in your resume. Candidates can apply to a maximum of two positions and will be considered for jobs in the order you apply. The application limit is applicable to our Company and its affiliates' jobs globally. Applications will be reviewed on a rolling basis - we encourage you to apply early. Responsibilities: Design and build data transformations efficiently and reliably for different purposes (e.g. reporting, growth analysis, multi-dimensional analysis); Design and implement reliable, scalable, robust and extensible big data systems that support core products and business; Establish solid design and best engineering practice for engineers as well as non-technical people. Requirements Minimum Qualifications: Individuals who are completing or have recently completed a Bachelor's degree in Software Development, Computer Science, Computer Engineering or a related discipline. Experience in the Big Data technologies(Hadoop, M/R, Hive, Spark, Metastore, Presto, Flume, Kafka, ClickHouse, Flink etc.); Experience with performing data analysis, data ingestion and data integration; Preferred Qualifications: Individuals who are completing or have recently completed a Master's degree in Software Development, Computer Science, Computer Engineering or a related discipline. Experience with ETL(Extraction, Transformation &amp; Loading) and architecting data systems; Experience with schema design, data modeling and SQL queries; Passionate and self-motivated about technologies in the Big Data area.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-graduate-data-platfrom-tiktok-bp-2027-start-at-tiktok-4504910221",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "spark",
+        "kafka",
+        "hadoop",
+        "sql"
+      ],
+      "score": 95,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Experis",
+      "title": "Databricks Engineer",
+      "location": "Austin, TX",
+      "url": "https://www.linkedin.com/jobs/view/databricks-engineer-at-experis-4504979844",
+      "posted_at": "2026-12-24T00:00:00+00:00",
+      "description": "Our client, a technology and data engineering organization, is seeking a Databricks Engineer to join their team. As a Databricks Engineer, you will be part of the Data Engineering organization supporting delivery across analytics and data platform initiatives. The ideal candidate will have strong Azure DataBricks development expertise, deep Python/PySpark and SQL data engineering skills, and the ability to handle large, complex datasets while collaborating effectively in an Agile delivery environment. Job Title: Databricks Engineer Location: Remote (Preferred) / Austin, TX What's the Job? Design, develop, and maintain Azure Data Bricks data engineering solutions, including Databricks Notebooks and Delta Lake architecture. Build and optimize ETL/ELT pipelines using Python, PySpark, and SQL within an Azure environment. Handle large and complex datasets, ensuring reliable processing and maintainable data workflows. Leverage orchestration and frameworks such as Airflow as needed to support ETL pipeline execution. Support delivery activities across the application lifecycle, including Agile development, support, and deployment across the delivery landscape. What's Needed? At least 2 full years of recent Azure Data Bricks experience. In-depth knowledge of Azure Cloud services and strong data engineering expertise using Python, PySpark, and SQL. Experience with data platforms and databases such as Snowflake, Oracle, Synapse, or similar technologies. Solid understanding of Databricks Delta Lake architecture and practical experience working with Databricks Notebooks. Flexibility to work across delivery needs, including Agile application development, support, and deployment. What's in it for me? Opportunity to contribute to modern data engineering solutions on Azure DataBricks and Delta Lake. Work on complex, large-scale datasets and build robust data pipelines. Collaborate in an Agile delivery environment with cross-functional engineering activities. Engage in both development and operational support activities across the delivery lifecycle. Mandatory team interview to ensure alignment and fit for the role. If this is a role that interests you and you'd like to learn more, click apply now and a recruiter will be in touch with you to discuss this great opportunity. We look forward to speaking with you! About ManpowerGroup, Parent Company of: Manpower, Experis, Talent Solutions, and Jefferson Wells. ManpowerGroup® (NYSE: MAN), the leading global workforce solutions company, helps organizations transform in a fast-changing world of work by sourcing, assessing, developing, and managing the talent that enables them to win. We develop innovative solutions for hundreds of thousands of organizations every year, providing them with skilled talent while finding meaningful, sustainable employment for millions of people across a wide range of industries and skills. Our expert family of brands – Manpower, Experis, Talent Solutions, and Jefferson Wells – creates substantial value for candidates and clients across more than 75 countries and territories and has done so for over 70 years. We are recognized consistently for our diversity - as a best place to work for Women, Inclusion, Equality and Disability and in 2023 ManpowerGroup was named one of the World's Most Ethical Companies for the 14th year - all confirming our position as the brand of choice for in-demand talent.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/databricks-engineer-at-experis-4504979844",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "spark",
+        "airflow",
+        "python",
+        "sql",
+        "azure"
+      ],
+      "score": 65,
+      "directness": 35
+    }
+  ]
+}
