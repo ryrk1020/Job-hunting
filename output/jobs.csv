@@ -1,4 +1,1 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
-65,35,2026-12-24T00:00:00+00:00,linkedin,IMCS Group,Industrial Analytics Engineer,"Austin, TX",https://www.linkedin.com/jobs/view/industrial-analytics-engineer-at-imcs-group-4505212645,,,0,"tableau,power bi,python,sql",data,False,
-60,35,2026-12-20T00:00:00+00:00,linkedin,San Jacinto College,Data Scientist II,"Pasadena, TX",https://www.linkedin.com/jobs/view/data-scientist-ii-at-san-jacinto-college-4503604996,,,3,"python,sql",data,False,
-60,55,2026-12-24T08:20:20+00:00,remoteok,Solvative,AI/ML Engineer,Asia,https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508,,,3,"aws,azure,gcp",data,False,
