@@ -1,1 +1,4 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
+100,35,2026-12-23T00:00:00+00:00,linkedin,Randstad Digital Americas,Jr Data Engineer,"Richardson, TX",https://www.linkedin.com/jobs/view/jr-data-engineer-at-randstad-digital-americas-4506113071,70000,85000,1,"snowflake,airflow,dbt,power bi,python,sql,aws",data,True,
+100,35,2026-12-26T00:00:00+00:00,linkedin,Deloitte,Data Engineer II,"San Diego, CA",https://www.linkedin.com/jobs/view/data-engineer-ii-at-deloitte-4480193300,91100,179500,2,"snowflake,databricks,tableau,python,sql,aws,azure,gcp",data,False,
+100,35,2026-12-26T00:00:00+00:00,linkedin,Deloitte,Data Engineer II,"Miami, FL",https://www.linkedin.com/jobs/view/data-engineer-ii-at-deloitte-4480194273,91100,179500,2,"snowflake,databricks,tableau,python,sql,aws,azure,gcp",data,False,
