@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-12-28T15:20:22.983285+00:00",
+  "count": 5,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "Archer",
+      "title": "Data Analyst, Specialist",
+      "location": "Dallas, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-specialist-at-archer-4505541966",
+      "posted_at": "2026-12-28T00:00:00+00:00",
+      "description": "Archer is collaborating with Vanguard to connect them with exceptional professionals for this role. Sales &amp; Advice Analytics team is seeking an experienced analyst to join us on our analytic journey. The team currently supports Human Channel &amp; Advice business leaders in Workplace division. Core deliverables include: strategic analytics work to support various Human Channel initiatives. Development/maintenance of dashboards to gauge and monitor sales performance. Our work encompasses data wrangling, reporting, dashboard development, strategy formulation, and advanced modeling. Collaboration with cross-functional teams is essential, as we partner with various analytics teams Data Management and Analysis Acquire and compile structured and unstructured data, verifying its quality, accuracy, and reasonableness. Perform analyses of historical data to surface trends and insights using advanced analytical methods. Develop expertise in key subject areas (e.g., audience targeting, client journey, marketing/sales channel usage). Reporting and Visualization Prepare and deliver visualizations and internal presentations that translate analytic insights into tangible, actionable solutions for business partners to implement. Develop, own, and manage recurring analytic or reporting processes. Project Management and Strategy Engage with internal partners to understand business strategy, questions, and goals. Bring structure to business requests, translate requirements into an analytical project approach, and lead projects through completion. Delegate tasks and provide tactical and strategic guidance to peers. Proactively identify opportunities within the business to contribute to its growth and success. Participate in special projects and perform other duties as assigned. Cross-Functional Collaboration Partner with teams in PFSA, PFS, Finance etc. to deliver integrated insights. Participate in cross-divisional data projects and resolve operational challenges. Qualifications Experience: Over five years in analytics, data science, or business intelligence. Education: Bachelor's degree in a relevant field; master’s or PhD preferred. Technical Skills: Proficiency in SQL, Tableau, Python, PySpark and cloud platforms like AWS and Snowflake. Communication Skills: Strong skills in communication, presentation development, and stakeholder engagement. Data Visualization: Experience with tools like Tableau and Power BI. Analytics/Modeling Knowledge: Strong understanding of analytics principles and strategies (e.g., A/B testing, traditional modeling techniques, forecasting etc.). Special Factors Sponsorship Vanguard is not offering visa sponsorship for this position. About Vanguard At Vanguard, we don't just have a mission—we're on a mission. To work for the long-term financial wellbeing of our clients. To lead through product and services that transform our clients' lives. To learn and develop our skills as individuals and as a team. From Malvern to Melbourne, our mission drives us forward and inspires us to be our best. How We Work Vanguard has implemented a hybrid working model for the majority of our crew members, designed to capture the benefits of enhanced flexibility while enabling in-person learning, collaboration, and connection. We believe our mission-driven and highly collaborative culture is a critical enabler to support long-term client outcomes and enrich the employee experience.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-analyst-specialist-at-archer-4505541966",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "spark",
+        "tableau",
+        "power bi",
+        "python",
+        "sql",
+        "aws"
+      ],
+      "score": 130,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Archer",
+      "title": "Data Scientist Associate (Payments Data and Analytics)",
+      "location": "Plano, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-associate-payments-data-and-analytics-at-archer-4506351048",
+      "posted_at": "2026-12-25T00:00:00+00:00",
+      "description": "Archer is collaborating with J.P. Morgan to connect them with exceptional professionals for this role. Job Description Join a Payments Data and Analytics team that builds data products used to improve how clients run and grow their businesses. You will work on high-impact analytics and generative AI solutions across large, complex payment data sets. You will collaborate with product, engineering, and business partners to deliver insights and decision tools. This role offers opportunities to use modern data platforms and develop client-facing solutions at scale. As a Data Scientist-Associate in Payments Data and Analytics, you execute analytics initiatives that improve payment performance and enable product innovation. You translate business goals into data requirements, models, and measurable deliverables. You develop analyses, data products, and generative AI solutions that produce actionable insights for stakeholders and clients. You partner with cross-functional teams to productionize resilient analytics and AI applications. You contribute to continuous improvement through strong documentation, testing, and change-control practices. Job responsibilities Define analytic projects by translating business objectives into clear problem statements, success metrics, and delivery plans. Develop analyses and deliverables that align to agreed requirements, timelines, and stakeholder expectations. Build datasets, queries, and reusable tables to enable scalable analytics and reporting. Create visualizations and decision-support tools that communicate insights to technical and non-technical audiences. Recommend actionable performance improvements to clients based on payment and transaction behavior patterns. Productionize interactive analytics and AI applications with a focus on resiliency, usability, and supportability. Identify opportunities to enhance existing analytics products and propose improvements grounded in data. Partner with data owners and platform teams to evolve data models for future analytics and product capabilities. Collaborate with business leaders, end users, and development teams to confirm business value and prioritize work. Apply quality assurance, change-control, and testing practices for updates to code, models, and data products. Support users by addressing questions, incorporating feedback, and improving documentation and training materials. Required Qualifications, Capabilities, And Skills Bachelor's or master's degree in engineering, computer science, statistics, mathematics, or a related quantitative field. 1 year of experience delivering analytics in a big data environment in a self-directed role. Experience using SQL (Snowflake) and Python to build analyses and data products. Experience applying generative AI tools or techniques to analytics, automation, or decision-support use cases. Understanding of algorithms, data structures, and software engineering fundamentals. Demonstrated ability to define key performance indicators and performance metrics from data. Experience sourcing, assessing, and shaping data for analysis, including improving data structures and query performance. Ability to document analytics requirements, assumptions, and deliverables in partnership with stakeholders. Ability to present insights clearly to varied audiences. Ability to translate strategy into measurable deliverables through structured problem solving. Preferred Qualifications, Capabilities, And Skills Experience in payments, merchant services, or adjacent transaction-driven industries. Experience building and evaluating generative AI solutions (for example, prompt design, retrieval-augmented generation patterns, or model evaluation). Experience deploying analytics or AI applications into production with monitoring and support practices. Experience building data visualizations and dashboards for business users. Experience partnering with product and engineering teams to deliver analytics capabilities on shared platforms. ABOUT US JPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation. JPMorgan Chase &amp; Co. is an Equal Opportunity Employer, including Disability/Veterans About The Team J.P. Morgan's Commercial &amp; Investment Bank is a global leader across banking, markets, securities services and payments. Corporations, governments and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial &amp; Investment Bank provides strategic advice, raises capital, manages risk and extends liquidity in markets around the world.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-scientist-associate-payments-data-and-analytics-at-archer-4506351048",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 1,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "python",
+        "sql"
+      ],
+      "score": 125,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Brillfy Technology Inc",
+      "title": "Data Engineer",
+      "location": "Irving, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-brillfy-technology-inc-4506185256",
+      "posted_at": "2026-12-23T00:00:00+00:00",
+      "description": "Job Title: Data Engineer with Healthcare Integration Experience Location: Irving, TX Long Term Contract Only on W2 Job Description We are seeking an experienced Data Engineer with strong expertise in healthcare data integration and cloud-based data engineering. The ideal candidate will be responsible for developing and maintaining scalable data pipelines, integrating healthcare data from multiple sources, and ensuring data quality and reliability. Required Skills Strong experience in Python and SQL. Hands-on experience with REST APIs and data integration. Expertise in ETL/ELT pipeline development. Experience with Azure Data Factory (ADF). Knowledge of healthcare data integration and healthcare data workflows. Strong troubleshooting and data validation skills.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-brillfy-technology-inc-4506185256",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "python",
+        "sql",
+        "azure"
+      ],
+      "score": 85,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Artech",
+      "title": "Azure Data Engineer",
+      "location": "Weehawken, NJ",
+      "url": "https://www.linkedin.com/jobs/view/azure-data-engineer-at-artech-4506310553",
+      "posted_at": "2026-12-28T00:00:00+00:00",
+      "description": "Job Title: Azure Data Engineer Job ID: 118976-1 Location: Weehawken NJ- Hybrid - 3 days a week Duration: 6 months Pay Range: $40-$45/hr on W2 without any benefits Role Descriptions Python &amp; SQL – Data processing, transformation, complex queries, and performance optimization. ETL/ELT &amp; Data Pipelines – Data integration, pipeline development, and orchestration using tools such as Apache Airflow or Azure Data Factory. Big Data Technologies – Apache Spark, PySpark, and distributed data processing. Cloud Data Platforms (AWS / Azure / GCP) – Cloud-based data engineering and storage solutions. Snowflake / Databricks – Cloud data warehousing, lakehouse architecture, and data transformation. Data Modeling &amp; Data Warehousing – Dimensional modeling, star/snowflake schemas, and data quality management. Essential Skills: Azure Data Engineer Skills: Digital : Client Azure~Digital : Python~Digital : Databricks~Azure Data Factory Experience Required: 8-10",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/azure-data-engineer-at-artech-4506310553",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": 40000,
+      "salary_max": 45000,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "spark",
+        "airflow",
+        "python",
+        "sql",
+        "aws",
+        "azure",
+        "gcp"
+      ],
+      "score": 80,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "QUANTEAM - North America (RAINBOW PARTNERS Group)",
+      "title": "Data Engineer (Python / AWS &amp; AI)",
+      "location": "Houston, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-python-aws-ai-at-quanteam-north-america-rainbow-partners-group-4500778242",
+      "posted_at": "2026-12-24T00:00:00+00:00",
+      "description": "As the founding entity of RAINBOW PARTNERS, Quanteam is a consulting firm specialized in Banking, Finance, and Financial Services. Through our core human values – proximity, teamwork, diversity, excellence – our 1000 expert consultants, hailing from 35 different nationalities, collaborate across 13 international offices: Paris, Lyon, New York, Montreal, London, Brussels, Luxembourg, Geneva, Lisbon, Porto, Casablanca, Madrid and Singapore. We are looking for a Data Engineer to join our Power Markets data team, working on critical pipelines that support energy trading and market operations across North America. What you'll do Build and maintain robust, production-grade data pipelines on AWS to process ISO market data (settlements, auctions, congestion rights). You'll work on incremental loads, data quality frameworks, and cloud-native orchestration in a fast-moving energy environment. Must have Python (pandas/Polars, clean modular code, pytest) SQL — complex queries, CTEs, window functions — SQL Server/T-SQL preferred PySpark via AWS Glue or Databricks Incremental/change-only loads, idempotent reruns, partitioning Data quality: row reconciliation, schema validation, audit logging AWS: S3, Glue, Lambda, Step Functions, Batch, Athena, EventBridge, Redshift, CloudWatch, Secrets Manager Snowflake (Python connector, key-pair auth, data shares) Git + CI/CD (GitHub Actions or equivalent), Docker Nice to have Databricks: Delta Lake, Unity Catalog, workflows Azure: Blob/ADLS Gen2, ADF, Key Vault, Entra ID Terraform / CloudFormation / CDK Plotly Dash or Streamlit Selenium / Playwright Energy market data knowledge (ISO, Yes Energy, etc.) AWS, Azure or Databricks certification",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-python-aws-ai-at-quanteam-north-america-rainbow-partners-group-4500778242",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": 35000,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "spark",
+        "redshift",
+        "python",
+        "sql",
+        "aws",
+        "azure"
+      ],
+      "score": 50,
+      "directness": 35
+    }
+  ]
+}
