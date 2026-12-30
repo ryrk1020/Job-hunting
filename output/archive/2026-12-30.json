@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-30T13:40:19.087727+00:00",
+  "count": 4,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "Numeric",
+      "title": "Software Engineer, Data Platform",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-data-platform-at-numeric-4467293493",
+      "posted_at": "2026-12-30T00:00:00+00:00",
+      "description": "Why Numeric Every business runs on accounting, but the systems underneath it were built for a different era. Today’s ERPs don’t store a company’s financial data. They store a diluted copy of it. Every contract, lease, and invoice gets flattened into a journal entry, and the context that made it meaningful is thrown away. That’s why accounting teams spend every month re-checking numbers, stitching together spreadsheets, and waiting on engineering, and why AI struggles to do real accounting work. Accounting doesn’t have a reporting problem. It has a data problem. Enter Numeric: the data platform finance teams run on. We started with the month-end close, where the data problem hurts most, and hundreds of finance teams now run their close on Numeric. That work led us to rebuild the system of record itself. In September 2026 we launched the Financial Data Platform (FDP) , a platform built for the agent era. Instead of a journal entry, the real business object enters the system and the accounting is derived from it. Every number is traceable to its source, reporting works on any dimension, and accountants and AI agents finally have enough context to work together. While others bolted AI features onto the old data model, we built a new one. We have a growing base of customers who love our product, including Anthropic, Plaid, Brex, Betterment, Wealthfront, and Asana. We’ve raised $89M from top-tier investors including IVP, Menlo Ventures, Founders Fund, and 8VC, along with founders and executives from Ramp, Segment, and other category-defining companies. We’re in-person, with teams in New York, San Francisco, and London, and we just shipped the product that will define our next decade. There’s never been a better time to join. About The Role Numeric’s product is, at bottom, data: your accounting history, your ability to pass an audit, your capacity to catch mistakes before your auditors do. The Data Infrastructure team builds the financial data plane that makes that possible — the lakehouse that ingests raw data from ERPs, banks, payment processors, and customer warehouses, transforms it into typed canonical tables, and serves it to our accounting modules, reporting engine, and AI agents. We’re mid-way through a deliberate architectural bet (ClickHouse-backed lakehouse, SQLMesh, per-tenant isolation) and it is the layer we expect to carry the most new investment this year. Every engineer on the team owns a slice of the architecture end to end. What You Might Work On Ingestion at scale: incremental, watermark-based extraction from API sources (NetSuite, Stripe, Brex, Ramp, HubSpot…), file-based S3 inboxes, and Postgres → ClickHouse replication — and making each new source cheap to add. Data contracts &amp; typed source data: stop downstream consumers from touching untyped raw JSON; enforce schemas at the boundary and make datasets discoverable. Data Lakehouse schema management: a single declare → codegen → apply pipeline so schema intent is codified, reviewable, and applied consistently across tenants. Data Security: Scoping queries, building ACLs, and ensuring that we never, ever compromise our customer’s trust Batch processing &amp; event-driven accounting: decouple event processing from downstream failures; give operators clear “what ran, what failed, and why” answers. Data correctness &amp; observability: completeness checks rooted in platform data, ingestion health, two-phase re-ingest, and explanatory links from ledger entries back to raw events. Reporting scalability: the query patterns and materializations that let reporting drill from a board-level P&amp;L to a single transaction without falling over. Tons of other stuff! You might be a great fit if you… Have built or operated data pipelines / lakehouse / warehouse systems in production and have opinions about ETLs, idempotency, watermarks, and backfills. Treat auditability and “fail early, fail explicitly” as design constraints, not afterthoughts. Are comfortable across the stack: TypeScript services, SQL (ClickHouse and Postgres), and transformation tooling like SQLMesh or dbt. Like being close to the consumers of your data — accounting module engineers, the reporting team, and agents — and shaping the interfaces they use. Want to learn how accountants think about source data, completeness, and close, and let that shape what you build. What You Need 3+ years of software engineering experience, with meaningful time on data-intensive systems. Strong SQL and a working understanding of columnar stores, partitioning, and query performance. Experience with a modern transformation / orchestration stack (SQLMesh, dbt, Dagster, Airflow, or similar). Strong general-purpose programming (we’re primarily TypeScript, with Python mixed in). Nice to have ClickHouse, Iceberg, or Athena experience. Multi-tenant data isolation, PII handling, or SOC 2 / audit-driven controls. Prior exposure to financial or accounting data (ERPs, GL, subledgers). Experience with orchestration systems like Temporal or Inngest Stack: TypeScript / Node, Postgres, ClickHouse (ClickPipes), SQLMesh, S3 / Athena, Inngest, AWS. How We Work This role is in-person in New York (in office, with flexibility). As an engineer at Numeric you will learn the domain, meet your users, and exercise substantial creativity and agency over product direction. You'll work with a high-pace, high-integrity team that loves collaboration. We believe the best company is the one with the best ICs and we’ve built a culture to maximize great work. We believe great product &amp; engineering come from a desire to win, a deep care for the craft, and a pragmatism in shipping for overall impact. As engineers we ground our work in our understanding of the users, the domain, and the goals for our organization. We strongly believe we will only be successful if everyone on the team is anchored in our following set of core principles: Own the Outcome: We own our results. We typically hire builders and give them large mandates with high-trust. Engineers are responsible not just for code, but for ensuring the product is solving the end problems of the users. Brick by Brick: To win, our team needs to show up and execute in each domain every day. Love the Game: We focus on the craft and a deep sense of giving a f*ck. We’re building a company full of people who are equally engaged and motivated. Earn the right: Our ability to rethink how things are done depends on the trust and reputation we build by shipping quality products and improving the lives of our users. SALY: We refuse to accept “Same As Last Year.” We bring fresh eyes to a stagnated and underserved domain. We’re driven by a first-principles approach to building better solutions. Read some of our thoughts on engineering and company-building here. Benefits &amp; Perks Beyond compensation, we invest in your health, growth, family, and team culture. That includes: Competitive and company-paid health, dental, and vision insurance Unlimited PTO and generous parental leave Pet-friendliness (with a couple of resident dogs already) Regular team events and off-sites for connectivity Stocked kitchens with frequent company-paid lunches and dinners Reimbursement for your work setup and more! We now offer green card sponsorship from day one for technical roles. Compensation Range: $150K - $290K",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/software-engineer-data-platform-at-numeric-4467293493",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": 150000,
+      "salary_max": 290000,
+      "tech_tags": [
+        "airflow",
+        "dbt",
+        "python",
+        "sql",
+        "aws"
+      ],
+      "score": 120,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Talenzaa",
+      "title": "AWS Data Engineer",
+      "location": "Malvern, PA",
+      "url": "https://www.linkedin.com/jobs/view/aws-data-engineer-at-talenzaa-4505830237",
+      "posted_at": "2026-12-28T00:00:00+00:00",
+      "description": "Position: AWS Data Engineer Location: Malvern PA (Hybrid) Salary: $125k + benefits Duration/Type: Fulltime Work Authorization: USC and GC Job Description: Must Have Technical/Functional Skills • Extensive relevant IT experience, with demonstrated expertise in designing, developing, and maintaining enterprise-scale data engineering solutions. • Strong hands-on PySpark: DataFrame and Spark SQL APIs, UDFs and window functions • Spark performance tuning: partitioning, shuffle reduction, broadcast joins, caching and memory management • Spark Structured Streaming for near-real-time processing • Reading and writing Parquet, ORC, Avro and JSON; handling large, skewed datasets • Unit testing PySpark code (pytest) and debugging jobs through the Spark UI • AWS Glue: PySpark ETL jobs, Crawlers, Data Catalog, workflows and job bookmarks • Amazon EMR for Spark workloads, including cluster sizing and spot usage • Amazon S3 data lake design: partitioning, lifecycle policies and file formats • Amazon Redshift (including Spectrum) and Athena; schema design and query tuning • Lambda, Step Functions, Kinesis or MSK (Kafka); Lake Formation for governance • Advanced Python, including packaging and reusable modules • Strong SQL: complex joins, aggregations and window functions • Data modeling: star/snowflake schemas, data lake and data warehouse concepts • Incremental, CDC and batch ingestion patterns • Orchestration with Apache Airflow (MWAA) or Step Functions, with retries and SLA monitoring • CI/CD for data pipelines (GitHub Actions, Jenkins, CodePipeline); Git • Infrastructure as code using Terraform or CloudFormation • IAM, KMS encryption and secure data access • Monitoring with CloudWatch; data quality checks and cost optimization • Translate business and analytics requirements into data pipelines and data contracts • Collaborate with analysts, BI, data science and business stakeholders • Troubleshoot production failures, perform root cause analysis and maintain runbooks • Document pipelines, data lineage and metadata • Work in Agile, distributed teams with clear communication • Awareness of data governance, security and regulatory compliance, particularly in BFSI • Snowflake or Databricks experience • Scala or JVM-based Spark development • Docker and Kubernetes (EKS) • AWS Certified Data Engineer – Associate or Solutions Architect certification • Experience converting SQL logic into PySpark code Roles &amp; Responsibilities • Design, build and maintain scalable batch and streaming ETL/ELT pipelines using PySpark on AWS Glue and Amazon EMR • Ingest structured and unstructured data from databases, APIs, files and streaming sources, including incremental and CDC loads • Transform and cleanse large datasets using PySpark DataFrames and Spark SQL • Convert existing SQL logic into maintainable, tested PySpark code • Design and manage the Amazon S3 data lake with partitioning, file formats (Parquet, ORC) and lifecycle policies • Build and optimize data models and tables in Amazon Redshift and Athena • Maintain the Glue Data Catalog and metadata to support discoverability and lineage • Tune Spark jobs for partitioning, shuffle, memory and cost efficiency • Implement data quality checks, validation rules and automated testing for pipelines • Monitor pipelines with CloudWatch, set up alerting and meet agreed SLAs • Troubleshoot production failures, perform root cause analysis and maintain runbooks • Orchestrate workflows using Apache Airflow (MWAA) or AWS Step Functions with retry and error handling • Build CI/CD pipelines for data code and deployments using GitHub Actions, Jenkins or CodePipeline • Provision infrastructure as code using Terraform or CloudFormation • Apply IAM least-privilege access, KMS encryption and Lake Formation controls to data assets • Ensure data handling meets regulatory and compliance requirements, particularly in BFSI environments • Gather requirements from analysts, BI, data science and business stakeholders and translate them into technical designs • Work in Agile, distributed teams and provide regular status updates on progress and risks • Document architecture, data flows and operational procedures • Review code, share best practices and mentor junior engineers Generic Managerial Skills, If Any • Strong analytical, problem-solving, troubleshooting, and communication skills. • Ability to take technical ownership, make design decisions, manage dependencies and risks, and drive deliverables to completion. • Ability to communicate effectively with both technical teams and business stakeholders",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/aws-data-engineer-at-talenzaa-4505830237",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "spark",
+        "airflow",
+        "kafka",
+        "redshift",
+        "python",
+        "sql",
+        "aws",
+        "kubernetes"
+      ],
+      "score": 85,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "ImpetusIT",
+      "title": "Bi Data analyst",
+      "location": "Houston, TX",
+      "url": "https://www.linkedin.com/jobs/view/bi-data-analyst-at-impetusit-4506253076",
+      "posted_at": "2026-12-29T00:00:00+00:00",
+      "description": "One of our staffing partners is hiring for a Ecommerce company who is seeking a BI Analyst . Salary offered $55-75k per year The staffing company or client will reach directly to the applicants. Design, develop, and maintain BI dashboards using Power BI, Tableau. Perform advanced data modeling, cleansing, and transformation for accurate reporting Build and optimize ETL pipelines to ensure seamless data flow across systems Work with structured and unstructured datasets for comprehensive analysis Write complex SQL queries for data extraction and performance tuning Collaborate with data engineers to enhance data infrastructure and improve accessibility Monitor key performance indicators (KPIs) and provide actionable insights Automate reporting processes using Python, R, or other scripting tools Strong experience with BI tools (Power BI, Tableau, QlikView, or similar) Proficiency in SQL for data querying and manipulation Experience with Snowflake, databricks, Azure/AWS Hands-on experience with ETL processes and data pipeline development Ability to optimize database performance for efficient querying Understanding of Python or R for data analytics and automation Excellent analytical, problem-solving, and communication skills",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/bi-data-analyst-at-impetusit-4506253076",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": 55000,
+      "salary_max": 75000,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "tableau",
+        "power bi",
+        "python",
+        "sql",
+        "aws",
+        "azure"
+      ],
+      "score": 70,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "IBM",
+      "title": "Management Consultant - Data Engineer",
+      "location": "Jefferson City, MO",
+      "url": "https://www.linkedin.com/jobs/view/management-consultant-data-engineer-at-ibm-4505032748",
+      "posted_at": "2026-12-28T00:00:00+00:00",
+      "description": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As a Data Engineer specializing in Data Platforms-Databricks, you will play a critical role in building and enhancing the Databricks platform for client's Data and AI use cases. This position is responsible for implementing Data and AI use cases on the Databricks platform. Your Primary Responsibilities Will Include Implement Data and AI Use Cases: Design, develop, and deploy data and AI solutions on the Databricks platform to meet client needs, driving business value through data-driven insights. Enhance Databricks Platform: Collaborate with stakeholders to identify areas for improvement and implement enhancements to the Databricks platform, ensuring optimal performance and scalability. Drive Solution Delivery: Lead the delivery of data and AI solutions, working closely with clients to understand their requirements and ensure successful project outcomes. This job can be performed from anywhere in the US. Preferred Education Master's Degree Required Technical And Professional Expertise Deep Expertise in Databricks: Proven experience with designing, developing, and deploying data and AI solutions on the Databricks platform, with a strong understanding of its architecture and capabilities. Experience with Data Engineering: Skilled in data engineering principles, including data processing, storage, and retrieval, with the ability to apply this knowledge to build scalable and efficient data pipelines. Cloud Computing Knowledge: Experience with cloud-based technologies and infrastructure, including migration, deployment, and management of cloud-based data platforms. Certification in Data and AI: Possession of relevant certifications in data engineering, data science, or AI, demonstrating expertise in implementing data and AI use cases on cloud-based platforms. Experience with Solution Delivery: Proven track record of leading the delivery of data and AI solutions, working closely with clients to understand their requirements and ensure successful project outcomes. Preferred Technical And Professional Experience Cloud Migration Expertise: Experience with migrating data platforms to cloud-based infrastructure, including planning, execution, and post-migration optimization. Ability to assess existing infrastructure and develop strategies for seamless migration to cloud-based environments. Advanced Data Engineering: Deep understanding of data engineering principles, including data warehousing, ETL, and data governance. Ability to design and implement scalable and efficient data pipelines, leveraging expertise in data processing, storage, and retrieval. AI Solution Development: Experience with developing and deploying AI solutions on cloud-based platforms, including natural language processing, machine learning, and deep learning. Ability to collaborate with stakeholders to identify business opportunities and develop AI-powered solutions to drive business value.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/management-consultant-data-engineer-at-ibm-4505032748",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "databricks"
+      ],
+      "score": 60,
+      "directness": 35
+    }
+  ]
+}
