@@ -1,0 +1,119 @@
+{
+  "generated_at": "2026-12-31T13:55:09.557105+00:00",
+  "count": 4,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "Envision Technology Solutions",
+      "title": "PowerBI Developer",
+      "location": "Allen, TX",
+      "url": "https://www.linkedin.com/jobs/view/powerbi-developer-at-envision-technology-solutions-4506867016",
+      "posted_at": "2026-12-28T00:00:00+00:00",
+      "description": "Role: PowerBI Developer Location: Allen, TX Fulltime Job Description Must Have Technical/Functional Skills Degree in a relevant discipline or equivalent professional experience. · Experience with analytical tools and technologies such as SQL, Alteryx, Power BI, or similar platforms. · Experience with workflow and data automation technologies such as Power Automate, AWS Glue, or similar tools. · Familiar with enterprise data integration and ETL processes across multiple platforms. · Experience in security, cybersecurity, Identity &amp; Access Management (IAM), risk, compliance, or similarly data-intensive environments. · Understanding of reporting governance, data quality, metric standardization, and change-control practices. · Passion for applying AI, automation, and data analytics to solve challenges and improve reporting. Roles &amp; Responsibilities We are seeking a Senior Analytics &amp; Automation Analyst to turn complex data into trusted, actionable insights and scalable reporting solutions. This role combines advanced Power BI development, data modeling, analytics, and workflow automation to help stakeholders understand performance, identify trends and exceptions, and make informed decisions. You'll manage reporting solutions from business requirements through design, development, testing, deployment, and ongoing optimization. You'll also collaborate closely with business analysts, data engineers, technology teams, and stakeholders to ensure reporting is accurate, intuitive, performant, and built on governed data. Responsibilities include ownership of semantic models, dashboards, visualizations, reporting performance, and technical releases. What You'll Do · Design, develop, and maintain interactive Power BI dashboards and reports that turn complex data into clear business insights. · Build scalable semantic models, table relationships, calculated columns, and DAX measures. · Translate approved KPIs, metric definitions, and business rules into reliable reporting logic. · Develop executive views, KPI scorecards, trend and exception reporting, and detailed operational reports. · Create intuitive report navigation, filters, slicers, and visualizations that provide a consistent user experience. · Optimize Power BI models and reports for performance, usability, and scalability. · Use workflow and data automation technologies to streamline data preparation and repeatable reporting processes. · Support data integration across multiple security platforms and enterprise data sources. · Troubleshoot defects and perform root-cause analysis across calculations, models, transformations, and visualizations.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/powerbi-developer-at-envision-technology-solutions-4506867016",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "power bi",
+        "sql",
+        "aws"
+      ],
+      "score": 95,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Deloitte",
+      "title": "Data Engineer II",
+      "location": "Tempe, AZ",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-ii-at-deloitte-4480187533",
+      "posted_at": "2026-12-26T00:00:00+00:00",
+      "description": "Our Human Capital practice is at the forefront of transforming the nature of work. As converging forces reshape industries, our team uniquely addresses the complexities of work, workforce, and workplace dynamics. We leverage sector-specific insights and cross-domain perspectives to help organizations tackle their most challenging workforce issues and align talent strategies with their strategic visions. Our practice is renowned for making work better for humans and humans better at work. Be part of this exciting era of change and join us on this transformative journey. This role is hands-on and delivery-oriented: you will design, build, and implement reusable analytics products and assets that meet client needs and extend our Human Capital service offerings. Recruiting for this role ends on 12/04/2026. Work you'll do The Data Engineer Consultant will support data architecture and engineering delivery that enables artificial intelligence (AI), machine learning (ML), and generative AI (GenAI) solutions, ensuring data is trusted, secure, observable, and scalable from ingestion through consumption. You will design and operationalize modern data and retrieval foundations to support large language model (LLM)-powered applications (e.g., Claude, GPT/Codex, Gemini) including patterns such as retrieval-augmented generation (RAG), embeddings, vector search, and governed access to structured and unstructured data and work directly with Human Capital product managers and clients to design and deliver data-driven workforce and human capital analytics solutions, owning end-to-end solutions from data modeling to stakeholder presentations. You will build dashboards, reports, and reusable analytics products, turning complex human capital data into clear, actionable insights. You will be part of a blended onshore/offshore delivery team, partnering with data science, ML engineering, and product stakeholders to translate use cases into production-ready pipelines and platforms with strong data governance, lineage, quality controls, and monitoring. Lead the design, development, and delivery of analytics solutions that address complex workforce and human capital challenges for clients across industries. Build and maintain scalable data pipelines, dashboards, and reporting frameworks using Structured Query Language (SQL) and Tableau (or equivalent visualization platforms). Translate ambiguous business problems into structured analytical approaches, communicating findings and recommendations clearly to both technical and non-technical stakeholders. Collaborate across service lines to embed AI-enabled capabilities and emerging data methodologies into client solutions. Support business development efforts including proposals, client presentations, and thought leadership content. Design and deliver intuitive, executive-ready reports and dashboards that make complex workforce data accessible and actionable. A successful candidate would possess these skills: Ability to work independently and collaborate as part of a team Effective written and verbal communication skills Meticulous attention to detail and quality of work product Ability to build and sustain professional relationships Ability to lead projects or workstreams Ability to manage and prioritize multiple tasks in a fast-paced and dynamic environment Strong interpersonal skills and professional demeanor Ability to meet deadlines Ability to provide clear guidance to others The team HC Forward is a dedicated innovation partner accelerating the future of Human Capital by building market-aligned products, platforms, and services that apply AI, data, and engineering to modernize HR experiences and outcomes. Qualifications Required: Bachelor's degree in a Science, Technology, Engineering, and Mathematics (STEM) field (e.g., Computer Science, Engineering, Statistics, Data Science) 2+ years of experience in data science, data engineering, or analytics. 2+ years of modern data &amp; AI engineering, including data modeling, batch/streaming pipelines, structured/unstructured processing, and feature engineering/serving fundamentals. 1+ years of experience with machine learning concepts, large language model applications, or AI-augmented analytics workflows. 2+ years of experience using Python or R for statistical modeling and data wrangling, including proficiency in Databricks or Snowflake. Ability to travel 0-25%, on average, based on the work you do and the clients and industries/sectors you serve. Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future. Preferred: Advanced degree, including a Master of Science (MS) or Doctor of Philosophy (PhD), and/or relevant certifications. Direct experience in client-facing or consulting environments, with Human Capital platforms and integrations (e.g., Workday, SAP SuccessFactors, Oracle Human Capital Management (HCM), Salesforce), or in Human Resources (HR) data domains. Experience operationalizing large language model operations (LLMOps) and machine learning operations (MLOps) capabilities, including evaluation, monitoring, governance workflows, and model/prompt/version management. Cloud experience on one or more of Amazon Web Services (AWS), Microsoft Azure, or Google Cloud Platform (GCP), including managed data platforms and scalable compute patterns. Experience explaining complex data and technology concepts, articulating risks and trade-offs, documenting decisions, and collaborating across product, data science/ML, data engineering, platform, and security teams. Experience in analytics product development-building repeatable tools, models, or platforms rather than one-off deliverables-and ethics and privacy practices, including recognizing consent, personally identifiable information (PII), and bias boundaries and escalating appropriately. The wage range for this role takes into account the wide range of factors that are considered in making compensation decisions including but not limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs. The disclosed range estimate has not been adjusted for the applicable geographic differential associated with the location at which the position may be filled. At Deloitte, it is not typical for an individual to be hired at or near the top of the range for their role and compensation decisions are dependent on the facts and circumstances of each case. A reasonable estimate of the current range is $91,100 to $179,500. You may also be eligible to participate in a discretionary annual incentive program, subject to the rules governing the program, whereby an award, if any, depends on various factors, including, without limitation, individual and organizational performance. #HCFY27`",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-ii-at-deloitte-4480187533",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 2,
+      "salary_min": 91100,
+      "salary_max": 179500,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "tableau",
+        "python",
+        "sql",
+        "aws",
+        "azure",
+        "gcp"
+      ],
+      "score": 70,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "IBM",
+      "title": "Data Engineer-Data Integration",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-data-integration-at-ibm-4490469483",
+      "posted_at": "2026-12-30T00:00:00+00:00",
+      "description": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As a Data Engineer specializing in Data Integration, you will design and build solutions to transfer data from operational and external environments to the business intelligence environment. You will utilize various tools to create and implement Extract, Transform, and Load (ETL) processes, ensuring the seamless flow of data throughout the business intelligence solution's lifecycle. Your Primary Responsibilities Will Include Design Data Integration Solutions: Create solutions to transfer data from operational and external environments to the business intelligence environment, utilizing tools such as Informatica, Ab Initio software, and DataStage. Implement ETL Processes: Develop and implement Extract, Transform, and Load (ETL) processes to ensure the seamless flow of data throughout the business intelligence solution's lifecycle. Utilize Data Integration Tools: Apply knowledge of Informatica, Ab Initio software, and DataStage to design and build data integration solutions. Ensure Seamless Data Flow: Ensure the smooth flow of data throughout the business intelligence solution's lifecycle by creating and implementing efficient ETL processes. Support Business Intelligence: Support the business intelligence environment by designing and building solutions to transfer data from operational and external environments. Required Technical And Professional Expertise Exposure to Data Integration Tools: Familiarity with tools such as Informatica, Ab Initio software, and DataStage, with the ability to apply this knowledge to design and build data integration solutions. Experience with ETL Processes: Understanding of Extract, Transform, and Load (ETL) processes, with the ability to develop and implement these processes to ensure seamless data flow. Data Solution Design: Exposure to designing solutions to transfer data from operational and external environments to the business intelligence environment. Data Flow Management: Experience working with data flows, with the ability to ensure the smooth flow of data throughout the business intelligence solution's lifecycle. Business Intelligence Support: Exposure to supporting business intelligence environments, with the ability to design and build solutions to transfer data from operational and external environments. Preferred Technical And Professional Experience Additional Data Integration Tools: Exposure to other data integration tools beyond Informatica, Ab Initio software, and DataStage, with the ability to quickly learn and apply new tools to design and build data integration solutions. Advanced ETL Process Development: Experience with complex ETL process development, including data mapping, data transformation, and data quality checks, to ensure seamless data flow throughout the business intelligence solution's lifecycle. Business Intelligence Environment Knowledge: Exposure to various business intelligence environments, with the ability to design and build solutions to transfer data from operational and external environments to support business intelligence initiatives. Preferred Skills: AI/agentic developer: LangGraph, Python, AT&amp;T GenAI; Snowflake, Azure, AWS",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-data-integration-at-ibm-4490469483",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "informatica",
+        "python",
+        "aws",
+        "azure"
+      ],
+      "score": 70,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "Hays",
+      "title": "Databricks ETL Developer Databricks",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/databricks-etl-developer-databricks-at-hays-4507041932",
+      "posted_at": "2026-12-29T00:00:00+00:00",
+      "description": "Role: Databricks ETL Developer Databricks Experience: 6–10 Years | Level: Mid-Senior Location: USA (Remote) Job Description: We are looking for an experienced mid senior Databricks ETL Developer with strong expertise in Databricks, PySpark, Python and SQL. The candidate will be responsible for designing, developing, optimizing and supporting scalable ETL/data pipelines for large-scale data engineering, analytics and reporting workloads. Core Technical Skills: Databricks: Strong hands-on experience with Databricks ETL Developement Big Data Processing: Apache Spark, PySpark Programming: Python, SQL Data Lake: Delta Lake, Delta tables Cloud: Microsoft Azure Azure Data Services: Databricks, Azure Data Factory Databases: Oracle SQL and Data Warehouse platforms ETL/Data Integration: Batch ingestion, transformation, orchestration and data validation Key Responsibilities: Design, develop and maintain scalable ETL pipelines using Azure Databricks, PySpark, Python and SQL. Build data ingestion and transformation pipelines from multiple source systems. Develop and maintain Delta Lake/Delta table solutions for scalable data processing. Develop reusable PySpark and SQL components following data engineering coding standards. Optimize Spark and Databricks workloads for performance, scalability and cost efficiency. Perform SQL and Spark performance tuning, including partitioning, joins, caching, shuffle optimization and cluster/resource optimization. Implement data quality checks, error handling, logging, monitoring and reconciliation across ETL pipelines. Troubleshoot data pipeline failures and perform root-cause analysis. Work with data architects, analysts, reporting teams and business stakeholders to translate requirements into technical solutions. Participate in solution design, code reviews and technical documentation. Support Git-based development and CI/CD deployment of Databricks notebooks, jobs and data pipelines. Experience with Azure data services, particularly Azure Databricks, Azure Data Factory Strong SQL development experience, preferably with Oracle or similar databases. Good understanding of Data Warehouse concepts, including fact/dimension modeling, incremental loads, SCDs and data reconciliation. Follow organizational standards for data governance, security and access control. Solid understanding of cloud services, including data storage, compute, and integration components. Strong problem-solving skills and ability to work in an agile, collaborative environment.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/databricks-etl-developer-databricks-at-hays-4507041932",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 0,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "databricks",
+        "spark",
+        "python",
+        "sql",
+        "azure"
+      ],
+      "score": 60,
+      "directness": 35
+    }
+  ]
+}
