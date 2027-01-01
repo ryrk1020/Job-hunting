@@ -1,0 +1,65 @@
+{
+  "generated_at": "2027-01-01T14:26:00.557417+00:00",
+  "count": 2,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "JSG (Johnson Service Group, Inc.)",
+      "title": "Data Engineer (560)",
+      "location": "Dallas, TX",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-560-at-jsg-johnson-service-group-inc-4489266307",
+      "posted_at": "2026-12-26T00:00:00+00:00",
+      "description": "Johnson Service Group (JSG) is currently looking for a Data Engineer with strong Python, SQL, cloud data engineering , and big data processing experience. Our client is seeking a Data Engineer to design, develop, and optimize scalable data pipelines, data integration processes, and cloud-based data solutions to support reliable data processing, storage, and analytics. Must Have Skills Strong proficiency in Python and SQL. Experience developing ETL/ELT pipelines, data ingestion, transformation, data quality processes, and schema design. Hands-on experience with Apache Spark/PySpark and distributed data processing fundamentals. Experience with relevant cloud technologies, including AWS (S3, Glue, EMR, Redshift), Azure (ADLS, Data Factory, Databricks), or GCP (BigQuery, Dataflow). Experience with Snowflake, Databricks, Amazon Redshift, Google BigQuery, or equivalent data warehousing solutions. Experience with Apache Airflow, Azure Data Factory, AWS Step Functions, or equivalent orchestration tools. Strong understanding of relational database concepts and experience with PostgreSQL, MySQL, or SQL Server. Experience with dimensional modeling, star and snowflake schemas, and fact/dimension table design. Proficiency with Git, branching strategies, pull request practices, and CI/CD fundamentals. Experience with monitoring, logging, error handling, retry/recovery mechanisms, and performance optimization. Experience implementing validation, reconciliation, completeness and accuracy checks, and handling incorrect or late-arriving data. Understanding of NoSQL database concepts. Responsibilities Design, develop, and maintain scalable ETL/ELT pipelines for data ingestion, transformation, and processing. Build and optimize data processing solutions using Python, SQL, and Apache Spark/PySpark. Develop and support cloud-based data engineering solutions using AWS, Azure, or GCP. Implement and maintain data warehouse structures, dimensional models, and database schemas. Develop and manage automated data workflows using orchestration tools. Establish data quality controls, including validation, reconciliation, and accuracy checks. Monitor and troubleshoot production data pipelines, ensuring reliable performance, error handling, and recovery. Optimize data processing performance and support efficient distributed data workloads. Apply Git version control and CI/CD practices to support reliable development and deployment processes. Payrate- $55- $60 USD as per experience Johnson Service Group (JSG) is an Equal Opportunity Employer. JSG provides equal employment opportunities to all applicants and employees without regard to race, color, religion, sex, age, sexual orientation, gender identity, national origin, disability, marital status, protected veteran status, or any other characteristic protected by law.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-560-at-jsg-johnson-service-group-inc-4489266307",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": true,
+      "required_years": 0,
+      "salary_min": 55000,
+      "salary_max": 60000,
+      "tech_tags": [
+        "snowflake",
+        "databricks",
+        "spark",
+        "airflow",
+        "redshift",
+        "bigquery",
+        "python",
+        "sql",
+        "aws",
+        "azure",
+        "gcp"
+      ],
+      "score": 90,
+      "directness": 35
+    },
+    {
+      "source": "linkedin",
+      "company": "CCC Intelligent Solutions",
+      "title": "Software Engineer (AI Data Engineering)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-ai-data-engineering-at-ccc-intelligent-solutions-4491026912",
+      "posted_at": "2026-12-27T00:00:00+00:00",
+      "description": "About Us: EvolutionIQ, a part of CCC Intelligent Solutions, is on mission is to deliver state of the art technology that helps insurance claims teams make claims handling more accurate, fair, and efficient, so that more people impacted by injury or illness can continue their lives with dignity and stability. We are currently experiencing massive growth and to accomplish our goals, we are hiring world-class talent who want to help build and scale internally, and transform the insurance space. Our team is our #1 priority, and we have been named one of Inc.’s Best Workplaces 3 years in a row and Built In’s Best Places to work in 2025 and 2026! About You: An ambitious Software Engineer using agentic workflows as a massive lever for engineering velocity. While you use modern AI tools to accelerate code generation, your core strengths lie where LLMs fall short: system architecture, rigorous code quality, security, and complex debugging. You will be in the driver’s seat as we design and deliver the entire systems for our growing line of AI solutions. You thrive on fast, secure, consistent deployments and have a data driven mindset. In This Role You Will Orchestrate High-Velocity Workflows: Leverage advanced agentic coding tools (e.g., Cursor, multi-agent environments) to dramatically accelerate feature prototyping, code generation, and test coverage. Own the Guardrails &amp; Quality: Act as the ultimate reviewer and architect; define the specifications, establish repo-context guardrails, and review AI-accelerated output for hidden security risks, scale bottlenecks, and architectural alignment. Build Scalable Application and Data Layers: Design, build, and maintain our data pipelines and application to service our hundreds of users. Bridging the Data: Partner closely with product, client services, and data science teams to transform raw pipeline outputs into meaning. Drive Greenfield Engineering: Take complete ownership of designing, building, and launching enterprise-grade applications, moving fluidly between rapid prototyping and bulletproof production systems. Skills Requirements 2+ years of engineering experience going through the full feature development life cycle: Working with product managers, deciding scope, designing data models and pipeline architectures. Python and SQL Development is a plus Proven fluency in using agentic coding tools like Cursor AI and/or claude Experience designing, building and launching backend architectures that support multi-tenant, multi-user scenarios through pipeline performance and data quality checks Ability to remain agile and move between rapid prototyping and stable production development Ability to write technical design documents, perform code reviews, and maintain state of the art engineering practices You know the critical questions to ask in order to understand a client’s business problem and can show the business impact of your technical solutions through data You have crisp written and verbal communication skills and the ability to effectively correspond between technical and non-technical audiences Excellent collaboration skills and are open to giving and receiving critical feedback across teams You have an eye towards analytics and helping to enable data driven decision making Work-life, Culture &amp; Perks Compensation: The base salary range is $170-185K, with flexibility depending on a candidate’s background and experience. An annual bonus plan and company equity plan (RSUs) are also included in our compensation package. Well-Being: Medical, dental, vision, short &amp; long-term disability, life insurance and AD&amp;D, and 401k matching. Additional family, wellness, and pet benefits. Home &amp; Family: Paid time off and sick leave, 100% paid parental leave (16 weeks for primary caregivers and 12 weeks for secondary caregivers). We offer a flexible schedule for new parents returning to work. Office Life: Catered lunches, happy hours, pet-friendly spaces, and monthly technology stipend. Growth &amp; Training: $1,000/year for each employee for professional development, as well opportunities for tuition reimbursement. Sponsorship: We are open to sponsoring candidates currently in the U.S. who need to transfer their active visa. Please check with our Recruiting team if your visa is applicable for transfer. EvolutionIQ appreciates your interest in our company as a place of employment. EvolutionIQ is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/software-engineer-ai-data-engineering-at-ccc-intelligent-solutions-4491026912",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 2,
+      "salary_min": 170000,
+      "salary_max": 185000,
+      "tech_tags": [
+        "python",
+        "sql"
+      ],
+      "score": 50,
+      "directness": 35
+    }
+  ]
+}
