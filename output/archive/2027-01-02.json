@@ -1,0 +1,38 @@
+{
+  "generated_at": "2027-01-02T13:04:52.442524+00:00",
+  "count": 1,
+  "jobs": [
+    {
+      "source": "linkedin",
+      "company": "SoTalent",
+      "title": "Data Engineer",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-at-sotalent-4505390991",
+      "posted_at": "2026-12-30T00:00:00+00:00",
+      "description": "Data Engineer Location: United States (Remote) Industry: Hospitals and Health Care Work Setting: Remote Are you passionate about data engineering, building scalable data pipelines, and transforming complex healthcare data into meaningful insights? We are looking for a skilled and detail-oriented Data Engineer to design, develop, and maintain reliable data infrastructure that supports advanced analytics, business intelligence, and AI-driven applications. In this role, you will collaborate with cross-functional teams to build efficient data pipelines, integrate diverse data sources, and ensure data accuracy, security, and accessibility. You will play a key role in developing scalable data solutions that support healthcare analytics, operational efficiency, and data-driven decision-making. Key Responsibilities Design, develop, and maintain scalable, reliable, and well-documented data pipelines for data integration, analytics, and reporting. Build and optimize data ingestion, transformation, and processing workflows using batch and streaming technologies. Collaborate with data engineers, analytics teams, and business stakeholders to translate requirements into effective data solutions. Develop and maintain data warehouse architectures, ensuring efficient data storage, processing, and retrieval. Optimize SQL queries, database performance, and data pipelines to efficiently manage large and complex datasets. Ensure data accuracy, consistency, integrity, and security across multiple data sources and systems. Implement and maintain data integrations using APIs, event-driven architectures, and batch processing interfaces. Develop reusable and well-structured datasets to support business intelligence, reporting, Machine Learning, and AI applications. Implement automated data quality checks, validation processes, monitoring, and alerting systems. Establish and maintain data governance standards, documentation, data lineage, and pipeline dependencies. Support compliance with healthcare data security and privacy regulations, including HIPAA. Develop and maintain data models, schemas, and transformation processes for structured and semi-structured datasets. Support the development of ML-ready datasets, feature engineering workflows, and historical data analysis. Troubleshoot data pipeline issues, identify performance bottlenecks, and implement improvements. Follow software engineering best practices, including version control, automated testing, code reviews, and CI/CD processes. Stay updated with emerging technologies and best practices in data engineering, cloud computing, and AI-driven analytics. Required Skills and Qualifications Bachelor's degree in Computer Science, Data Science, Engineering, Healthcare Informatics, or a related field. 3+ years of professional experience in Data Engineering, Analytics Engineering, Healthcare Informatics, or a related technical role. Strong proficiency in SQL, including complex queries, query optimization, and large-scale database management. Hands-on experience with Python for data ingestion, transformation, validation, and automation. Experience developing and maintaining scalable data pipelines and ETL/ELT workflows. Strong understanding of data modeling, database schema design, and data warehouse architecture. Experience working with structured, semi-structured, and unstructured datasets. Practical knowledge of batch processing, streaming data pipelines, and workflow orchestration. Experience with cloud platforms such as AWS, Microsoft Azure, or Google Cloud Platform (GCP). Familiarity with cloud data warehouse solutions such as Amazon Redshift, Google BigQuery, or Snowflake. Experience with dbt or similar data transformation frameworks. Knowledge of workflow orchestration tools and automated pipeline management. Experience integrating data across applications using APIs, event-based systems, or batch interfaces. Strong understanding of data governance, data quality management, and security best practices. Familiarity with healthcare-related datasets, including clinical, operational, and insurance claims data. Understanding of healthcare data privacy regulations and compliance requirements, including HIPAA. Experience with software development practices such as Git, automated testing, code reviews, and CI/CD pipelines. Strong analytical, troubleshooting, and problem-solving skills. Excellent communication and collaboration skills, with the ability to explain technical concepts to non-technical stakeholders. Preferred Qualifications Experience working with healthcare technology platforms and clinical data integration. Familiarity with wearable device data, patient observations, and multimodal healthcare datasets. Experience processing diverse data formats, including images, audio, video, and text. Knowledge of Machine Learning data pipelines, feature engineering, and AI-ready dataset preparation. Experience developing reliable datasets for ML model training, evaluation, and inference. Familiarity with historical data accuracy, reproducible data processing, and model output integration. Experience supporting AI-enabled applications through scalable data engineering solutions. Knowledge of advanced data monitoring, lineage tracking, and automated quality assurance processes. Understanding of cloud-based data architecture and modern data engineering frameworks. *****This role is with another employer, who manages all applications and interviews.*****",
+      "remote": false,
+      "raw_id": "https://www.linkedin.com/jobs/view/data-engineer-at-sotalent-4505390991",
+      "extra": {},
+      "matched_groups": [
+        "data"
+      ],
+      "preferred_location": false,
+      "required_years": 3,
+      "salary_min": null,
+      "salary_max": null,
+      "tech_tags": [
+        "snowflake",
+        "dbt",
+        "redshift",
+        "bigquery",
+        "python",
+        "sql",
+        "aws",
+        "azure",
+        "gcp"
+      ],
+      "score": 50,
+      "directness": 35
+    }
+  ]
+}

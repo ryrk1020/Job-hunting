@@ -1,3 +1,2 @@
 score,directness,posted_at,source,company,title,location,url,salary_min,salary_max,required_years,tech_tags,matched_groups,preferred_location,alt_sources
-90,35,2026-12-26T00:00:00+00:00,linkedin,"JSG (Johnson Service Group, Inc.)",Data Engineer (560),"Dallas, TX",https://www.linkedin.com/jobs/view/data-engineer-560-at-jsg-johnson-service-group-inc-4489266307,55000,60000,0,"snowflake,databricks,spark,airflow,redshift,bigquery,python,sql,aws,azure,gcp",data,True,
-50,35,2026-12-27T00:00:00+00:00,linkedin,CCC Intelligent Solutions,Software Engineer (AI Data Engineering),"New York, NY",https://www.linkedin.com/jobs/view/software-engineer-ai-data-engineering-at-ccc-intelligent-solutions-4491026912,170000,185000,2,"python,sql",data,False,
+50,35,2026-12-30T00:00:00+00:00,linkedin,SoTalent,Data Engineer,United States,https://www.linkedin.com/jobs/view/data-engineer-at-sotalent-4505390991,,,3,"snowflake,dbt,redshift,bigquery,python,sql,aws,azure,gcp",data,False,
